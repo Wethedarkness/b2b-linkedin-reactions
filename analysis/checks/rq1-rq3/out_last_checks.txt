@@ -1,0 +1,12 @@
+Industry insight             paper 32222/2072/149/968 | mine 32222/2072/149/968 MATCH
+Personal story               paper 13379/1829/283/812 | mine 13379/1829/283/812 MATCH
+Celebratory                  paper 3836/1181/15/118 | mine 3836/1181/15/118 MATCH
+Hiring                       paper 6350/1183/48/273 | mine 6350/1183/48/273 MATCH
+Event                        paper 15540/1849/222/403 | mine 15540/1849/222/403 MATCH
+Company update               paper 4306/1240/71/184 | mine 4306/1240/71/184 MATCH
+Product update               paper 9474/1457/25/276 | mine 9474/1457/25/276 MATCH
+Customer highlight           paper 2663/838/10/100 | mine 2663/838/10/100 MATCH
+Meme                         paper 3173/719/8/195 | mine 3173/719/8/195 MATCH
+Non-occasion labels pooled   paper 47532/2195/250/1200 | mine 47532/2195/250/1200 MATCH
+(1) 40 appendix counts compared, 0 labels differ
+(2) posts after an own-top-10% result: 10980 by 2294 authors; median next percentile 56.67 [55.0, 58.0] (paper 56.7 [55.0, 58.0])

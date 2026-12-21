@@ -1,0 +1,100 @@
+RQ7 weekly tests. Run 2026-12-18T04:18:49.211Z. Weeks start Monday 00:00 UTC. Focal posts outside each person's first and last observed week: 86143 posts, 2274 people, 585 companies.
+
+== 5. EQUAL-VOLUME WEEKS: company-weeks with one or two tracked originals. Reference = the post was the company's only tracked original that week.
+   Volume counts every original by every tracked person at the company that week (any read age). Person + month effects, standard traits with weekday and hour, plus a flag for any quote repost at the company that week. Clustered by company.
+EQ sample: 17716 focal posts in company-weeks with one or two tracked originals, 1615 people, 565 companies
+all companies: 17716 posts, 1615 people, 565 companies | only post 8191 | same-person pair posts 5727 | two-person pair posts 3798
+EQ all companies | per post, both by the same person: 0.910x [0.884, 0.936]
+EQ all companies | per post, the other by a teammate: 1.024x [0.991, 1.059]
+EQ all companies | same-person pair relative to two-person pair, per post: 0.889x [0.856, 0.922] (z=-6.19)
+companies with 2+ tracked people: 15190 posts, 1527 people, 477 companies | only post 6841 | same-person pair posts 4551 | two-person pair posts 3798
+EQ companies with 2+ tracked people | per post, both by the same person: 0.902x [0.874, 0.931]
+EQ companies with 2+ tracked people | per post, the other by a teammate: 1.021x [0.988, 1.055]
+EQ companies with 2+ tracked people | same-person pair relative to two-person pair, per post: 0.883x [0.850, 0.918] (z=-6.31)
+company half 0: 9079 posts, 806 people, 288 companies | only post 4132 | same-person pair posts 3050 | two-person pair posts 1897
+EQ company half 0 | per post, both by the same person: 0.905x [0.869, 0.941]
+EQ company half 0 | per post, the other by a teammate: 1.009x [0.961, 1.059]
+EQ company half 0 | same-person pair relative to two-person pair, per post: 0.897x [0.849, 0.948] (z=-3.86)
+company half 1: 8637 posts, 809 people, 277 companies | only post 4059 | same-person pair posts 2677 | two-person pair posts 1901
+EQ company half 1 | per post, both by the same person: 0.914x [0.879, 0.951]
+EQ company half 1 | per post, the other by a teammate: 1.042x [0.996, 1.090]
+EQ company half 1 | same-person pair relative to two-person pair, per post: 0.878x [0.835, 0.923] (z=-5.08)
+focal posts outside the occasion topics: 8371 posts, 1268 people, 551 companies | only post 3730 | same-person pair posts 2999 | two-person pair posts 1642
+EQ focal posts outside the occasion topics | per post, both by the same person: 0.897x [0.862, 0.934]
+EQ focal posts outside the occasion topics | per post, the other by a teammate: 1.032x [0.982, 1.083]
+EQ focal posts outside the occasion topics | same-person pair relative to two-person pair, per post: 0.869x [0.821, 0.920] (z=-4.82)
+EQ eligibility: one-person pair weeks 2872, of which only one post is a sample post 17 | two-person pair weeks 2235, of which only one post is a sample post 672
+every tracked original that week is a sample post: 17027 posts, 1596 people, 563 companies | only post 8191 | same-person pair posts 5710 | two-person pair posts 3126
+EQ every tracked original that week is a sample post | per post, both by the same person: 0.911x [0.886, 0.938]
+EQ every tracked original that week is a sample post | per post, the other by a teammate: 1.029x [0.993, 1.067]
+EQ every tracked original that week is a sample post | same-person pair relative to two-person pair, per post: 0.885x [0.851, 0.922] (z=-5.95)
+
+== 5c. EXPLORATORY (added after seeing 5): the same two flags on ALL focal posts, so the reference is every other post by the person, including their usual multi-post weeks. This is the baseline the earlier two-writer-week check used (a writer's overall past performance).
+EQ-ALLREF | per post, both by the same person: 0.999x [0.975, 1.024] | N=86143
+EQ-ALLREF | per post, the other by a teammate: 1.091x [1.063, 1.120]
+EQ-ALLREF | same-person pair relative to two-person pair, per post: 0.916x [0.887, 0.946]
+
+== 5b. WEEKLY DOSE, all focal posts: per-post multiplier by how many originals the same person and their teammates posted that week (reference: 1 own, 0 teammate).
+-- main: N=86143, people=2274, companies=585
+WK main | own originals that week: 2: 0.902x [0.887, 0.916] | 23.8% of posts | N=86143
+WK main | own originals that week: 3: 0.835x [0.816, 0.853] | 15.6% of posts | N=86143
+WK main | own originals that week: 4-5: 0.779x [0.759, 0.800] | 17.2% of posts | N=86143
+WK main | own originals that week: 6+: 0.714x [0.679, 0.750] | 12.2% of posts | N=86143
+WK main | teammate originals that week: 1: 1.008x [0.985, 1.033] | 10.8% of posts | N=86143
+WK main | teammate originals that week: 2-3: 1.013x [0.987, 1.039] | 15.5% of posts | N=86143
+WK main | teammate originals that week: 4-9: 1.036x [1.002, 1.072] | 23.5% of posts | N=86143
+WK main | teammate originals that week: 10+: 1.019x [0.968, 1.072] | 24.0% of posts | N=86143
+-- company half 0: N=42132, people=1079, companies=297
+WK company half 0 | own originals that week: 2: 0.912x [0.892, 0.933] | 24.6% of posts | N=42132
+WK company half 0 | own originals that week: 3: 0.834x [0.808, 0.860] | 15.9% of posts | N=42132
+WK company half 0 | own originals that week: 4-5: 0.793x [0.766, 0.821] | 17.7% of posts | N=42132
+WK company half 0 | own originals that week: 6+: 0.689x [0.651, 0.730] | 10.0% of posts | N=42132
+WK company half 0 | teammate originals that week: 1: 1.002x [0.970, 1.035] | 11.3% of posts | N=42132
+WK company half 0 | teammate originals that week: 2-3: 0.996x [0.961, 1.031] | 16.3% of posts | N=42132
+WK company half 0 | teammate originals that week: 4-9: 1.017x [0.973, 1.063] | 24.8% of posts | N=42132
+WK company half 0 | teammate originals that week: 10+: 1.012x [0.952, 1.075] | 19.5% of posts | N=42132
+-- company half 1: N=44011, people=1197, companies=288
+WK company half 1 | own originals that week: 2: 0.892x [0.871, 0.914] | 23.0% of posts | N=44011
+WK company half 1 | own originals that week: 3: 0.836x [0.810, 0.863] | 15.3% of posts | N=44011
+WK company half 1 | own originals that week: 4-5: 0.767x [0.739, 0.797] | 16.8% of posts | N=44011
+WK company half 1 | own originals that week: 6+: 0.736x [0.687, 0.789] | 14.4% of posts | N=44011
+WK company half 1 | teammate originals that week: 1: 1.016x [0.982, 1.051] | 10.4% of posts | N=44011
+WK company half 1 | teammate originals that week: 2-3: 1.031x [0.993, 1.071] | 14.7% of posts | N=44011
+WK company half 1 | teammate originals that week: 4-9: 1.060x [1.007, 1.115] | 22.2% of posts | N=44011
+WK company half 1 | teammate originals that week: 10+: 1.034x [0.953, 1.121] | 28.3% of posts | N=44011
+-- person + company x month effects: N=86143, people=2274, companies=585
+WK person + company x month effects | own originals that week: 2: 0.917x [0.901, 0.933] | 23.8% of posts | N=86143
+WK person + company x month effects | own originals that week: 3: 0.866x [0.848, 0.884] | 15.6% of posts | N=86143
+WK person + company x month effects | own originals that week: 4-5: 0.820x [0.800, 0.841] | 17.2% of posts | N=86143
+WK person + company x month effects | own originals that week: 6+: 0.772x [0.741, 0.803] | 12.2% of posts | N=86143
+WK person + company x month effects | teammate originals that week: 1: 1.022x [0.997, 1.047] | 10.8% of posts | N=86143
+WK person + company x month effects | teammate originals that week: 2-3: 1.049x [1.023, 1.076] | 15.5% of posts | N=86143
+WK person + company x month effects | teammate originals that week: 4-9: 1.087x [1.050, 1.125] | 23.5% of posts | N=86143
+WK person + company x month effects | teammate originals that week: 10+: 1.079x [1.032, 1.128] | 24.0% of posts | N=86143
+
+== 6a. PERSON-WEEK TOTALS: weeks in which every original by the person has a 14+ day count (locked-sample people, first and last observed week dropped). Outcome ln(1 + total reactions that week). Person + month effects, clustered by company. Reference: 1 post that week.
+complete person-weeks: 45957 of 46491 with a focal post | people 2233 | by posts that week: 1=26828, 2=10175, 3=4424, 4-5=3331, 6+=1199
+PW main | weekly total, 2 posts that week: 1.920x [1.883, 1.958] | N=45957 person-weeks, people=2233, companies=584
+PW main | weekly total, 3 posts that week: 2.729x [2.645, 2.816] | N=45957 person-weeks, people=2233, companies=584
+PW main | weekly total, 4-5 posts that week: 3.693x [3.556, 3.836] | N=45957 person-weeks, people=2233, companies=584
+PW main | weekly total, 6+ posts that week: 5.393x [4.981, 5.840] | N=45957 person-weeks, people=2233, companies=584
+PW company half 0 | weekly total, 2 posts that week: 1.926x [1.876, 1.978] | N=22911 person-weeks, people=1070, companies=297
+PW company half 0 | weekly total, 3 posts that week: 2.732x [2.615, 2.854] | N=22911 person-weeks, people=1070, companies=297
+PW company half 0 | weekly total, 4-5 posts that week: 3.760x [3.578, 3.951] | N=22911 person-weeks, people=1070, companies=297
+PW company half 0 | weekly total, 6+ posts that week: 5.387x [4.842, 5.993] | N=22911 person-weeks, people=1070, companies=297
+PW company half 1 | weekly total, 2 posts that week: 1.915x [1.861, 1.970] | N=23046 person-weeks, people=1165, companies=287
+PW company half 1 | weekly total, 3 posts that week: 2.729x [2.611, 2.852] | N=23046 person-weeks, people=1165, companies=287
+PW company half 1 | weekly total, 4-5 posts that week: 3.635x [3.432, 3.849] | N=23046 person-weeks, people=1165, companies=287
+PW company half 1 | weekly total, 6+ posts that week: 5.391x [4.805, 6.048] | N=23046 person-weeks, people=1165, companies=287
+PW slope | weekly total per doubling of the person's posts that week: 1.868x [1.838, 1.898] | N=45957
+
+== 6b. COMPANY-WEEK TOTALS: company-weeks in which every tracked original has a 14+ day count (all tracked people, including those with fewer than 10 posts; each company's first and last observed week dropped). Outcome ln(1 + total reactions). Company + month effects, clustered by company.
+complete company-weeks: 26368 of 29950 with a tracked original | companies 715 | median posts 2, median people 1
+CW posts only | weekly total per doubling of posts: 2.046x [1.994, 2.100] | N=26368 company-weeks, companies=715
+CW main | per doubling of posts with people held fixed: 1.709x [1.643, 1.778] | N=26368 company-weeks, companies=715
+CW main | per doubling of people posting with posts held fixed: 1.397x [1.326, 1.471]
+CW company half 0 | per doubling of posts with people held fixed: 1.746x [1.648, 1.850] | N=13612 company-weeks, companies=367
+CW company half 0 | per doubling of people posting with posts held fixed: 1.397x [1.300, 1.502]
+CW company half 1 | per doubling of posts with people held fixed: 1.671x [1.585, 1.761] | N=12756 company-weeks, companies=348
+CW company half 1 | per doubling of people posting with posts held fixed: 1.400x [1.300, 1.509]
+CW two-post weeks | total when the two posts came from two people vs one person: 1.372x [1.274, 1.477] | N=5450 company-weeks (2454 two-person, 2996 one-person), companies=603

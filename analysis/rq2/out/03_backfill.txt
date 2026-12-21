@@ -1,0 +1,25 @@
+== C. SECOND DATA SOURCE. Model: traits({topic:false,tags:false}) = format, length, ends with ?, hashtags, link in text; person + calendar-month fixed effects; no topic, no tags, no timing
+column bf        backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}): N 63611 posts, 1117 people
+column bench     benchmark locked sample, same model (PDF as its own format): N 90944 posts, 2303 people
+column benchpdf  benchmark locked sample, PDF posts recoded to text only (as the backfill sees them): N 90944 posts, 2303 people
+people overlap by person id (not a post match): 783 of the 1117 backfill people are also in the benchmark locked sample (2303 people)
+backfill window: 2025-01-01 to 2026-12-02 | benchmark window: 2025-01-01 to 2026-11-20
+backfill format mix {"1-2 images":29031,"text only":14339,"link card":8794,"3+ images":3865,"video":7582}
+
+row                     backfill                benchmark               benchmark, PDF as text   same side of 1.00 | intervals overlap (backfill vs benchmark PDF-as-text)
+format: 1-2 images      1.309 [1.252, 1.369]    1.287 [1.252, 1.323]    1.292 [1.258, 1.326]     yes                yes
+format: 3+ images       1.871 [1.771, 1.977]    1.951 [1.874, 2.031]    1.959 [1.882, 2.038]     yes                yes
+format: video           1.185 [1.093, 1.285]    1.154 [1.106, 1.204]    1.158 [1.111, 1.208]     yes                yes
+format: PDF document    - (not visible)         0.948 [0.881, 1.020]    - (not visible)          -                  -
+format: link card       0.702 [0.666, 0.740]    0.663 [0.639, 0.688]    0.665 [0.641, 0.690]     yes                yes
+length: 300-799         1.213 [1.165, 1.263]    1.192 [1.164, 1.221]    1.192 [1.164, 1.221]     yes                yes
+length: 800-1499        1.344 [1.279, 1.413]    1.295 [1.257, 1.334]    1.296 [1.258, 1.335]     yes                yes
+length: 1500+           1.451 [1.339, 1.573]    1.356 [1.301, 1.412]    1.356 [1.302, 1.412]     yes                yes
+ends with ?             0.776 [0.737, 0.817]    0.795 [0.764, 0.827]    0.795 [0.764, 0.827]     yes                yes
+hashtags                0.896 [0.860, 0.932]    0.944 [0.919, 0.969]    0.943 [0.919, 0.969]     yes                yes
+link in text            0.796 [0.757, 0.838]    0.782 [0.758, 0.806]    0.781 [0.757, 0.806]     yes                yes
+
+rows compared 10: same side of 1.00 in 10; 95% intervals overlap in 10; intervals do NOT overlap for: none
+backfill rows whose own 95% interval excludes 1.00: 10 of 10 (format: 1-2 images | format: 3+ images | format: video | format: link card | length: 300-799 | length: 800-1499 | length: 1500+ | ends with ? | hashtags | link in text)
+
+SAME POSTS IN BOTH SOURCES: see out/historical.txt, lines 3 and 4 (32,795 posts by 782 people matched by activity id: the same model gives 0.75 vs 0.75 link card, 0.91 vs 0.91 hashtags, 0.76 vs 0.76 ends with ?, 1.87 vs 1.88 3+ images).

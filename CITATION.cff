@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this code or these results, please cite the paper."
+title: "What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies"
+authors:
+  - family-names: Yang
+    given-names: Sky
+    affiliation: Imagine AI
+    email: sky@imagineai.me
+date-released: 2026-12-18
+url: "https://arxiv.org/abs/2612.30300"
+identifiers:
+  - type: other
+    value: "arXiv:2612.30300"
+repository-code: "https://github.com/Wethedarkness/b2b-linkedin-reactions"
+license: MIT

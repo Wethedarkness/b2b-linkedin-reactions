@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="816" viewBox="0 0 960 816" role="img" font-family="Arial, Helvetica, sans-serif"><title>Posting gaps, changes within weeks and weekly totals compared with reactions per post</title><rect width="100%" height="100%" fill="white"/>
+<text x="3" y="20" font-size="18" text-anchor="start" font-weight="700" fill="#292d2e">A Time to the nearest other original post</text>
+<text x="956" y="20" font-size="14" text-anchor="end" font-weight="400" fill="#525c60">88,868 posts by 2,303 people at 586 companies</text>
+<text x="3" y="45" font-size="14" text-anchor="start" font-weight="400" fill="#525c60">Multiplier on one plus reactions  ·  95% intervals</text>
+<text x="43" y="248.05" font-size="13" text-anchor="end" font-weight="400" fill="#525c60">0.7×</text>
+<line x1="51" y1="244.05" x2="951" y2="244.05" stroke="#dce1e2" stroke-width="1"/>
+<text x="43" y="202.14" font-size="13" text-anchor="end" font-weight="400" fill="#525c60">0.8×</text>
+<line x1="51" y1="198.14" x2="951" y2="198.14" stroke="#dce1e2" stroke-width="1"/>
+<text x="43" y="156.23" font-size="13" text-anchor="end" font-weight="400" fill="#525c60">0.9×</text>
+<line x1="51" y1="152.23" x2="951" y2="152.23" stroke="#dce1e2" stroke-width="1"/>
+<text x="43" y="110.32" font-size="13" text-anchor="end" font-weight="400" fill="#525c60">1×</text>
+<line x1="51" y1="106.32" x2="951" y2="106.32" stroke="#9da5a8" stroke-width="1" stroke-dasharray="4 3"/>
+<polyline points="119,232.06 283,211.84 447,192.09 611,172.43 775,151.92" fill="none" stroke-linejoin="round" stroke="#145f88" stroke-width="1.8"/>
+<line x1="119" y1="243.6" x2="119" y2="220.1" stroke="#145f88" stroke-width="1.5"/>
+<line x1="116" y1="243.6" x2="122" y2="243.6" stroke="#145f88" stroke-width="1.2"/>
+<line x1="116" y1="220.1" x2="122" y2="220.1" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="119" cy="232.06" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="119" y="261.6" font-size="13" text-anchor="middle" font-weight="700" fill="#145f88">0.73 [0.70, 0.75]</text>
+<line x1="283" y1="220.89" x2="283" y2="202.54" stroke="#145f88" stroke-width="1.5"/>
+<line x1="280" y1="220.89" x2="286" y2="220.89" stroke="#145f88" stroke-width="1.2"/>
+<line x1="280" y1="202.54" x2="286" y2="202.54" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="283" cy="211.84" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="283" y="238.89" font-size="13" text-anchor="middle" font-weight="700" fill="#145f88">0.77 [0.75, 0.79]</text>
+<line x1="447" y1="201.33" x2="447" y2="182.63" stroke="#145f88" stroke-width="1.5"/>
+<line x1="444" y1="201.33" x2="450" y2="201.33" stroke="#145f88" stroke-width="1.2"/>
+<line x1="444" y1="182.63" x2="450" y2="182.63" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="447" cy="192.09" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="447" y="219.33" font-size="13" text-anchor="middle" font-weight="700" fill="#145f88">0.81 [0.79, 0.83]</text>
+<line x1="611" y1="181.69" x2="611" y2="162.94" stroke="#145f88" stroke-width="1.5"/>
+<line x1="608" y1="181.69" x2="614" y2="181.69" stroke="#145f88" stroke-width="1.2"/>
+<line x1="608" y1="162.94" x2="614" y2="162.94" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="611" cy="172.43" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="611" y="199.69" font-size="13" text-anchor="middle" font-weight="700" fill="#145f88">0.86 [0.84, 0.88]</text>
+<line x1="775" y1="161.48" x2="775" y2="142.13" stroke="#145f88" stroke-width="1.5"/>
+<line x1="772" y1="161.48" x2="778" y2="161.48" stroke="#145f88" stroke-width="1.2"/>
+<line x1="772" y1="142.13" x2="778" y2="142.13" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="775" cy="151.92" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="775" y="179.48" font-size="13" text-anchor="middle" font-weight="700" fill="#145f88">0.90 [0.88, 0.92]</text>
+<polyline points="119,99.61 283,101.38 447,105.36 611,113.75" fill="none" stroke-linejoin="round" stroke="#a54b15" stroke-width="1.8"/>
+<line x1="119" y1="113.35" x2="119" y2="85.46" stroke="#a54b15" stroke-width="1.5"/>
+<line x1="116" y1="113.35" x2="122" y2="113.35" stroke="#a54b15" stroke-width="1.2"/>
+<line x1="116" y1="85.46" x2="122" y2="85.46" stroke="#a54b15" stroke-width="1.2"/>
+<circle cx="119" cy="99.61" r="3" stroke="#a54b15" stroke-width="1.5" fill="white"/>
+<text x="119" y="77.46" font-size="13" text-anchor="middle" font-weight="700" fill="#a54b15">1.01 [0.98, 1.05]</text>
+<line x1="283" y1="114.28" x2="283" y2="88.12" stroke="#a54b15" stroke-width="1.5"/>
+<line x1="280" y1="114.28" x2="286" y2="114.28" stroke="#a54b15" stroke-width="1.2"/>
+<line x1="280" y1="88.12" x2="286" y2="88.12" stroke="#a54b15" stroke-width="1.2"/>
+<circle cx="283" cy="101.38" r="3" stroke="#a54b15" stroke-width="1.5" fill="white"/>
+<text x="283" y="80.12" font-size="13" text-anchor="middle" font-weight="700" fill="#a54b15">1.01 [0.98, 1.04]</text>
+<line x1="447" y1="117.99" x2="447" y2="92.36" stroke="#a54b15" stroke-width="1.5"/>
+<line x1="444" y1="117.99" x2="450" y2="117.99" stroke="#a54b15" stroke-width="1.2"/>
+<line x1="444" y1="92.36" x2="450" y2="92.36" stroke="#a54b15" stroke-width="1.2"/>
+<circle cx="447" cy="105.36" r="3" stroke="#a54b15" stroke-width="1.5" fill="white"/>
+<text x="447" y="84.36" font-size="13" text-anchor="middle" font-weight="700" fill="#a54b15">1.00 [0.97, 1.03]</text>
+<line x1="611" y1="126.27" x2="611" y2="100.88" stroke="#a54b15" stroke-width="1.5"/>
+<line x1="608" y1="126.27" x2="614" y2="126.27" stroke="#a54b15" stroke-width="1.2"/>
+<line x1="608" y1="100.88" x2="614" y2="100.88" stroke="#a54b15" stroke-width="1.2"/>
+<circle cx="611" cy="113.75" r="3" stroke="#a54b15" stroke-width="1.5" fill="white"/>
+<text x="611" y="92.88" font-size="13" text-anchor="middle" font-weight="700" fill="#a54b15">0.98 [0.96, 1.01]</text>
+<text x="810" y="155.92" font-size="15" text-anchor="start" font-weight="700" fill="#145f88">Same person</text>
+<text x="704" y="100.75" font-size="15" text-anchor="start" font-weight="700" fill="#a54b15">Teammate</text>
+<text x="119" y="279" font-size="14" text-anchor="middle" font-weight="400" fill="#292d2e">Under 6 hours</text>
+<text x="283" y="279" font-size="14" text-anchor="middle" font-weight="400" fill="#292d2e">6–24 hours</text>
+<text x="447" y="279" font-size="14" text-anchor="middle" font-weight="400" fill="#292d2e">1–2 days</text>
+<text x="611" y="279" font-size="14" text-anchor="middle" font-weight="400" fill="#292d2e">2–4 days</text>
+<text x="775" y="279" font-size="14" text-anchor="middle" font-weight="400" fill="#292d2e">4–7 days</text>
+<text x="3" y="307" font-size="14" text-anchor="start" font-weight="400" fill="#525c60">Same person: gaps start at ten minutes. I compare with no other original within seven days, before or after.</text>
+<text x="3" y="328" font-size="14" text-anchor="start" font-weight="400" fill="#525c60">Teammate: I include every gap under six hours and compare with no other tracked teammate posting within four days.</text>
+<line x1="3" y1="348" x2="955" y2="348" stroke="#d5dadd" stroke-width="1"/>
+<text x="3" y="377" font-size="17" text-anchor="start" font-weight="700" fill="#292d2e">B Another post within 24 hours, before or after</text>
+<text x="3" y="399" font-size="14" text-anchor="start" font-weight="400" fill="#525c60">With vs. without a nearby post, as I narrow the comparison  ·  88,868 posts</text>
+<text x="198" y="428" font-size="15" text-anchor="start" font-weight="700" fill="#145f88">Same person</text>
+<line x1="228.08" y1="457" x2="228.08" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="228.08" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.85×</text>
+<line x1="270.79" y1="457" x2="270.79" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="270.79" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.9×</text>
+<line x1="313.5" y1="457" x2="313.5" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="313.5" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.95×</text>
+<line x1="356.21" y1="457" x2="356.21" y2="547" stroke="#8b9396" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="356.21" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">1×</text>
+<line x1="398.92" y1="457" x2="398.92" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="398.92" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">1.05×</text>
+<text x="3" y="475" font-size="14" text-anchor="start" font-weight="400" fill="#292d2e">Main model</text>
+<line x1="237.86" y1="470" x2="262.13" y2="470" stroke="#145f88" stroke-width="1.7"/>
+<line x1="237.86" y1="467" x2="237.86" y2="473" stroke="#145f88" stroke-width="1.2"/>
+<line x1="262.13" y1="467" x2="262.13" y2="473" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="249.89" cy="470" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="559" y="475" font-size="14" text-anchor="end" font-weight="700" fill="#145f88">0.88 [0.86, 0.89]</text>
+<text x="3" y="507" font-size="14" text-anchor="start" font-weight="400" fill="#292d2e">Same person and month</text>
+<line x1="288.58" y1="502" x2="311.47" y2="502" stroke="#145f88" stroke-width="1.7"/>
+<line x1="288.58" y1="499" x2="288.58" y2="505" stroke="#145f88" stroke-width="1.2"/>
+<line x1="311.47" y1="499" x2="311.47" y2="505" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="299.94" cy="502" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="559" y="507" font-size="14" text-anchor="end" font-weight="700" fill="#145f88">0.93 [0.92, 0.95]</text>
+<text x="3" y="539" font-size="14" text-anchor="start" font-weight="400" fill="#292d2e">Same person and week</text>
+<line x1="304.36" y1="534" x2="335.85" y2="534" stroke="#145f88" stroke-width="1.7"/>
+<line x1="304.36" y1="531" x2="304.36" y2="537" stroke="#145f88" stroke-width="1.2"/>
+<line x1="335.85" y1="531" x2="335.85" y2="537" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="319.95" cy="534" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="559" y="539" font-size="14" text-anchor="end" font-weight="700" fill="#145f88">0.96 [0.94, 0.98]</text>
+<text x="583" y="428" font-size="15" text-anchor="start" font-weight="700" fill="#a54b15">Teammate</text>
+<line x1="613.08" y1="457" x2="613.08" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="613.08" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.85×</text>
+<line x1="655.79" y1="457" x2="655.79" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="655.79" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.9×</text>
+<line x1="698.5" y1="457" x2="698.5" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="698.5" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.95×</text>
+<line x1="741.21" y1="457" x2="741.21" y2="547" stroke="#8b9396" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="741.21" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">1×</text>
+<line x1="783.92" y1="457" x2="783.92" y2="547" stroke="#d5dadd" stroke-width="1"/>
+<text x="783.92" y="450" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">1.05×</text>
+<line x1="735.99" y1="470" x2="769.46" y2="470" stroke="#a54b15" stroke-width="1.7"/>
+<line x1="735.99" y1="467" x2="735.99" y2="473" stroke="#a54b15" stroke-width="1.2"/>
+<line x1="769.46" y1="467" x2="769.46" y2="473" stroke="#a54b15" stroke-width="1.2"/>
+<circle cx="752.57" cy="470" r="3" stroke="#a54b15" stroke-width="1.5" fill="white"/>
+<text x="944" y="475" font-size="14" text-anchor="end" font-weight="700" fill="#a54b15">1.01 [0.99, 1.03]</text>
+<line x1="740.66" y1="502" x2="770.39" y2="502" stroke="#a54b15" stroke-width="1.7"/>
+<line x1="740.66" y1="499" x2="740.66" y2="505" stroke="#a54b15" stroke-width="1.2"/>
+<line x1="770.39" y1="499" x2="770.39" y2="505" stroke="#a54b15" stroke-width="1.2"/>
+<circle cx="755.4" cy="502" r="3" stroke="#a54b15" stroke-width="1.5" fill="white"/>
+<text x="944" y="507" font-size="14" text-anchor="end" font-weight="700" fill="#a54b15">1.02 [1.00, 1.03]</text>
+<line x1="730.57" y1="534" x2="774.17" y2="534" stroke="#a54b15" stroke-width="1.7"/>
+<line x1="730.57" y1="531" x2="730.57" y2="537" stroke="#a54b15" stroke-width="1.2"/>
+<line x1="774.17" y1="531" x2="774.17" y2="537" stroke="#a54b15" stroke-width="1.2"/>
+<circle cx="752.1" cy="534" r="3" stroke="#a54b15" stroke-width="1.5" fill="white"/>
+<text x="944" y="539" font-size="14" text-anchor="end" font-weight="700" fill="#a54b15">1.01 [0.99, 1.04]</text>
+<line x1="3" y1="570" x2="955" y2="570" stroke="#d5dadd" stroke-width="1"/>
+<text x="3" y="599" font-size="17" text-anchor="start" font-weight="700" fill="#292d2e">C More posts in a week</text>
+<text x="3" y="622" font-size="14" text-anchor="start" font-weight="400" fill="#525c60">I compare each person’s weeks with their own one-post weeks. I fit the two models separately.</text>
+<text x="198" y="653" font-size="15" text-anchor="start" font-weight="700" fill="#145f88">Weekly total  ·  45,957 person-weeks</text>
+<line x1="223.42" y1="684" x2="223.42" y2="775" stroke="#8b9396" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="223.42" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">1×</text>
+<line x1="285.55" y1="684" x2="285.55" y2="775" stroke="#d5dadd" stroke-width="1"/>
+<text x="285.55" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">2×</text>
+<line x1="347.67" y1="684" x2="347.67" y2="775" stroke="#d5dadd" stroke-width="1"/>
+<text x="347.67" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">3×</text>
+<line x1="409.79" y1="684" x2="409.79" y2="775" stroke="#d5dadd" stroke-width="1"/>
+<text x="409.79" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">4×</text>
+<text x="3" y="702" font-size="14" text-anchor="start" font-weight="400" fill="#292d2e">2 posts vs. 1</text>
+<line x1="278.29" y1="697" x2="282.95" y2="697" stroke="#145f88" stroke-width="1.7"/>
+<line x1="278.29" y1="694" x2="278.29" y2="700" stroke="#145f88" stroke-width="1.2"/>
+<line x1="282.95" y1="694" x2="282.95" y2="700" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="280.6" cy="697" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="559" y="702" font-size="14" text-anchor="end" font-weight="700" fill="#145f88">1.92 [1.88, 1.96]</text>
+<text x="3" y="734" font-size="14" text-anchor="start" font-weight="400" fill="#292d2e">3 posts vs. 1</text>
+<line x1="325.61" y1="729" x2="336.21" y2="729" stroke="#145f88" stroke-width="1.7"/>
+<line x1="325.61" y1="726" x2="325.61" y2="732" stroke="#145f88" stroke-width="1.2"/>
+<line x1="336.21" y1="726" x2="336.21" y2="732" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="330.83" cy="729" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="559" y="734" font-size="14" text-anchor="end" font-weight="700" fill="#145f88">2.73 [2.65, 2.82]</text>
+<text x="3" y="766" font-size="14" text-anchor="start" font-weight="400" fill="#292d2e">4–5 posts vs. 1</text>
+<line x1="382.21" y1="761" x2="399.6" y2="761" stroke="#145f88" stroke-width="1.7"/>
+<line x1="382.21" y1="758" x2="382.21" y2="764" stroke="#145f88" stroke-width="1.2"/>
+<line x1="399.6" y1="758" x2="399.6" y2="764" stroke="#145f88" stroke-width="1.2"/>
+<circle cx="390.74" cy="761" r="3" stroke="#145f88" stroke-width="1.5" fill="#145f88"/>
+<text x="559" y="766" font-size="14" text-anchor="end" font-weight="700" fill="#145f88">3.69 [3.56, 3.84]</text>
+<text x="583" y="653" font-size="15" text-anchor="start" font-weight="700" fill="#147467">Per post  ·  86,143 posts</text>
+<line x1="596" y1="684" x2="596" y2="775" stroke="#d5dadd" stroke-width="1"/>
+<text x="596" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.7×</text>
+<line x1="658.12" y1="684" x2="658.12" y2="775" stroke="#d5dadd" stroke-width="1"/>
+<text x="658.12" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.8×</text>
+<line x1="720.24" y1="684" x2="720.24" y2="775" stroke="#d5dadd" stroke-width="1"/>
+<text x="720.24" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">0.9×</text>
+<line x1="782.36" y1="684" x2="782.36" y2="775" stroke="#8b9396" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="782.36" y="677" font-size="13" text-anchor="middle" font-weight="400" fill="#525c60">1×</text>
+<line x1="712.12" y1="697" x2="730.41" y2="697" stroke="#147467" stroke-width="1.7"/>
+<line x1="712.12" y1="694" x2="712.12" y2="700" stroke="#147467" stroke-width="1.2"/>
+<line x1="730.41" y1="694" x2="730.41" y2="700" stroke="#147467" stroke-width="1.2"/>
+<circle cx="721.19" cy="697" r="3" stroke="#147467" stroke-width="1.5" fill="#147467"/>
+<text x="944" y="702" font-size="14" text-anchor="end" font-weight="700" fill="#147467">0.90 [0.89, 0.92]</text>
+<line x1="668.26" y1="729" x2="691.23" y2="729" stroke="#147467" stroke-width="1.7"/>
+<line x1="668.26" y1="726" x2="668.26" y2="732" stroke="#147467" stroke-width="1.2"/>
+<line x1="691.23" y1="726" x2="691.23" y2="732" stroke="#147467" stroke-width="1.2"/>
+<circle cx="679.62" cy="729" r="3" stroke="#147467" stroke-width="1.5" fill="#147467"/>
+<text x="944" y="734" font-size="14" text-anchor="end" font-weight="700" fill="#147467">0.83 [0.82, 0.85]</text>
+<line x1="632.62" y1="761" x2="657.89" y2="761" stroke="#147467" stroke-width="1.7"/>
+<line x1="632.62" y1="758" x2="632.62" y2="764" stroke="#147467" stroke-width="1.2"/>
+<line x1="657.89" y1="758" x2="657.89" y2="764" stroke="#147467" stroke-width="1.2"/>
+<circle cx="645.09" cy="761" r="3" stroke="#147467" stroke-width="1.5" fill="#147467"/>
+<text x="944" y="766" font-size="14" text-anchor="end" font-weight="700" fill="#147467">0.78 [0.76, 0.80]</text>
+<text x="3" y="803" font-size="14" text-anchor="start" font-weight="400" fill="#525c60">B and C   Multipliers on one plus reactions. The axes in C differ. All intervals in this figure are clustered by company.</text>
+</svg>

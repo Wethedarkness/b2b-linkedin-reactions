@@ -1,0 +1,7 @@
+median of person medians, with follower count (paper [45.50, 55.00]) | point 50.5 | lower ends over 10 seeds: 45.5, 45.99, 46 | upper ends: 55, 56
+median of person medians, without (paper [23.50, 27.00]) | point 25.25 | lower ends over 10 seeds: 23.5, 23.74, 23.75, 24 | upper ends: 27
+employees, with count (paper [149, 216]) | point 173 | lower ends over 10 seeds: 145, 148.9, 149 | upper ends: 216
+employees, without (paper [596, 683]) | point 625 | lower ends over 10 seeds: 595, 596 | upper ends: 683
+page followers, with count (paper [22,566, 31,812]) | point 27682 | lower ends over 10 seeds: 22418, 22492, 22566 | upper ends: 31812
+per-1,000 rate, middle third (paper [6.36, 7.97]) | point 7.3904794970278616 | lower ends over 10 seeds: 6.29, 6.36, 6.37, 6.38, 6.43 | upper ends: 7.95, 7.96, 7.97, 7.99, 8.02
+per-1,000 rate, top third (paper [3.73, 5.08]) | point 4.419661209153214 | lower ends over 10 seeds: 3.7, 3.73 | upper ends: 5.06, 5.08

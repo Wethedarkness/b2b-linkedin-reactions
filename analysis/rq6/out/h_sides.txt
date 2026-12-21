@@ -1,0 +1,81 @@
+H. DIRECTION COUNTS (reactions).
+
+H1. people with 10+ posts in the year: by-year side of 1 ("+" interval above 1, "-" below, "0" includes 1) and the two periods
+trait                   2021  2022  2023  2024  2025  2026   2021-22   2025-26   same side (point)   both intervals clear
+format: 1-2 images         +     +     +     +     +     +         +         +        true                true
+@H1.clearYears.format: 1-2 images	6					years (of 6) with the reactions interval clearly on one side of 1, format: 1-2 images (people with 10+ posts in the year)
+format: 3+ images          +     +     +     +     +     +         +         +        true                true
+@H1.clearYears.format: 3+ images	6					years (of 6) with the reactions interval clearly on one side of 1, format: 3+ images (people with 10+ posts in the year)
+format: video              0     0     +     +     +     +         0         +        true               false
+@H1.clearYears.format: video	4					years (of 6) with the reactions interval clearly on one side of 1, format: video (people with 10+ posts in the year)
+format: link card          -     -     -     -     -     -         -         -        true                true
+@H1.clearYears.format: link card	6					years (of 6) with the reactions interval clearly on one side of 1, format: link card (people with 10+ posts in the year)
+length: 300-799            +     +     +     +     +     +         +         +        true                true
+@H1.clearYears.length: 300-799	6					years (of 6) with the reactions interval clearly on one side of 1, length: 300-799 (people with 10+ posts in the year)
+length: 800-1499           +     +     +     +     +     +         +         +        true                true
+@H1.clearYears.length: 800-1499	6					years (of 6) with the reactions interval clearly on one side of 1, length: 800-1499 (people with 10+ posts in the year)
+length: 1500+              +     +     +     +     +     +         +         +        true                true
+@H1.clearYears.length: 1500+	6					years (of 6) with the reactions interval clearly on one side of 1, length: 1500+ (people with 10+ posts in the year)
+ends with ?                -     -     -     -     -     -         -         -        true                true
+@H1.clearYears.ends with ?	6					years (of 6) with the reactions interval clearly on one side of 1, ends with ? (people with 10+ posts in the year)
+hashtags                   0     -     -     -     -     -         0         -        true               false
+@H1.clearYears.hashtags	5					years (of 6) with the reactions interval clearly on one side of 1, hashtags (people with 10+ posts in the year)
+link in text               -     -     -     -     -     -         -         -        true                true
+@H1.clearYears.link in text	6					years (of 6) with the reactions interval clearly on one side of 1, link in text (people with 10+ posts in the year)
+rows with the interval on the same side of 1 in all six years: 8 of 10 | rows never clearly on opposite sides: 10 of 10 | rows with the point estimate on the same side in 2021-22 and 2025-26: 10 of 10 | rows with both period intervals clear and on the same side: 8 of 10
+@H1.all6	8			112578	1067	trait rows (of 10) whose reactions interval is on the same side of 1 in all six years (people with 10+ posts in the year)
+@H1.noOpp	10			112578	1067	trait rows (of 10) never clearly on opposite sides of 1 across years (people with 10+ posts in the year)
+@H1.samePoint	10			80057	1037	trait rows (of 10) with the point estimate on the same side of 1 in 2021-22 and 2025-26 (people with 10+ posts in the year)
+@H1.bothClear	8			80057	1037	trait rows (of 10) with both period intervals excluding 1 on the same side (people with 10+ posts in the year)
+moved after Holm (0): none
+did not move, ratio interval inside 0.80-1.25 (5): format: 1-2 images; format: 3+ images; length: 300-799; hashtags; link in text
+not determined (5): format: video; format: link card; length: 800-1499; length: 1500+; ends with ?
+unadjusted p < 0.05 (5): format: 1-2 images; format: link card; length: 800-1499; length: 1500+; ends with ?
+rows whose 2025-26 multiplier is closer to 1 than the 2021-22 one (8): format: 1-2 images; format: 3+ images; format: link card; length: 300-799; length: 800-1499; length: 1500+; ends with ?; link in text
+@H1.moved	0			80057	1037	trait rows (of 10) that moved after Holm (people with 10+ posts in the year)
+@H1.inside	5			80057	1037	trait rows (of 10) not moved with the ratio interval inside 0.80-1.25 (people with 10+ posts in the year)
+@H1.notDetermined	5			80057	1037	trait rows (of 10) not moved but with a ratio interval reaching outside 0.80-1.25 (people with 10+ posts in the year)
+@H1.rawSig	5			80057	1037	trait rows (of 10) with unadjusted p < 0.05 for the change (people with 10+ posts in the year)
+@H1.toward1	8			80057	1037	trait rows (of 10) whose 2025-26 multiplier is closer to 1 than the 2021-22 one (people with 10+ posts in the year)
+@H1.minHolm	0.123710			80057	1037	smallest Holm-adjusted p across the 10 rows (people with 10+ posts in the year)
+smallest Holm p: 0.1237
+
+H2. balanced panel: by-year side of 1 ("+" interval above 1, "-" below, "0" includes 1) and the two periods
+trait                   2021  2022  2023  2024  2025  2026   2021-22   2025-26   same side (point)   both intervals clear
+format: 1-2 images         +     +     +     +     +     +         +         +        true                true
+@H2.clearYears.format: 1-2 images	6					years (of 6) with the reactions interval clearly on one side of 1, format: 1-2 images (balanced panel)
+format: 3+ images          +     +     +     +     +     +         +         +        true                true
+@H2.clearYears.format: 3+ images	6					years (of 6) with the reactions interval clearly on one side of 1, format: 3+ images (balanced panel)
+format: video              0     0     0     0     0     0         0         0        true               false
+@H2.clearYears.format: video	0					years (of 6) with the reactions interval clearly on one side of 1, format: video (balanced panel)
+format: link card          -     -     -     -     -     -         -         -        true                true
+@H2.clearYears.format: link card	6					years (of 6) with the reactions interval clearly on one side of 1, format: link card (balanced panel)
+length: 300-799            +     +     +     +     +     +         +         +        true                true
+@H2.clearYears.length: 300-799	6					years (of 6) with the reactions interval clearly on one side of 1, length: 300-799 (balanced panel)
+length: 800-1499           +     +     +     +     +     +         +         +        true                true
+@H2.clearYears.length: 800-1499	6					years (of 6) with the reactions interval clearly on one side of 1, length: 800-1499 (balanced panel)
+length: 1500+              +     +     +     +     +     +         +         +        true                true
+@H2.clearYears.length: 1500+	6					years (of 6) with the reactions interval clearly on one side of 1, length: 1500+ (balanced panel)
+ends with ?                -     -     -     -     -     -         -         -        true                true
+@H2.clearYears.ends with ?	6					years (of 6) with the reactions interval clearly on one side of 1, ends with ? (balanced panel)
+hashtags                   0     -     0     -     -     0         0         -        true               false
+@H2.clearYears.hashtags	3					years (of 6) with the reactions interval clearly on one side of 1, hashtags (balanced panel)
+link in text               -     -     -     -     -     -         -         -        true                true
+@H2.clearYears.link in text	6					years (of 6) with the reactions interval clearly on one side of 1, link in text (balanced panel)
+rows with the interval on the same side of 1 in all six years: 8 of 10 | rows never clearly on opposite sides: 10 of 10 | rows with the point estimate on the same side in 2021-22 and 2025-26: 10 of 10 | rows with both period intervals clear and on the same side: 8 of 10
+@H2.all6	8			48626	266	trait rows (of 10) whose reactions interval is on the same side of 1 in all six years (balanced panel)
+@H2.noOpp	10			48626	266	trait rows (of 10) never clearly on opposite sides of 1 across years (balanced panel)
+@H2.samePoint	10			31427	266	trait rows (of 10) with the point estimate on the same side of 1 in 2021-22 and 2025-26 (balanced panel)
+@H2.bothClear	8			31427	266	trait rows (of 10) with both period intervals excluding 1 on the same side (balanced panel)
+moved after Holm (4): format: 1-2 images; length: 300-799; length: 800-1499; length: 1500+
+did not move, ratio interval inside 0.80-1.25 (3): format: link card; hashtags; link in text
+not determined (3): format: 3+ images; format: video; ends with ?
+unadjusted p < 0.05 (4): format: 1-2 images; length: 300-799; length: 800-1499; length: 1500+
+rows whose 2025-26 multiplier is closer to 1 than the 2021-22 one (7): format: 1-2 images; format: 3+ images; format: video; length: 300-799; length: 800-1499; length: 1500+; ends with ?
+@H2.moved	4			31427	266	trait rows (of 10) that moved after Holm (balanced panel)
+@H2.inside	3			31427	266	trait rows (of 10) not moved with the ratio interval inside 0.80-1.25 (balanced panel)
+@H2.notDetermined	3			31427	266	trait rows (of 10) not moved but with a ratio interval reaching outside 0.80-1.25 (balanced panel)
+@H2.rawSig	4			31427	266	trait rows (of 10) with unadjusted p < 0.05 for the change (balanced panel)
+@H2.toward1	7			31427	266	trait rows (of 10) whose 2025-26 multiplier is closer to 1 than the 2021-22 one (balanced panel)
+@H2.minHolm	0.00476067			31427	266	smallest Holm-adjusted p across the 10 rows (balanced panel)
+smallest Holm p: 0.0048

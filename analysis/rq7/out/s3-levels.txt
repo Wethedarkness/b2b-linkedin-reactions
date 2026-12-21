@@ -1,0 +1,19 @@
+RQ7 levels and coverage. Run 2026-12-18T04:19:28.847Z. Locked sample: 90944 posts, 2303 people, 587 companies. Brackets are 95% percentile-bootstrap intervals for the median (companies resampled 10,000 times, seed 7).
+-- companies with 2+ people in the locked sample: 360 companies, 2079 people
+LEVEL 2+ | typical post (geometric mean of 1+reactions) of the median OTHER person divided by that of the person with the highest typical post, median across 360 companies: 0.317 [0.288, 0.349]
+LEVEL 2+ | typical post of the SECOND person divided by the top person's, median across 360 companies: 0.598 [0.570, 0.648]
+LEVEL 2+ | share of the company's sample reactions that came from the person with the most reactions, median across 360 companies: 0.554 [0.516, 0.584]
+LEVEL 2+ | share of the company's sample posts written by its most frequent poster, median across 360 companies: 0.409 [0.373, 0.453]
+-- companies with 3+ people in the locked sample: 259 companies, 1877 people
+LEVEL 3+ | typical post (geometric mean of 1+reactions) of the median OTHER person divided by that of the person with the highest typical post, median across 259 companies: 0.283 [0.252, 0.311]
+LEVEL 3+ | typical post of the SECOND person divided by the top person's, median across 259 companies: 0.654 [0.595, 0.685]
+LEVEL 3+ | share of the company's sample reactions that came from the person with the most reactions, median across 259 companies: 0.456 [0.434, 0.490]
+LEVEL 3+ | share of the company's sample posts written by its most frequent poster, median across 259 companies: 0.314 [0.290, 0.340]
+-- companies with 5+ people in the locked sample: 168 companies, 1563 people
+LEVEL 5+ | typical post (geometric mean of 1+reactions) of the median OTHER person divided by that of the person with the highest typical post, median across 168 companies: 0.244 [0.193, 0.279]
+LEVEL 5+ | typical post of the SECOND person divided by the top person's, median across 168 companies: 0.656 [0.594, 0.701]
+LEVEL 5+ | share of the company's sample reactions that came from the person with the most reactions, median across 168 companies: 0.395 [0.368, 0.417]
+LEVEL 5+ | share of the company's sample posts written by its most frequent poster, median across 168 companies: 0.247 [0.223, 0.270]
+COVERAGE | tracked people with any own post divided by the employee count, median across 589 companies with an employee count (of 748): 0.100 [0.091, 0.116]
+TEAM | tracked people with any own post per company, median across 748 companies: 9 (middle half 2 to 28)
+COMPANY-WEEKS with a tracked original: 29950 | people posting that week: 1 = 54.1%, 2 = 19.1%, 3+ = 26.8%

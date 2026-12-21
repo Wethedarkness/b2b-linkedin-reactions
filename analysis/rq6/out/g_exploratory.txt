@@ -1,0 +1,254 @@
+G. EXPLORATORY checks (added after seeing B, C, F).
+
+G1. adjacent-year placebo, reactions, people with 10+ posts in each year, person-by-year + month fixed effects. cell = ratio of multipliers, later year over earlier year
+trait                           2021->2022          2022->2023          2023->2024          2024->2025          2025->2026    2021-22 -> 2025-26  |ln ratio|: long vs largest adjacent
+format: 1-2 images       0.93 [0.83, 1.05]   0.96 [0.88, 1.05]   0.94 [0.87, 1.02]   1.00 [0.94, 1.07]   1.08 [1.01, 1.16]     0.91 [0.83, 1.00]  0.091 vs 0.079
+@G1.format: 1-2 images.2021-2022	0.932759	0.830117	1.04809	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, format: 1-2 images
+@G1.format: 1-2 images.2022-2023	0.960293	0.882087	1.04543	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, format: 1-2 images
+@G1.format: 1-2 images.2023-2024	0.938428	0.867478	1.01518	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, format: 1-2 images
+@G1.format: 1-2 images.2024-2025	1.00386	0.941015	1.07090	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, format: 1-2 images
+@G1.format: 1-2 images.2025-2026	1.08265	1.00788	1.16297	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, format: 1-2 images
+@G1.format: 1-2 images.maxadj	1.08265					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), format: 1-2 images
+format: 3+ images        0.98 [0.77, 1.25]   0.94 [0.82, 1.08]   1.05 [0.94, 1.17]   0.94 [0.86, 1.02]   1.05 [0.96, 1.15]     0.94 [0.82, 1.07]  0.067 vs 0.067
+@G1.format: 3+ images.2021-2022	0.979328	0.765940	1.25216	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, format: 3+ images
+@G1.format: 3+ images.2022-2023	0.943714	0.822979	1.08216	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, format: 3+ images
+@G1.format: 3+ images.2023-2024	1.05162	0.943188	1.17252	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, format: 3+ images
+@G1.format: 3+ images.2024-2025	0.935476	0.858977	1.01879	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, format: 3+ images
+@G1.format: 3+ images.2025-2026	1.05148	0.961266	1.15015	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, format: 3+ images
+@G1.format: 3+ images.maxadj	1.06897					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), format: 3+ images
+format: video            0.97 [0.82, 1.15]   1.12 [0.89, 1.42]   0.98 [0.82, 1.17]   0.95 [0.85, 1.05]   1.13 [1.03, 1.24]     1.10 [0.95, 1.27]  0.094 vs 0.124
+@G1.format: video.2021-2022	0.970298	0.820694	1.14717	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, format: video
+@G1.format: video.2022-2023	1.12456	0.889015	1.42252	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, format: video
+@G1.format: video.2023-2024	0.979370	0.816826	1.17426	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, format: video
+@G1.format: video.2024-2025	0.947566	0.853636	1.05183	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, format: video
+@G1.format: video.2025-2026	1.13238	1.03116	1.24354	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, format: video
+@G1.format: video.maxadj	1.13238					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), format: video
+format: link card        0.86 [0.75, 1.00]   1.23 [1.09, 1.39]   0.92 [0.84, 1.02]   1.03 [0.95, 1.11]   1.13 [1.03, 1.23]     1.16 [1.04, 1.29]  0.148 vs 0.209
+@G1.format: link card.2021-2022	0.863055	0.747493	0.996483	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, format: link card
+@G1.format: link card.2022-2023	1.23256	1.09416	1.38847	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, format: link card
+@G1.format: link card.2023-2024	0.924576	0.838418	1.01959	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, format: link card
+@G1.format: link card.2024-2025	1.02803	0.951850	1.11030	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, format: link card
+@G1.format: link card.2025-2026	1.12622	1.03490	1.22561	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, format: link card
+@G1.format: link card.maxadj	1.23256					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), format: link card
+length: 300-799          1.05 [0.96, 1.15]   1.00 [0.93, 1.07]   0.97 [0.91, 1.03]   0.97 [0.92, 1.03]   0.95 [0.90, 1.00]     0.94 [0.87, 1.01]  0.065 vs 0.050
+@G1.length: 300-799.2021-2022	1.05061	0.957926	1.15226	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, length: 300-799
+@G1.length: 300-799.2022-2023	0.996721	0.927249	1.07140	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, length: 300-799
+@G1.length: 300-799.2023-2024	0.969264	0.910702	1.03159	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, length: 300-799
+@G1.length: 300-799.2024-2025	0.971625	0.919909	1.02625	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, length: 300-799
+@G1.length: 300-799.2025-2026	0.951056	0.904361	1.00016	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, length: 300-799
+@G1.length: 300-799.maxadj	1.05146					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), length: 300-799
+length: 800-1499         1.05 [0.94, 1.18]   0.98 [0.89, 1.07]   0.97 [0.89, 1.05]   0.98 [0.91, 1.06]   0.88 [0.83, 0.94]     0.90 [0.81, 0.99]  0.110 vs 0.125
+@G1.length: 800-1499.2021-2022	1.05066	0.935576	1.17989	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, length: 800-1499
+@G1.length: 800-1499.2022-2023	0.977968	0.891648	1.07265	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, length: 800-1499
+@G1.length: 800-1499.2023-2024	0.968707	0.892978	1.05086	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, length: 800-1499
+@G1.length: 800-1499.2024-2025	0.983475	0.913447	1.05887	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, length: 800-1499
+@G1.length: 800-1499.2025-2026	0.882904	0.830801	0.938275	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, length: 800-1499
+@G1.length: 800-1499.maxadj	1.13263					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), length: 800-1499
+length: 1500+            1.07 [0.84, 1.37]   1.00 [0.83, 1.21]   0.88 [0.77, 1.01]   0.95 [0.86, 1.06]   0.93 [0.85, 1.02]     0.83 [0.70, 0.97]  0.190 vs 0.130
+@G1.length: 1500+.2021-2022	1.07126	0.839817	1.36648	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, length: 1500+
+@G1.length: 1500+.2022-2023	0.998911	0.827450	1.20590	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, length: 1500+
+@G1.length: 1500+.2023-2024	0.878037	0.766148	1.00627	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, length: 1500+
+@G1.length: 1500+.2024-2025	0.953816	0.857898	1.06046	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, length: 1500+
+@G1.length: 1500+.2025-2026	0.930160	0.846910	1.02159	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, length: 1500+
+@G1.length: 1500+.maxadj	1.13890					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), length: 1500+
+ends with ?              0.89 [0.72, 1.10]   1.02 [0.84, 1.23]   1.09 [0.94, 1.26]   1.11 [0.99, 1.25]   1.00 [0.92, 1.08]     1.17 [1.03, 1.33]  0.157 vs 0.119
+@G1.ends with ?.2021-2022	0.887499	0.716807	1.09884	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, ends with ?
+@G1.ends with ?.2022-2023	1.01608	0.840821	1.22787	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, ends with ?
+@G1.ends with ?.2023-2024	1.08948	0.940997	1.26140	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, ends with ?
+@G1.ends with ?.2024-2025	1.11038	0.989121	1.24651	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, ends with ?
+@G1.ends with ?.2025-2026	0.998562	0.919907	1.08394	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, ends with ?
+@G1.ends with ?.maxadj	1.12676					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), ends with ?
+hashtags                 0.94 [0.86, 1.04]   1.00 [0.93, 1.09]   0.97 [0.90, 1.05]   0.99 [0.93, 1.06]   1.06 [0.99, 1.14]     0.97 [0.90, 1.04]  0.033 vs 0.057
+@G1.hashtags.2021-2022	0.944267	0.856355	1.04120	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, hashtags
+@G1.hashtags.2022-2023	1.00442	0.926928	1.08838	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, hashtags
+@G1.hashtags.2023-2024	0.970017	0.898840	1.04683	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, hashtags
+@G1.hashtags.2024-2025	0.994704	0.929571	1.06440	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, hashtags
+@G1.hashtags.2025-2026	1.05767	0.985508	1.13511	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, hashtags
+@G1.hashtags.maxadj	1.05902					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), hashtags
+link in text             0.91 [0.80, 1.04]   1.10 [0.97, 1.24]   0.95 [0.86, 1.05]   1.10 [1.02, 1.17]   0.98 [0.92, 1.05]     1.09 [0.99, 1.19]  0.083 vs 0.094
+@G1.link in text.2021-2022	0.912897	0.798397	1.04382	19594	383	EXPLORATORY adjacent-year ratio of multipliers 2022 over 2021, link in text
+@G1.link in text.2022-2023	1.09890	0.971148	1.24345	24122	489	EXPLORATORY adjacent-year ratio of multipliers 2023 over 2022, link in text
+@G1.link in text.2023-2024	0.949982	0.860889	1.04830	32521	624	EXPLORATORY adjacent-year ratio of multipliers 2024 over 2023, link in text
+@G1.link in text.2024-2025	1.09522	1.02128	1.17452	47263	915	EXPLORATORY adjacent-year ratio of multipliers 2025 over 2024, link in text
+@G1.link in text.2025-2026	0.982455	0.919786	1.04939	60463	994	EXPLORATORY adjacent-year ratio of multipliers 2026 over 2025, link in text
+@G1.link in text.maxadj	1.09890					EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), link in text
+omnibus chi2(10)              9.4 p=0.4901       26.2 p=0.0034       17.2 p=0.0705       16.9 p=0.0770       31.9 p=0.0004        64.9 p=4.2e-10
+posts / people                 19594 / 383         24122 / 489         32521 / 624         47263 / 915         60463 / 994          80057 / 1037
+adjacent-year cells with unadjusted p < 0.05: 7 of 50 (2.5 expected by chance)
+@G1.nsig	7					EXPLORATORY adjacent-year trait cells (of 50) with unadjusted p < 0.05
+@G1.omnibus.2021-2022.chi2	9.44924			19594	383	EXPLORATORY omnibus chi2(10), 2021 vs 2022
+@G1.omnibus.2021-2022.p	0.490064			19594	383	EXPLORATORY omnibus p, 2021 vs 2022
+@G1.omnibus.2022-2023.chi2	26.2281			24122	489	EXPLORATORY omnibus chi2(10), 2022 vs 2023
+@G1.omnibus.2022-2023.p	0.00344525			24122	489	EXPLORATORY omnibus p, 2022 vs 2023
+@G1.omnibus.2023-2024.chi2	17.1812			32521	624	EXPLORATORY omnibus chi2(10), 2023 vs 2024
+@G1.omnibus.2023-2024.p	0.0704502			32521	624	EXPLORATORY omnibus p, 2023 vs 2024
+@G1.omnibus.2024-2025.chi2	16.8806			47263	915	EXPLORATORY omnibus chi2(10), 2024 vs 2025
+@G1.omnibus.2024-2025.p	0.0770492			47263	915	EXPLORATORY omnibus p, 2024 vs 2025
+@G1.omnibus.2025-2026.chi2	31.8770			60463	994	EXPLORATORY omnibus chi2(10), 2025 vs 2026
+@G1.omnibus.2025-2026.p	0.000419777			60463	994	EXPLORATORY omnibus p, 2025 vs 2026
+@G1.omnibus.long.chi2	64.8943			80057	1037	EXPLORATORY omnibus chi2(10), 2021-22 vs 2025-26, person-by-year fixed effects
+@G1.omnibus.long.p	4.24652e-10			80057	1037	EXPLORATORY omnibus p, 2021-22 vs 2025-26, person-by-year fixed effects
+
+G1b. adjacent-year placebo on the BALANCED panel (same 266 people)
+trait                           2021->2022          2022->2023          2023->2024          2024->2025          2025->2026
+format: 1-2 images       0.90 [0.80, 1.02]   1.00 [0.90, 1.10]   0.89 [0.80, 0.99]   1.04 [0.94, 1.16]   0.97 [0.88, 1.07]
+format: 3+ images        0.96 [0.75, 1.23]   0.97 [0.84, 1.12]   0.99 [0.86, 1.14]   0.96 [0.84, 1.10]   0.96 [0.85, 1.09]
+format: video            0.95 [0.80, 1.12]   0.96 [0.81, 1.15]   1.05 [0.93, 1.18]   0.94 [0.82, 1.07]   0.94 [0.83, 1.06]
+format: link card        0.88 [0.76, 1.02]   1.12 [0.98, 1.27]   0.86 [0.76, 0.98]   1.06 [0.95, 1.18]   1.03 [0.90, 1.19]
+length: 300-799          1.03 [0.94, 1.12]   0.97 [0.90, 1.05]   0.98 [0.91, 1.05]   0.94 [0.86, 1.02]   0.94 [0.86, 1.03]
+length: 800-1499         1.05 [0.94, 1.18]   0.95 [0.86, 1.04]   0.99 [0.91, 1.09]   0.93 [0.83, 1.04]   0.92 [0.83, 1.03]
+length: 1500+            1.06 [0.82, 1.37]   0.87 [0.73, 1.03]   0.89 [0.77, 1.03]   1.01 [0.88, 1.15]   0.92 [0.80, 1.06]
+ends with ?              0.96 [0.79, 1.16]   0.93 [0.75, 1.14]   1.15 [0.96, 1.39]   1.01 [0.85, 1.20]   1.07 [0.89, 1.28]
+hashtags                 0.92 [0.82, 1.03]   1.07 [0.99, 1.15]   0.94 [0.87, 1.02]   0.94 [0.84, 1.05]   1.10 [0.97, 1.25]
+link in text             0.97 [0.84, 1.13]   1.05 [0.92, 1.19]   0.94 [0.85, 1.03]   1.07 [0.98, 1.17]   0.90 [0.80, 1.03]
+omnibus chi2(10)              8.7 p=0.5615       13.0 p=0.2230       37.0 p=5.8e-5       12.1 p=0.2766       11.7 p=0.3086
+adjacent-year cells with unadjusted p < 0.05: 2 of 50
+@G1b.nsig	2				266	EXPLORATORY balanced panel adjacent-year cells (of 50) with unadjusted p < 0.05
+
+G2. format baseline = 1-2 images instead of text only (text only hides PDFs). change test as B2 (main sample) and C2 (balanced)
+  main sample (10+ posts): posts 80057, people 1037. trait (vs 1-2 images) | 2021-22 | 2025-26 | ratio | p | Holm p (m=10)
+  format: text only        0.69 [0.63, 0.75]   0.76 [0.72, 0.79]   1.10 [1.00, 1.20]    0.0452    0.2259
+@G2.main.format: text only.early	0.687469	0.630648	0.749408	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: text only (main sample (10+ posts))
+@G2.main.format: text only.late	0.755145	0.721056	0.790845	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: text only (main sample (10+ posts))
+@G2.main.format: text only.ratio	1.09844	1.00202	1.20415	80057	1037	EXPLORATORY ratio of multipliers vs 1-2 images, format: text only (main sample (10+ posts))
+@G2.main.format: text only.holm	0.225895			80057	1037	EXPLORATORY Holm p, baseline 1-2 images, format: text only (main sample (10+ posts))
+  format: 3+ images        1.42 [1.26, 1.61]   1.44 [1.39, 1.50]   1.01 [0.90, 1.15]    0.8178    0.8178
+@G2.main.format: 3+ images.early	1.42308	1.25978	1.60756	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: 3+ images (main sample (10+ posts))
+@G2.main.format: 3+ images.late	1.44364	1.38591	1.50378	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: 3+ images (main sample (10+ posts))
+@G2.main.format: 3+ images.ratio	1.01445	0.897900	1.14612	80057	1037	EXPLORATORY ratio of multipliers vs 1-2 images, format: 3+ images (main sample (10+ posts))
+@G2.main.format: 3+ images.holm	0.817822			80057	1037	EXPLORATORY Holm p, baseline 1-2 images, format: 3+ images (main sample (10+ posts))
+  format: video            0.77 [0.69, 0.85]   0.91 [0.86, 0.97]   1.19 [1.06, 1.33]    0.0035    0.0311
+@G2.main.format: video.early	0.769423	0.694223	0.852770	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: video (main sample (10+ posts))
+@G2.main.format: video.late	0.912516	0.862302	0.965653	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: video (main sample (10+ posts))
+@G2.main.format: video.ratio	1.18597	1.05784	1.32963	80057	1037	EXPLORATORY ratio of multipliers vs 1-2 images, format: video (main sample (10+ posts))
+@G2.main.format: video.holm	0.0311134			80057	1037	EXPLORATORY Holm p, baseline 1-2 images, format: video (main sample (10+ posts))
+  format: link card        0.42 [0.39, 0.46]   0.54 [0.51, 0.56]   1.26 [1.15, 1.39]    1.2e-6    1.2e-5
+@G2.main.format: link card.early	0.424514	0.391343	0.460497	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: link card (main sample (10+ posts))
+@G2.main.format: link card.late	0.535636	0.512274	0.560064	80057	1037	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: link card (main sample (10+ posts))
+@G2.main.format: link card.ratio	1.26176	1.14858	1.38609	80057	1037	EXPLORATORY ratio of multipliers vs 1-2 images, format: link card (main sample (10+ posts))
+@G2.main.format: link card.holm	0.0000124005			80057	1037	EXPLORATORY Holm p, baseline 1-2 images, format: link card (main sample (10+ posts))
+  balanced panel: posts 31427, people 266. trait (vs 1-2 images) | 2021-22 | 2025-26 | ratio | p | Holm p (m=10)
+  format: text only        0.67 [0.60, 0.73]   0.77 [0.72, 0.83]   1.16 [1.04, 1.29]    0.0070    0.0488
+@G2.bal.format: text only.early	0.665410	0.602577	0.734794	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: text only (balanced panel)
+@G2.bal.format: text only.late	0.771521	0.719322	0.827508	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: text only (balanced panel)
+@G2.bal.format: text only.ratio	1.15947	1.04130	1.29104	31427	266	EXPLORATORY ratio of multipliers vs 1-2 images, format: text only (balanced panel)
+@G2.bal.format: text only.holm	0.0488298			31427	266	EXPLORATORY Holm p, baseline 1-2 images, format: text only (balanced panel)
+  format: 3+ images        1.40 [1.24, 1.58]   1.43 [1.32, 1.53]   1.02 [0.89, 1.16]    0.7763    1.0000
+@G2.bal.format: 3+ images.early	1.39847	1.23550	1.58293	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: 3+ images (balanced panel)
+@G2.bal.format: 3+ images.late	1.42513	1.32481	1.53306	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: 3+ images (balanced panel)
+@G2.bal.format: 3+ images.ratio	1.01907	0.894608	1.16084	31427	266	EXPLORATORY ratio of multipliers vs 1-2 images, format: 3+ images (balanced panel)
+@G2.bal.format: 3+ images.holm	1			31427	266	EXPLORATORY Holm p, baseline 1-2 images, format: 3+ images (balanced panel)
+  format: video            0.76 [0.68, 0.85]   0.77 [0.70, 0.85]   1.02 [0.88, 1.18]    0.8099    1.0000
+@G2.bal.format: video.early	0.760294	0.680910	0.848933	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: video (balanced panel)
+@G2.bal.format: video.late	0.774095	0.703088	0.852273	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: video (balanced panel)
+@G2.bal.format: video.ratio	1.01815	0.879372	1.17883	31427	266	EXPLORATORY ratio of multipliers vs 1-2 images, format: video (balanced panel)
+@G2.bal.format: video.holm	1			31427	266	EXPLORATORY Holm p, baseline 1-2 images, format: video (balanced panel)
+  format: link card        0.42 [0.39, 0.46]   0.48 [0.44, 0.52]   1.14 [1.01, 1.28]    0.0315    0.1888
+@G2.bal.format: link card.early	0.421429	0.386115	0.459972	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, format: link card (balanced panel)
+@G2.bal.format: link card.late	0.478627	0.443409	0.516642	31427	266	EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, format: link card (balanced panel)
+@G2.bal.format: link card.ratio	1.13573	1.01137	1.27537	31427	266	EXPLORATORY ratio of multipliers vs 1-2 images, format: link card (balanced panel)
+@G2.bal.format: link card.holm	0.188783			31427	266	EXPLORATORY Holm p, baseline 1-2 images, format: link card (balanced panel)
+
+G3. scale-free outcome: percentile rank (0-100, ties = mid-rank) of the post among the same person's posts that year. person-by-year + month fixed effects. cells = percentile points
+  main sample (10+ posts): posts 80057, people 1037. trait | 2021-22 points | 2025-26 points | change [95% interval] | p | Holm p (m=10)
+  format: 1-2 images          11.7 [9.0, 14.4]      10.3 [8.9, 11.7]      -1.4 [-4.2, 1.4]    0.3283    1.0000
+@G3.main.format: 1-2 images.early	11.6742	8.96801	14.3804	80057	1037	EXPLORATORY percentile-rank points 2021-22, format: 1-2 images (main sample (10+ posts))
+@G3.main.format: 1-2 images.late	10.2849	8.90760	11.6622	80057	1037	EXPLORATORY percentile-rank points 2025-26, format: 1-2 images (main sample (10+ posts))
+@G3.main.format: 1-2 images.change	-1.38932	-4.17510	1.39647	80057	1037	EXPLORATORY change in percentile-rank points, format: 1-2 images (main sample (10+ posts))
+@G3.main.format: 1-2 images.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, format: 1-2 images (main sample (10+ posts))
+  format: 3+ images          21.9 [18.0, 25.8]     25.0 [23.2, 26.9]       3.1 [-0.8, 7.0]    0.1153    1.0000
+@G3.main.format: 3+ images.early	21.8933	17.9985	25.7881	80057	1037	EXPLORATORY percentile-rank points 2021-22, format: 3+ images (main sample (10+ posts))
+@G3.main.format: 3+ images.late	25.0288	23.1806	26.8770	80057	1037	EXPLORATORY percentile-rank points 2025-26, format: 3+ images (main sample (10+ posts))
+@G3.main.format: 3+ images.change	3.13553	-0.766624	7.03768	80057	1037	EXPLORATORY change in percentile-rank points, format: 3+ images (main sample (10+ posts))
+@G3.main.format: 3+ images.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, format: 3+ images (main sample (10+ posts))
+  format: video                3.7 [-1.2, 8.6]        6.8 [4.5, 9.2]       3.1 [-1.6, 7.9]    0.1994    1.0000
+@G3.main.format: video.early	3.73031	-1.16753	8.62815	80057	1037	EXPLORATORY percentile-rank points 2021-22, format: video (main sample (10+ posts))
+@G3.main.format: video.late	6.84221	4.50995	9.17447	80057	1037	EXPLORATORY percentile-rank points 2025-26, format: video (main sample (10+ posts))
+@G3.main.format: video.change	3.11190	-1.64094	7.86474	80057	1037	EXPLORATORY change in percentile-rank points, format: video (main sample (10+ posts))
+@G3.main.format: video.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, format: video (main sample (10+ posts))
+  format: link card       -14.0 [-17.1, -10.9]   -11.5 [-13.2, -9.9]       2.5 [-0.7, 5.7]    0.1275    1.0000
+@G3.main.format: link card.early	-14.0218	-17.1484	-10.8951	80057	1037	EXPLORATORY percentile-rank points 2021-22, format: link card (main sample (10+ posts))
+@G3.main.format: link card.late	-11.5382	-13.2119	-9.86459	80057	1037	EXPLORATORY percentile-rank points 2025-26, format: link card (main sample (10+ posts))
+@G3.main.format: link card.change	2.48350	-0.710375	5.67738	80057	1037	EXPLORATORY change in percentile-rank points, format: link card (main sample (10+ posts))
+@G3.main.format: link card.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, format: link card (main sample (10+ posts))
+  length: 300-799               6.9 [5.0, 8.8]        6.6 [5.4, 7.8]      -0.3 [-2.6, 2.0]    0.8075    1.0000
+@G3.main.length: 300-799.early	6.86634	4.98029	8.75240	80057	1037	EXPLORATORY percentile-rank points 2021-22, length: 300-799 (main sample (10+ posts))
+@G3.main.length: 300-799.late	6.57587	5.35588	7.79586	80057	1037	EXPLORATORY percentile-rank points 2025-26, length: 300-799 (main sample (10+ posts))
+@G3.main.length: 300-799.change	-0.290476	-2.62721	2.04626	80057	1037	EXPLORATORY change in percentile-rank points, length: 300-799 (main sample (10+ posts))
+@G3.main.length: 300-799.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, length: 300-799 (main sample (10+ posts))
+  length: 800-1499            11.2 [8.7, 13.8]       9.6 [8.0, 11.1]      -1.7 [-4.8, 1.5]    0.2995    1.0000
+@G3.main.length: 800-1499.early	11.2358	8.65042	13.8211	80057	1037	EXPLORATORY percentile-rank points 2021-22, length: 800-1499 (main sample (10+ posts))
+@G3.main.length: 800-1499.late	9.56638	8.01970	11.1131	80057	1037	EXPLORATORY percentile-rank points 2025-26, length: 800-1499 (main sample (10+ posts))
+@G3.main.length: 800-1499.change	-1.66939	-4.82293	1.48415	80057	1037	EXPLORATORY change in percentile-rank points, length: 800-1499 (main sample (10+ posts))
+@G3.main.length: 800-1499.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, length: 800-1499 (main sample (10+ posts))
+  length: 1500+              14.9 [10.9, 18.8]      11.3 [9.2, 13.3]      -3.6 [-8.1, 0.9]    0.1177    1.0000
+@G3.main.length: 1500+.early	14.8624	10.9500	18.7749	80057	1037	EXPLORATORY percentile-rank points 2021-22, length: 1500+ (main sample (10+ posts))
+@G3.main.length: 1500+.late	11.2619	9.21552	13.3083	80057	1037	EXPLORATORY percentile-rank points 2025-26, length: 1500+ (main sample (10+ posts))
+@G3.main.length: 1500+.change	-3.60055	-8.11101	0.909915	80057	1037	EXPLORATORY change in percentile-rank points, length: 1500+ (main sample (10+ posts))
+@G3.main.length: 1500+.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, length: 1500+ (main sample (10+ posts))
+  ends with ?              -11.1 [-14.4, -7.7]    -8.5 [-10.0, -7.0]       2.6 [-1.1, 6.3]    0.1738    1.0000
+@G3.main.ends with ?.early	-11.0604	-14.4216	-7.69910	80057	1037	EXPLORATORY percentile-rank points 2021-22, ends with ? (main sample (10+ posts))
+@G3.main.ends with ?.late	-8.46258	-9.96569	-6.95947	80057	1037	EXPLORATORY percentile-rank points 2025-26, ends with ? (main sample (10+ posts))
+@G3.main.ends with ?.change	2.59778	-1.14607	6.34162	80057	1037	EXPLORATORY change in percentile-rank points, ends with ? (main sample (10+ posts))
+@G3.main.ends with ?.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, ends with ? (main sample (10+ posts))
+  hashtags                    -1.4 [-3.1, 0.4]     -2.7 [-3.9, -1.4]      -1.3 [-3.6, 0.9]    0.2390    1.0000
+@G3.main.hashtags.early	-1.35432	-3.10258	0.393930	80057	1037	EXPLORATORY percentile-rank points 2021-22, hashtags (main sample (10+ posts))
+@G3.main.hashtags.late	-2.68881	-3.93658	-1.44104	80057	1037	EXPLORATORY percentile-rank points 2025-26, hashtags (main sample (10+ posts))
+@G3.main.hashtags.change	-1.33449	-3.55580	0.886823	80057	1037	EXPLORATORY change in percentile-rank points, hashtags (main sample (10+ posts))
+@G3.main.hashtags.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, hashtags (main sample (10+ posts))
+  link in text              -7.8 [-10.5, -5.2]     -6.3 [-7.8, -4.9]       1.5 [-1.5, 4.5]    0.3256    1.0000
+@G3.main.link in text.early	-7.84251	-10.4781	-5.20696	80057	1037	EXPLORATORY percentile-rank points 2021-22, link in text (main sample (10+ posts))
+@G3.main.link in text.late	-6.34286	-7.76320	-4.92253	80057	1037	EXPLORATORY percentile-rank points 2025-26, link in text (main sample (10+ posts))
+@G3.main.link in text.change	1.49964	-1.49062	4.48991	80057	1037	EXPLORATORY change in percentile-rank points, link in text (main sample (10+ posts))
+@G3.main.link in text.holm	1			80057	1037	EXPLORATORY Holm p, rank outcome, link in text (main sample (10+ posts))
+  balanced panel: posts 31427, people 266. trait | 2021-22 points | 2025-26 points | change [95% interval] | p | Holm p (m=10)
+  format: 1-2 images          12.4 [9.3, 15.5]       9.7 [7.3, 12.1]      -2.8 [-6.1, 0.6]    0.1047    0.9422
+@G3.bal.format: 1-2 images.early	12.4231	9.33103	15.5151	31427	266	EXPLORATORY percentile-rank points 2021-22, format: 1-2 images (balanced panel)
+@G3.bal.format: 1-2 images.late	9.66806	7.26107	12.0750	31427	266	EXPLORATORY percentile-rank points 2025-26, format: 1-2 images (balanced panel)
+@G3.bal.format: 1-2 images.change	-2.75500	-6.08299	0.572995	31427	266	EXPLORATORY change in percentile-rank points, format: 1-2 images (balanced panel)
+@G3.bal.format: 1-2 images.holm	0.942193			31427	266	EXPLORATORY Holm p, rank outcome, format: 1-2 images (balanced panel)
+  format: 3+ images          22.8 [18.7, 27.0]     23.4 [19.9, 26.8]       0.5 [-3.9, 4.9]    0.8204    1.0000
+@G3.bal.format: 3+ images.early	22.8434	18.6828	27.0039	31427	266	EXPLORATORY percentile-rank points 2021-22, format: 3+ images (balanced panel)
+@G3.bal.format: 3+ images.late	23.3506	19.8917	26.8095	31427	266	EXPLORATORY percentile-rank points 2025-26, format: 3+ images (balanced panel)
+@G3.bal.format: 3+ images.change	0.507256	-3.87309	4.88760	31427	266	EXPLORATORY change in percentile-rank points, format: 3+ images (balanced panel)
+@G3.bal.format: 3+ images.holm	1			31427	266	EXPLORATORY Holm p, rank outcome, format: 3+ images (balanced panel)
+  format: video                4.5 [-1.0, 9.9]       1.2 [-3.6, 6.1]      -3.2 [-9.0, 2.5]    0.2663    1.0000
+@G3.bal.format: video.early	4.47749	-0.985646	9.94062	31427	266	EXPLORATORY percentile-rank points 2021-22, format: video (balanced panel)
+@G3.bal.format: video.late	1.23081	-3.61987	6.08149	31427	266	EXPLORATORY percentile-rank points 2025-26, format: video (balanced panel)
+@G3.bal.format: video.change	-3.24668	-8.97117	2.47782	31427	266	EXPLORATORY change in percentile-rank points, format: video (balanced panel)
+@G3.bal.format: video.holm	1			31427	266	EXPLORATORY Holm p, rank outcome, format: video (balanced panel)
+  format: link card        -12.7 [-16.2, -9.2]  -15.3 [-18.1, -12.5]      -2.7 [-6.1, 0.7]    0.1248    0.9634
+@G3.bal.format: link card.early	-12.6715	-16.1818	-9.16122	31427	266	EXPLORATORY percentile-rank points 2021-22, format: link card (balanced panel)
+@G3.bal.format: link card.late	-15.3308	-18.1420	-12.5196	31427	266	EXPLORATORY percentile-rank points 2025-26, format: link card (balanced panel)
+@G3.bal.format: link card.change	-2.65930	-6.05546	0.736870	31427	266	EXPLORATORY change in percentile-rank points, format: link card (balanced panel)
+@G3.bal.format: link card.holm	0.963361			31427	266	EXPLORATORY Holm p, rank outcome, format: link card (balanced panel)
+  length: 300-799              8.2 [6.2, 10.2]        5.9 [4.0, 7.7]      -2.3 [-5.3, 0.6]    0.1204    0.9634
+@G3.bal.length: 300-799.early	8.21105	6.20844	10.2137	31427	266	EXPLORATORY percentile-rank points 2021-22, length: 300-799 (balanced panel)
+@G3.bal.length: 300-799.late	5.87672	4.02124	7.73220	31427	266	EXPLORATORY percentile-rank points 2025-26, length: 300-799 (balanced panel)
+@G3.bal.length: 300-799.change	-2.33433	-5.28041	0.611744	31427	266	EXPLORATORY change in percentile-rank points, length: 300-799 (balanced panel)
+@G3.bal.length: 300-799.holm	0.963361			31427	266	EXPLORATORY Holm p, rank outcome, length: 300-799 (balanced panel)
+  length: 800-1499            12.4 [9.5, 15.2]       9.5 [6.9, 12.1]      -2.9 [-7.1, 1.3]    0.1782    1.0000
+@G3.bal.length: 800-1499.early	12.3719	9.53906	15.2048	31427	266	EXPLORATORY percentile-rank points 2021-22, length: 800-1499 (balanced panel)
+@G3.bal.length: 800-1499.late	9.48439	6.86203	12.1067	31427	266	EXPLORATORY percentile-rank points 2025-26, length: 800-1499 (balanced panel)
+@G3.bal.length: 800-1499.change	-2.88755	-7.09090	1.31579	31427	266	EXPLORATORY change in percentile-rank points, length: 800-1499 (balanced panel)
+@G3.bal.length: 800-1499.holm	1			31427	266	EXPLORATORY Holm p, rank outcome, length: 800-1499 (balanced panel)
+  length: 1500+              16.5 [12.2, 20.7]      11.0 [8.0, 14.0]    -5.5 [-10.8, -0.1]    0.0458    0.4575
+@G3.bal.length: 1500+.early	16.4529	12.1966	20.7091	31427	266	EXPLORATORY percentile-rank points 2021-22, length: 1500+ (balanced panel)
+@G3.bal.length: 1500+.late	10.9958	7.96074	14.0308	31427	266	EXPLORATORY percentile-rank points 2025-26, length: 1500+ (balanced panel)
+@G3.bal.length: 1500+.change	-5.45711	-10.8113	-0.102879	31427	266	EXPLORATORY change in percentile-rank points, length: 1500+ (balanced panel)
+@G3.bal.length: 1500+.holm	0.457535			31427	266	EXPLORATORY Holm p, rank outcome, length: 1500+ (balanced panel)
+  ends with ?              -10.7 [-14.1, -7.3]   -10.6 [-14.2, -7.1]       0.1 [-5.0, 5.2]    0.9738    1.0000
+@G3.bal.ends with ?.early	-10.7006	-14.1260	-7.27532	31427	266	EXPLORATORY percentile-rank points 2021-22, ends with ? (balanced panel)
+@G3.bal.ends with ?.late	-10.6147	-14.1549	-7.07455	31427	266	EXPLORATORY percentile-rank points 2025-26, ends with ? (balanced panel)
+@G3.bal.ends with ?.change	0.0859255	-5.04224	5.21409	31427	266	EXPLORATORY change in percentile-rank points, ends with ? (balanced panel)
+@G3.bal.ends with ?.holm	1			31427	266	EXPLORATORY Holm p, rank outcome, ends with ? (balanced panel)
+  hashtags                    -1.4 [-3.5, 0.7]     -3.6 [-5.8, -1.4]      -2.2 [-5.4, 1.0]    0.1784    1.0000
+@G3.bal.hashtags.early	-1.40902	-3.47286	0.654816	31427	266	EXPLORATORY percentile-rank points 2021-22, hashtags (balanced panel)
+@G3.bal.hashtags.late	-3.60476	-5.79523	-1.41430	31427	266	EXPLORATORY percentile-rank points 2025-26, hashtags (balanced panel)
+@G3.bal.hashtags.change	-2.19574	-5.39403	1.00255	31427	266	EXPLORATORY change in percentile-rank points, hashtags (balanced panel)
+@G3.bal.hashtags.holm	1			31427	266	EXPLORATORY Holm p, rank outcome, hashtags (balanced panel)
+  link in text              -8.5 [-11.3, -5.7]    -9.1 [-11.5, -6.8]      -0.7 [-4.3, 2.9]    0.7184    1.0000
+@G3.bal.link in text.early	-8.45668	-11.2595	-5.65384	31427	266	EXPLORATORY percentile-rank points 2021-22, link in text (balanced panel)
+@G3.bal.link in text.late	-9.11981	-11.4680	-6.77165	31427	266	EXPLORATORY percentile-rank points 2025-26, link in text (balanced panel)
+@G3.bal.link in text.change	-0.663135	-4.26696	2.94069	31427	266	EXPLORATORY change in percentile-rank points, link in text (balanced panel)
+@G3.bal.link in text.holm	1			31427	266	EXPLORATORY Holm p, rank outcome, link in text (balanced panel)

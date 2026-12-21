@@ -1,0 +1,92 @@
+LOCKED sample (loadBench()): posts 90944 | people 2303 | companies 587
+by year: 2025 27488 | 2026 63456 | first post 2025-01-01 | last post 2026-11-20
+reactions per post: median 32 | mean 92.5 | p90 189 | p99 1033 | max 15237 | zero 3321
+format mix {"link card":14499,"text only":20041,"1-2 images":39498,"video":10164,"3+ images":5579,"PDF document":1163}
+
+== GATE: standard model WITHOUT timing (traits()) vs reference values
+  format: 1-2 images           1.215 [1.185, 1.246]  ref 1.22  diff -0.005  ok
+  format: 3+ images            1.740 [1.679, 1.804]  ref 1.74  diff +0.000  ok
+  format: video                1.159 [1.114, 1.207]  ref 1.16  diff -0.001  ok
+  format: PDF document         0.984 [0.923, 1.049]  ref 0.98  diff +0.004  ok
+  format: link card            0.689 [0.666, 0.712]  ref 0.69  diff -0.001  ok
+  topic: personal_story        1.874 [1.815, 1.935]  ref 1.87  diff +0.004  ok
+  topic: celebratory           2.113 [2.026, 2.204]  ref 2.11  diff +0.003  ok
+  topic: hiring                1.829 [1.749, 1.913]  ref 1.83  diff -0.001  ok
+  topic: event                 1.224 [1.189, 1.259]  ref 1.22  diff +0.004  ok
+  topic: company_update        1.607 [1.546, 1.669]  ref 1.61  diff -0.003  ok
+  topic: product_update        1.149 [1.112, 1.187]  ref 1.15  diff -0.001  ok
+  topic: customer_highlight    1.078 [1.038, 1.120]  ref 1.08  diff -0.002  ok
+  topic: meme                  1.284 [1.222, 1.349]  ref 1.28  diff +0.004  ok
+  length: 300-799              1.168 [1.142, 1.195]  ref 1.17  diff -0.002  ok
+  length: 800-1499             1.282 [1.248, 1.317]  ref 1.28  diff +0.002  ok
+  length: 1500+                1.356 [1.307, 1.406]  ref 1.35  diff +0.006  ok
+  ends with ?                  0.869 [0.837, 0.902]  ref 0.87  diff -0.001  ok
+  hashtags                     0.954 [0.931, 0.977]  ref 0.95  diff +0.004  ok
+  link in text                 0.805 [0.783, 0.829]  ref 0.81  diff -0.005  ok
+  tags a person                1.149 [1.124, 1.173]  ref 1.15  diff -0.001  ok
+  tags a company               1.259 [1.232, 1.287]  ref 1.26  diff -0.001  ok
+GATE PASSED: all 21 rows within 0.01 of the reference (N 90944, people 2303)
+
+== A. MAIN TABLE: standard model WITH timing, traits({time:true}); OLS of ln(1+reactions), person + calendar-month fixed effects, intervals clustered by person
+N 90944 posts | 2303 people | 32 rows | within R2 0.1949 | Holm across all 32 rows
+row                          multiplier [95% interval]           b      se       z          p     Holm p pass   posts ppl both
+format: 1-2 images           1.215 [1.185, 1.246]           0.1949  0.0127   15.37    1e-52.6    1e-51.3 yes    39498     2174
+format: 3+ images            1.743 [1.681, 1.807]           0.5555  0.0183   30.28   1e-200.7   1e-199.2 yes     5579     1263
+format: video                1.160 [1.114, 1.207]           0.1483  0.0204    7.28    1e-12.5    1e-11.3 yes    10164     1413
+format: PDF document         0.983 [0.921, 1.048]          -0.0175  0.0328   -0.53     0.5944     1.0000 NO      1163      417
+format: link card            0.689 [0.666, 0.712]          -0.3729  0.0170  -21.99   1e-106.5   1e-105.1 yes    14499     1763
+topic: personal_story        1.873 [1.814, 1.934]           0.6275  0.0163   38.40    <1e-300    <1e-300 yes    13379     1821
+topic: celebratory           2.112 [2.025, 2.203]           0.7476  0.0214   34.92   1e-266.4   1e-264.9 yes     3836     1181
+topic: hiring                1.830 [1.750, 1.914]           0.6044  0.0228   26.45   1e-153.5   1e-152.0 yes     6350     1175
+topic: event                 1.224 [1.189, 1.259]           0.2019  0.0147   13.76    1e-42.4    1e-41.0 yes    15540     1846
+topic: company_update        1.608 [1.548, 1.671]           0.4751  0.0194   24.50   1e-131.8   1e-130.3 yes     4306     1240
+topic: product_update        1.149 [1.112, 1.187]           0.1390  0.0166    8.38    1e-16.3    1e-15.0 yes     9474     1457
+topic: customer_highlight    1.079 [1.038, 1.120]           0.0757  0.0194    3.91     1e-4.0     0.0011 yes     2663      838
+topic: meme                  1.285 [1.224, 1.350]           0.2510  0.0250   10.05    1e-23.0    1e-21.8 yes     3173      718
+length: 300-799              1.168 [1.142, 1.195]           0.1554  0.0115   13.53    1e-41.0    1e-39.7 yes    32487     2237
+length: 800-1499             1.282 [1.248, 1.317]           0.2482  0.0137   18.14    1e-72.8    1e-71.4 yes    25943     2099
+length: 1500+                1.355 [1.307, 1.405]           0.3038  0.0184   16.48    1e-60.3    1e-58.9 yes    12117     1520
+ends with ?                  0.869 [0.837, 0.902]          -0.1405  0.0189   -7.42    1e-12.9    1e-11.7 yes     3624      988
+hashtags                     0.954 [0.931, 0.977]          -0.0474  0.0121   -3.91     1e-4.0     0.0011 yes    23887     1642
+link in text                 0.805 [0.783, 0.828]          -0.2165  0.0144  -15.07    1e-50.6    1e-49.2 yes    13438     1717
+tags a person                1.149 [1.125, 1.174]           0.1389  0.0108   12.90    1e-37.3    1e-36.1 yes    21719     1940
+tags a company               1.260 [1.232, 1.288]           0.2308  0.0112   20.52    1e-92.9    1e-91.4 yes    37114     2026
+day: Mon                     0.981 [0.964, 0.997]          -0.0196  0.0085   -2.31     0.0210     0.2097 NO     16187     2208
+day: Wed                     0.992 [0.976, 1.007]          -0.0083  0.0080   -1.04     0.2977     1.0000 NO     17988     2251
+day: Thu                     0.965 [0.950, 0.980]          -0.0357  0.0078   -4.61     1e-5.4     1e-4.3 yes    17308     2230
+day: Fri                     0.956 [0.939, 0.973]          -0.0455  0.0091   -4.99     1e-6.2     1e-5.1 yes    13842     2183
+day: Sat                     0.977 [0.947, 1.007]          -0.0235  0.0158   -1.49     0.1368     1.0000 NO      3703     1110
+day: Sun                     1.010 [0.981, 1.039]           0.0095  0.0145    0.66     0.5120     1.0000 NO      4116     1145
+hour: 0-5                    1.015 [0.990, 1.040]           0.0145  0.0125    1.16     0.2452     1.0000 NO     11094     1160
+hour: 6-8                    1.009 [0.981, 1.037]           0.0085  0.0141    0.60     0.5464     1.0000 NO     10702     1462
+hour: 12-14                  1.005 [0.988, 1.022]           0.0048  0.0086    0.56     0.5777     1.0000 NO     22503     2104
+hour: 15-17                  0.993 [0.973, 1.013]          -0.0072  0.0104   -0.70     0.4845     1.0000 NO     11562     1868
+hour: 18-23                  1.008 [0.984, 1.033]           0.0082  0.0123    0.66     0.5071     1.0000 NO      9897     1603
+
+ROWS PASSING Holm (adjusted p < 0.05): 22 of 32
+ROWS NOT PASSING (10): format: PDF document | day: Mon | day: Wed | day: Sat | day: Sun | hour: 0-5 | hour: 6-8 | hour: 12-14 | hour: 15-17 | hour: 18-23
+of the 21 non-timing rows, 20 pass; not passing: format: PDF document
+
+== adding timing changed the non-timing rows by (multiplier with timing minus without):
+  format: 1-2 images           1.215 -> 1.215  (+0.000)
+  format: 3+ images            1.740 -> 1.743  (+0.002)
+  format: video                1.159 -> 1.160  (+0.000)
+  format: PDF document         0.984 -> 0.983  (-0.001)
+  format: link card            0.689 -> 0.689  (-0.000)
+  topic: personal_story        1.874 -> 1.873  (-0.001)
+  topic: celebratory           2.113 -> 2.112  (-0.001)
+  topic: hiring                1.829 -> 1.830  (+0.001)
+  topic: event                 1.224 -> 1.224  (+0.000)
+  topic: company_update        1.607 -> 1.608  (+0.002)
+  topic: product_update        1.149 -> 1.149  (-0.000)
+  topic: customer_highlight    1.078 -> 1.079  (+0.000)
+  topic: meme                  1.284 -> 1.285  (+0.002)
+  length: 300-799              1.168 -> 1.168  (-0.000)
+  length: 800-1499             1.282 -> 1.282  (-0.000)
+  length: 1500+                1.356 -> 1.355  (-0.001)
+  ends with ?                  0.869 -> 0.869  (+0.000)
+  hashtags                     0.954 -> 0.954  (+0.000)
+  link in text                 0.805 -> 0.805  (-0.000)
+  tags a person                1.149 -> 1.149  (+0.001)
+  tags a company               1.259 -> 1.260  (+0.000)
+largest change from adding timing: 0.002

@@ -1,0 +1,83 @@
+[
+ {
+  "id": "batch_people",
+  "text": "tracked people with any pair of own originals under 10 minutes apart",
+  "value": 1139,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": 24978,
+  "pairs": 6322,
+  "source": "out/s4-dupcheck.txt:3"
+ },
+ {
+  "id": "batch_top20_share",
+  "text": "share of under-10-minute pairs written by the 20 people with the most such pairs (percent)",
+  "value": 42.534008225245174,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s4-dupcheck.txt:3"
+ },
+ {
+  "id": "own24_no10min",
+  "text": "own original within 24h, focal posts with an own original under 10 minutes away dropped",
+  "value": 0.8815284935575333,
+  "lo": 0.8681431135850597,
+  "hi": 0.8951202547063403,
+  "n_posts": 86181,
+  "n_people": 2298,
+  "source": "out/s4-dupcheck.txt:10"
+ },
+ {
+  "id": "mate24_no10min",
+  "text": "teammate original within 24h, same sample",
+  "value": 1.0124579331492056,
+  "lo": 0.9931994662982473,
+  "hi": 1.0320898280556905,
+  "n_posts": 86181,
+  "n_people": 2298,
+  "source": "out/s4-dupcheck.txt:10"
+ },
+ {
+  "id": "own24_light",
+  "text": "own original within 24h, people with 10-49 focal posts",
+  "value": 0.8581202497519843,
+  "lo": 0.8370886293376644,
+  "hi": 0.8796802838154085,
+  "n_posts": 41535,
+  "n_people": 1644,
+  "source": "out/s4-dupcheck.txt:11"
+ },
+ {
+  "id": "mate24_light",
+  "text": "teammate original within 24h, people with 10-49 focal posts",
+  "value": 1.013214751217382,
+  "lo": 0.9890556897565923,
+  "hi": 1.0379639313708913,
+  "n_posts": 41535,
+  "n_people": 1644,
+  "source": "out/s4-dupcheck.txt:11"
+ },
+ {
+  "id": "own24_heavy",
+  "text": "own original within 24h, people with 50+ focal posts",
+  "value": 0.8867702907502732,
+  "lo": 0.8684833595997385,
+  "hi": 0.9054422745874344,
+  "n_posts": 46591,
+  "n_people": 575,
+  "source": "out/s4-dupcheck.txt:12"
+ },
+ {
+  "id": "mate24_heavy",
+  "text": "teammate original within 24h, people with 50+ focal posts",
+  "value": 1.015158975843575,
+  "lo": 0.9882201406464398,
+  "hi": 1.0428321624386727,
+  "n_posts": 46591,
+  "n_people": 575,
+  "source": "out/s4-dupcheck.txt:12"
+ }
+]

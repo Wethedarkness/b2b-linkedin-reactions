@@ -1,0 +1,84 @@
+== SAMPLE
+all own posts 229559 people 24978 companies 748
+originals (rep=false) 179407 people 21258 companies 744
+locked sample 90944 people 2303 companies 587
+rows whose pid maps to >1 cid: 159
+duplicate ids in file: 0
+== SANITY standard model (reference: img12 1.22 [1.19,1.25]; img3 1.74 [1.68,1.80]; link 0.69 [0.67,0.71]; q 0.87 [0.84,0.90]; linkText 0.81 [0.78,0.83])
+  fmt:img12 1.215 [1.185, 1.246] p=2.57e-53
+  fmt:img3 1.740 [1.679, 1.804] p=5.58e-200
+  fmt:video 1.159 [1.114, 1.207] p=4.11e-13
+  fmt:pdf 0.984 [0.923, 1.049] p=6.20e-1
+  fmt:link 0.689 [0.666, 0.712] p=5.59e-107
+  q 0.869 [0.837, 0.902] p=1.06e-13
+  hash 0.954 [0.931, 0.977] p=9.31e-5
+  linkText 0.805 [0.783, 0.829] p=4.86e-51
+  tagP 1.149 [1.124, 1.173] p=1.30e-37
+  tagC 1.259 [1.232, 1.287] p=7.42e-94
+== FOCAL SET candidates (paper: 88,868 posts, 2,303 people, 586 companies)
+  A first/last within locked sample -> 86338 people 2303 companies 586
+  B first/last among the person's originals (neighbour set) -> 88091 people 2303 companies 586
+  C first/last among all own posts incl. reposts -> 88868 people 2303 companies 586
+USING C N 88868
+share own24 36.2%  share tm24 58.6%  own 2+ 13.2%  tm 4+ posts 23.8%  tm 4+ people 18.7%
+== (a)(b) flags, person+month FE, traits+weekday+hour band, cluster company
+ joint  own24 0.873 [0.859, 0.888] p=1.41e-57 | tm24 1.016 [0.996, 1.036] p=1.08e-1 | N 88868 G 586
+ separate own24 0.874 [0.859, 0.888] p=1.74e-57 | tm24 1.014 [0.994, 1.034] p=1.79e-1
+ nested (1+ and extra for 2+/4+ people): own24 0.891 [0.877, 0.905] p=2.04e-46 | own2 extra 0.911 [0.885, 0.938] p=4.10e-10 | tm24 1.016 [0.996, 1.035] p=1.13e-1 | tm4 extra 1.011 [0.979, 1.044] p=5.11e-1
+ own 2+ flag alone (with tm24): 0.857 [0.832, 0.883] p=2.16e-23
+ own exactly1 0.891 [0.877, 0.906] p=3.64e-46 | own 2+ vs none 0.812 [0.787, 0.839] p=1.15e-36
+ tm 4+ people flag alone (with own24): 1.011 [0.978, 1.044] p=5.20e-1
+ tm 4+ posts flag alone (with own24): 1.000 [0.971, 1.030] p=9.98e-1
+ tm 1-3 people 1.016 [0.996, 1.035] p=1.15e-1 | tm 4+ people vs none 1.025 [0.985, 1.066] p=2.20e-1
+ Holm over 4 flags: own24 adj p=5.65e-57 (raw 1.41e-57) ; own2+ adj p=6.47e-23 (raw 2.16e-23) ; tm24 adj p=0.217 (raw 0.108) ; tm4+ adj p=0.520 (raw 0.520)
+ no weekday/hour: own24 0.875 [0.861, 0.890] p=1.37e-55 | tm24 1.018 [0.999, 1.038] p=6.74e-2
+ 24 hour dummies: own24 0.873 [0.859, 0.888] p=3.90e-57 | tm24 1.016 [0.997, 1.036] p=1.07e-1
+ cluster by person instead: own24 0.873 [0.860, 0.887] p=6.51e-66 | tm24 1.016 [1.000, 1.033] p=5.57e-2
+ full locked sample (no first/last drop), N 90944 : own24 0.871 [0.857, 0.886] p=4.49e-58 | tm24 1.017 [0.997, 1.037] p=9.99e-2
+== (c) graded: nearest own original (either side), baseline none within 7d; nearest teammate, baseline none within 4d
+   own <10min 0.670 [0.619, 0.725] p=1.97e-23  n= 2687
+   own 10min-6h 0.726 [0.700, 0.752] p=2.47e-70  n= 8169
+   own 6-24h 0.770 [0.751, 0.791] p=1.02e-85  n= 21094
+   own 1-2d 0.813 [0.793, 0.834] p=5.87e-59  n= 18310
+   own 2-4d 0.856 [0.835, 0.876] p=1.46e-37  n= 13736
+   own 4-7d 0.901 [0.880, 0.922] p=1.79e-18  n= 10571
+   teammate bin <6h 1.019 [0.989, 1.050] p=2.24e-1  n= 35646
+   teammate bin 6-24h 1.013 [0.985, 1.042] p=3.72e-1  n= 16445
+   teammate bin 1-2d 1.003 [0.975, 1.031] p=8.37e-1  n= 8525
+   teammate bin 2-4d 0.984 [0.957, 1.012] p=2.61e-1  n= 6230
+   baseline n own none within 7d: 14301  teammate none within 4d: 22022
+   own bins only (no teammate bins): 10min-6h 0.726 [0.701, 0.752] p=5.12e-70 | 4-7d 0.901 [0.880, 0.922] p=1.70e-18
+   teammate bins only: 1.013 [0.983, 1.045] ; 1.010 [0.981, 1.040] ; 1.004 [0.976, 1.033] ; 0.986 [0.958, 1.015]
+== (d) company-weeks (Mon-start UTC) with exactly two tracked originals vs exactly one
+  focal set N 17883 (one-post weeks 8223 , same-person 5854 , two-people 3806 ) same 0.911 [0.885, 0.937] p=1.21e-10 | two 1.021 [0.988, 1.056] p=2.17e-1
+  locked sample N 18751 (one-post weeks 8744 , same-person 5967 , two-people 4040 ) same 0.903 [0.878, 0.929] p=1.34e-12 | two 1.024 [0.992, 1.058] p=1.45e-1
+== (e) person-week totals, ln(1+sum reactions), person + month FE, cluster company
+  sample posts only (count = sample posts in week) : person-weeks 48727 (1/2/3-post: 28471/10646/4670 , <=5 posts: 47326 ) total 2: 1.909 [1.872, 1.946] p=0.00e+0 | 3: 2.705 [2.624, 2.788] p=0.00e+0 | 4-5: 3.692 [3.552, 3.837] p=0.00e+0
+     mean ln(1+r) per post in week, 2: 0.879 [0.863, 0.895] p=1.65e-46 | 3: 0.806 [0.786, 0.826] p=4.45e-65 | 4-5: 0.749 [0.726, 0.773] p=1.18e-72
+     restricted to weeks with <=5 posts (N 47326 ) total 2: 1.911 [1.875, 1.949] p=0.00e+0 | 3: 2.714 [2.634, 2.797] p=0.00e+0 | 4-5: 3.704 [3.562, 3.851] p=0.00e+0
+     post level with traits (N 90944 ) per post 2: 0.896 [0.882, 0.910] p=2.36e-42 | 3: 0.829 [0.811, 0.847] p=1.90e-65 | 4-5: 0.779 [0.760, 0.799] p=5.03e-82
+     post level no traits per post 2: 0.876 [0.860, 0.891] p=1.38e-48 | 3: 0.801 [0.782, 0.821] p=1.23e-69
+  weeks where every original that week is in the sample : person-weeks 48125 (1/2/3-post: 28206/10516/4590 , <=5 posts: 46790 ) total 2: 1.910 [1.872, 1.947] p=0.00e+0 | 3: 2.701 [2.620, 2.784] p=0.00e+0 | 4-5: 3.666 [3.528, 3.810] p=0.00e+0
+     mean ln(1+r) per post in week, 2: 0.879 [0.864, 0.895] p=8.11e-46 | 3: 0.804 [0.784, 0.825] p=6.04e-65 | 4-5: 0.745 [0.722, 0.768] p=2.31e-75
+     restricted to weeks with <=5 posts (N 46790 ) total 2: 1.911 [1.874, 1.948] p=0.00e+0 | 3: 2.708 [2.628, 2.790] p=0.00e+0 | 4-5: 3.679 [3.540, 3.823] p=0.00e+0
+     post level with traits (N 89237 ) per post 2: 0.897 [0.883, 0.912] p=1.88e-40 | 3: 0.830 [0.812, 0.848] p=1.07e-63 | 4-5: 0.777 [0.758, 0.797] p=1.37e-83
+     post level no traits per post 2: 0.876 [0.861, 0.892] p=2.38e-47 | 3: 0.801 [0.781, 0.821] p=9.80e-69
+  focal set posts only : person-weeks 47425 (1/2/3-post: 27497/10477/4594 , <=5 posts: 46058 ) total 2: 1.917 [1.880, 1.954] p=0.00e+0 | 3: 2.728 [2.645, 2.815] p=0.00e+0 | 4-5: 3.688 [3.550, 3.831] p=0.00e+0
+     mean ln(1+r) per post in week, 2: 0.883 [0.867, 0.899] p=2.96e-42 | 3: 0.812 [0.791, 0.833] p=1.09e-56 | 4-5: 0.751 [0.727, 0.774] p=1.52e-72
+     restricted to weeks with <=5 posts (N 46058 ) total 2: 1.918 [1.882, 1.955] p=0.00e+0 | 3: 2.734 [2.651, 2.820] p=0.00e+0 | 4-5: 3.692 [3.554, 3.836] p=0.00e+0
+     post level with traits (N 88868 ) per post 2: 0.901 [0.887, 0.915] p=5.97e-38 | 3: 0.835 [0.817, 0.854] p=4.84e-58 | 4-5: 0.780 [0.761, 0.801] p=1.76e-80
+     post level no traits per post 2: 0.881 [0.865, 0.897] p=2.47e-43 | 3: 0.810 [0.789, 0.830] p=2.05e-60
+== (f) stricter fixed effects
+  person x month FE: own24 0.933 [0.919, 0.946] p=5.86e-21 | tm24 1.018 [1.000, 1.035] p=4.51e-2  groups 21743
+  person x week FE (+month): own24 0.956 [0.938, 0.975] p=7.15e-6 | tm24 1.014 [0.989, 1.040] p=2.63e-1  groups 47425,23
+  person x week FE only: own24 0.956 [0.938, 0.975] p=7.39e-6
+  person + company x week FE: tm24 1.036 [1.013, 1.061] p=2.59e-3 | own24 0.911 [0.895, 0.927] p=8.26e-26  groups 2303,25041
+  person + company x week FE, tm24 alone: 1.038 [1.014, 1.063] p=1.52e-3
+  person + company x week + month FE: tm24 1.037 [1.013, 1.061] p=2.43e-3
+== (g) companies with 3+ sample people
+  companies with 3+ sample people: 259  people there: 1877
+  typical = median reactions : median over companies of (median of the OTHER people / top) = 0.264 ; (median of ALL people incl. top / top) = 0.334  n 259
+  typical = geometric mean (1+r)-1 : median over companies of (median of the OTHER people / top) = 0.271 ; (median of ALL people incl. top / top) = 0.352  n 259
+  typical = mean reactions : median over companies of (median of the OTHER people / top) = 0.278 ; (median of ALL people incl. top / top) = 0.364  n 259
+  biggest account share of company reactions (sample posts): median 0.456  mean 0.500
+  same share but over ALL tracked originals at those companies: median 0.360

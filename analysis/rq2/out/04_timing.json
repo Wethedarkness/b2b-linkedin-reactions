@@ -1,0 +1,131 @@
+{
+ "time.day.min": {
+  "text": "lowest weekday multiplier in the main model (Fri)",
+  "value": 0.9555262599918267,
+  "lo": 0.9386030632158833,
+  "hi": 0.9727545853150135,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "which": "Fri",
+  "source": "out/04_timing.txt:11"
+ },
+ "time.day.max": {
+  "text": "highest weekday multiplier in the main model (Sun)",
+  "value": 1.009584399659503,
+  "lo": 0.9812042395044748,
+  "hi": 1.0387854220346453,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "which": "Sun",
+  "source": "out/04_timing.txt:11"
+ },
+ "time.day.gap": {
+  "text": "weekday: highest (Sun) vs lowest (Fri), ratio of multipliers",
+  "value": 1.0565742062056345,
+  "lo": 1.0268337672347496,
+  "hi": 1.0871760248256936,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:11"
+ },
+ "time.day.nout": {
+  "text": "weekday rows with a point estimate outside 0.90-1.10",
+  "value": 0,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:12"
+ },
+ "time.day.nout_ci": {
+  "text": "weekday rows whose 95% interval reaches outside 0.90-1.10",
+  "value": 0,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:12"
+ },
+ "time.day.wald": {
+  "text": "joint Wald chi-square that all weekday rows equal 1.00 (df 6), p 1e-7.2",
+  "value": 44.5,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "log10p": -7.224764293592125,
+  "source": "out/04_timing.txt:14"
+ },
+ "time.hour.min": {
+  "text": "lowest hour band multiplier in the main model (15-17)",
+  "value": 0.9927801966607709,
+  "lo": 0.9728129251243308,
+  "hi": 1.0131573023208262,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "which": "15-17",
+  "source": "out/04_timing.txt:23"
+ },
+ "time.hour.max": {
+  "text": "highest hour band multiplier in the main model (0-5)",
+  "value": 1.0145998751374619,
+  "lo": 0.9900972393537517,
+  "hi": 1.0397088949574926,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "which": "0-5",
+  "source": "out/04_timing.txt:23"
+ },
+ "time.hour.gap": {
+  "text": "hour band: highest (0-5) vs lowest (15-17), ratio of multipliers",
+  "value": 1.021978357898437,
+  "lo": 0.9941524399825415,
+  "hi": 1.0505831118124371,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:23"
+ },
+ "time.hour.nout": {
+  "text": "hour band rows with a point estimate outside 0.90-1.10",
+  "value": 0,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:24"
+ },
+ "time.hour.nout_ci": {
+  "text": "hour band rows whose 95% interval reaches outside 0.90-1.10",
+  "value": 0,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:24"
+ },
+ "time.hour.wald": {
+  "text": "joint Wald chi-square that all hour band rows equal 1.00 (df 5), p 0.6330",
+  "value": 3.4,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "log10p": -0.1986269283942221,
+  "source": "out/04_timing.txt:26"
+ },
+ "time.hour1.min": {
+  "text": "EXPLORATORY single-hour rows: lowest multiplier (hour 22 ET vs 10 AM)",
+  "value": 0.973046379854852,
+  "lo": 0.9247783694048138,
+  "hi": 1.023833697535556,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:52"
+ },
+ "time.hour1.max": {
+  "text": "EXPLORATORY single-hour rows: highest multiplier (hour 18 ET vs 10 AM)",
+  "value": 1.0371282163183928,
+  "lo": 0.9970592644892241,
+  "hi": 1.0788074243859513,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:52"
+ },
+ "time.weekend": {
+  "text": "EXPLORATORY weekend (Sat or Sun) vs weekdays, one row",
+  "value": 1.0152344200839016,
+  "lo": 0.9935802465691563,
+  "hi": 1.037360526522259,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/04_timing.txt:53"
+ }
+}

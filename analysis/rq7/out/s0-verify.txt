@@ -1,0 +1,30 @@
+LOCKED benchmark: posts 90944 people 2303 companies 587 | load ms 312
+format mix {"link card":14499,"text only":20041,"1-2 images":39498,"video":10164,"3+ images":5579,"PDF document":1163}
+topic mix {"industry_insight":32222,"product_update":9474,"personal_story":13379,"celebratory":3836,"customer_highlight":2663,"meme":3173,"company_update":4306,"event":15540,"hiring":6350,"":1}
+main model (topic+tags) N 90944 G 2303
+   format: 1-2 images           1.22x [1.19, 1.25]  log10p -52.6
+   format: 3+ images            1.74x [1.68, 1.80]  log10p -199.3
+   format: video                1.16x [1.11, 1.21]  log10p -12.4
+   format: PDF document         0.98x [0.92, 1.05]  log10p -0.2
+   format: link card            0.69x [0.67, 0.71]  log10p -106.3
+   topic: personal_story        1.87x [1.81, 1.93]  log10p -322.1
+   topic: celebratory           2.11x [2.03, 2.20]  log10p -266.7
+   topic: hiring                1.83x [1.75, 1.91]  log10p -152.3
+   topic: event                 1.22x [1.19, 1.26]  log10p -42.1
+   topic: company_update        1.61x [1.55, 1.67]  log10p -130.8
+   topic: product_update        1.15x [1.11, 1.19]  log10p -16.2
+   topic: customer_highlight    1.08x [1.04, 1.12]  log10p -4.0
+   topic: meme                  1.28x [1.22, 1.35]  log10p -22.6
+   length: 300-799              1.17x [1.14, 1.19]  log10p -41.0
+   length: 800-1499             1.28x [1.25, 1.32]  log10p -73.1
+   length: 1500+                1.36x [1.31, 1.41]  log10p -60.3
+   ends with ?                  0.87x [0.84, 0.90]  log10p -13.0
+   hashtags                     0.95x [0.93, 0.98]  log10p -4.0
+   link in text                 0.81x [0.78, 0.83]  log10p -50.3
+   tags a person                1.15x [1.12, 1.17]  log10p -36.9
+   tags a company               1.26x [1.23, 1.29]  log10p -93.2
+Earlier reference values (the 1-2 image estimate differs from the fit above): link card 0.69 [0.67,0.71] | hashtags 0.95 [0.93,0.98] | ends ? 0.87 [0.84,0.90] | link in text 0.81 [0.78,0.83] | 1-2 images 1.21 [1.18,1.25] | 3+ images 1.74 [1.68,1.80]
+reaction-type breakdown present on 87611 (96.3%) sums exactly to total on 87070 (99.4% of those) | posts with 0 reactions 3321 | no breakdown and r>0 12
+people with a follower count 637 of 2303 | posts by them 30244
+Role breakdown omitted to protect small groups.
+companies with page followers 568 with employee count 481 of 587

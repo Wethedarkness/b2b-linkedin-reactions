@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+html{color:#393733;background:white;font:19px/1.52 'Iowan Old Style',Georgia,serif;-webkit-text-size-adjust:100%}
+body{max-width:1160px;padding:0 20px 70px;margin:0 auto}
+header,section,footer{max-width:720px;margin-inline:auto}
+header{padding-top:48px}
+h1,h2{color:#34312e;font-weight:600;line-height:1.16;letter-spacing:-.018em}
+h1{font-size:clamp(29px,3.2vw,39px);margin:0 0 15px;text-wrap:balance}
+h1 span{display:block;font-size:.69em;line-height:1.25;font-weight:400;margin-top:7px;letter-spacing:0}
+h2{font-size:1.37rem;margin:2em 0 .5em}
+p{margin:.7em 0}
+a{color:#343331;text-decoration-color:#a19d96;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover,a:focus-visible{text-decoration-color:currentColor;color:#145f88}
+.byline,nav{font-size:.95rem;line-height:1.4}.byline{color:#605d58;margin:0 0 6px}
+nav{display:flex;gap:0 1.05em;flex-wrap:wrap}
+.lead{font-size:1.08rem;margin:22px 0 0;line-height:1.41}
+figure{margin:32px auto 0;border-block:1px solid #cfcac3;padding:17px 0 15px}
+.plot{overflow:auto;overscroll-behavior-inline:contain}.plot:focus-visible{outline:2px solid #145f88}
+img{display:block;width:100%;min-width:850px;height:auto}picture img{min-width:0}
+figcaption,.caption{font-size:.88rem;line-height:1.46;color:#53514c;margin:11px 0 0}figcaption b{color:#34312e}
+.plot picture{display:block}
+pre{font:14px/1.55 ui-monospace,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-block:1px solid #d8d5d0;padding:14px 0;color:#404040}code{font-size:.85em}
+@media(min-width:890px) and (max-width:1019px){figure:nth-of-type(2) .plot img{min-width:970px}}
+@media(max-width:889px){.plot picture img{width:100%;min-width:0;max-width:470px;margin:auto}figure{max-width:470px}}
+@media(max-width:600px){html{font-size:18px}body{padding:0 18px 40px}header{padding-top:26px}h1 span{font-size:.75em;margin-top:10px}.byline{font-size:16px}nav{gap:0 14px}.lead{font-size:1.02rem}figure{margin-top:24px;padding-top:13px}}
+figcaption a{white-space:nowrap}

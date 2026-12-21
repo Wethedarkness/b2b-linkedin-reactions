@@ -1,0 +1,134 @@
+== B. ROBUSTNESS COLUMNS (same rows as the main table). Multiplier [95% interval], clustered by person. Rank column = percentile points [95% interval].
+column main     locked sample, standard model with timing: N 90944 posts, 2303 people
+column notopic  no topic controls: N 90944 posts, 2303 people
+column half0    company half 0: N 44055 posts, 1083 people
+column half1    company half 1: N 46889 posts, 1224 people
+column y2025    posts from 2025 only (people with 2+ posts that year): N 27430 posts, 1508 people
+column y2026    posts from 2026 only (people with 2+ posts that year): N 63431 posts, 2265 people
+column p30      people with 30+ posts, loadBench({minPosts:30}): N 71268 posts, 1197 people
+column age30    reactions read 30+ days after posting, loadBench({minAge:30}): N 80499 posts, 2090 people
+column quotes   quote reposts kept as their own format, loadBench({quotes:true}): N 123635 posts, 2740 people
+column poisson  Poisson with person fixed effects on raw reaction counts, calendar-month dummies: N 90882 posts, 2298 people
+column rank     OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers: N 90944 posts, 2303 people
+
+Poisson: converged true after 5 Newton steps; logL -34073857.44; people dropped for zero total reactions: posts 62
+   step 1: logL -34086866.223 max|change| 9.82e-1 step size 1
+   step 2: logL -34073870.213 max|change| 1.39e-1 step size 1
+   step 3: logL -34073857.443 max|change| 5.72e-3 step size 1
+   step 4: logL -34073857.443 max|change| 7.38e-6 step size 1
+   step 5: logL -34073857.443 max|change| 1.83e-12 step size 0.125
+
+row                        Holm main               no topic           half 0             half 1             2025               2026               30+ posts          age 30+            quotes kept        Poisson            rank
+format: 1-2 images         yes  1.22 [1.19,1.25]   1.22 [1.19,1.26]   1.24 [1.20,1.29]   1.19 [1.15,1.23]   1.16 [1.12,1.20]   1.24 [1.20,1.28]   1.23 [1.20,1.27]   1.22 [1.19,1.26]   1.22 [1.19,1.25]   1.14 [1.08,1.20]   +7.7 [6.8,8.5]
+format: 3+ images          yes  1.74 [1.68,1.81]   1.75 [1.69,1.82]   1.80 [1.71,1.89]   1.69 [1.61,1.78]   1.66 [1.57,1.76]   1.77 [1.69,1.84]   1.76 [1.69,1.84]   1.77 [1.70,1.84]   1.75 [1.69,1.81]   1.42 [1.32,1.53]   +21.5 [20.3,22.7]
+format: video              yes  1.16 [1.11,1.21]   1.09 [1.05,1.14]   1.22 [1.15,1.29]   1.10 [1.05,1.16]   1.12 [1.06,1.19]   1.18 [1.13,1.24]   1.18 [1.12,1.23]   1.16 [1.12,1.21]   1.16 [1.12,1.21]   1.14 [1.05,1.24]   +5.8 [4.4,7.1]
+format: PDF document       NO   0.98 [0.92,1.05]   0.92 [0.86,0.98]   1.05 [0.95,1.16]   0.93 [0.86,1.01]   1.01 [0.93,1.09]   1.00 [0.92,1.08]   1.01 [0.93,1.09]   0.99 [0.92,1.06]   0.96 [0.89,1.03]   0.88 [0.69,1.13]   -0.1 [-2.4,2.1]
+format: link card          yes  0.69 [0.67,0.71]   0.64 [0.62,0.67]   0.70 [0.67,0.73]   0.68 [0.65,0.72]   0.64 [0.61,0.67]   0.72 [0.69,0.75]   0.71 [0.68,0.73]   0.69 [0.67,0.71]   0.70 [0.68,0.72]   0.62 [0.58,0.66]   -11.7 [-12.8,-10.6]
+topic: personal_story      yes  1.87 [1.81,1.93]   -                  2.00 [1.91,2.09]   1.77 [1.69,1.84]   1.91 [1.82,2.01]   1.81 [1.74,1.88]   1.77 [1.71,1.84]   1.88 [1.82,1.94]   1.90 [1.84,1.95]   1.89 [1.75,2.04]   +20.9 [19.9,21.9]
+topic: celebratory         yes  2.11 [2.03,2.20]   -                  2.13 [2.01,2.26]   2.09 [1.97,2.23]   2.09 [1.97,2.22]   2.09 [1.99,2.19]   2.13 [2.03,2.24]   2.08 [2.00,2.17]   1.90 [1.84,1.96]   2.31 [2.10,2.54]   +27.0 [25.7,28.4]
+topic: hiring              yes  1.83 [1.75,1.91]   -                  1.95 [1.83,2.08]   1.72 [1.62,1.82]   1.74 [1.63,1.87]   1.83 [1.74,1.92]   1.86 [1.76,1.96]   1.85 [1.77,1.94]   1.64 [1.58,1.69]   1.48 [1.36,1.61]   +23.1 [21.7,24.6]
+topic: event               yes  1.22 [1.19,1.26]   -                  1.22 [1.17,1.27]   1.23 [1.18,1.28]   1.15 [1.10,1.20]   1.24 [1.20,1.28]   1.23 [1.19,1.27]   1.22 [1.18,1.25]   1.23 [1.20,1.26]   1.00 [0.94,1.08]   +8.0 [7.0,8.9]
+topic: company_update      yes  1.61 [1.55,1.67]   -                  1.61 [1.53,1.69]   1.61 [1.52,1.71]   1.59 [1.49,1.69]   1.61 [1.54,1.67]   1.62 [1.55,1.69]   1.62 [1.56,1.68]   1.56 [1.51,1.61]   1.49 [1.36,1.63]   +19.0 [17.7,20.3]
+topic: product_update      yes  1.15 [1.11,1.19]   -                  1.14 [1.09,1.20]   1.15 [1.11,1.20]   1.15 [1.08,1.22]   1.15 [1.12,1.19]   1.14 [1.10,1.19]   1.16 [1.12,1.20]   1.14 [1.11,1.17]   1.11 [1.02,1.20]   +5.6 [4.4,6.7]
+topic: customer_highlight  yes  1.08 [1.04,1.12]   -                  1.08 [1.03,1.13]   1.08 [1.02,1.15]   1.07 [1.00,1.14]   1.08 [1.04,1.13]   1.08 [1.03,1.13]   1.08 [1.04,1.12]   1.07 [1.04,1.10]   0.95 [0.85,1.05]   +3.4 [2.0,4.9]
+topic: meme                yes  1.29 [1.22,1.35]   -                  1.36 [1.26,1.46]   1.22 [1.15,1.30]   1.30 [1.17,1.44]   1.27 [1.20,1.34]   1.30 [1.23,1.37]   1.30 [1.24,1.38]   1.30 [1.25,1.36]   1.74 [1.53,1.98]   +8.8 [7.3,10.2]
+length: 300-799            yes  1.17 [1.14,1.19]   1.14 [1.11,1.17]   1.19 [1.15,1.24]   1.14 [1.11,1.18]   1.18 [1.13,1.22]   1.17 [1.14,1.19]   1.17 [1.14,1.21]   1.18 [1.15,1.21]   1.21 [1.19,1.24]   1.16 [1.11,1.22]   +5.4 [4.7,6.2]
+length: 800-1499           yes  1.28 [1.25,1.32]   1.23 [1.19,1.26]   1.33 [1.28,1.38]   1.24 [1.20,1.28]   1.32 [1.27,1.38]   1.27 [1.23,1.30]   1.29 [1.24,1.33]   1.29 [1.26,1.33]   1.34 [1.31,1.37]   1.35 [1.27,1.43]   +8.4 [7.5,9.3]
+length: 1500+              yes  1.36 [1.31,1.40]   1.27 [1.23,1.32]   1.40 [1.33,1.49]   1.31 [1.25,1.37]   1.42 [1.34,1.51]   1.32 [1.27,1.38]   1.36 [1.30,1.42]   1.36 [1.31,1.41]   1.41 [1.36,1.46]   1.54 [1.42,1.68]   +9.9 [8.7,11.0]
+ends with ?                yes  0.87 [0.84,0.90]   0.83 [0.80,0.86]   0.88 [0.83,0.93]   0.87 [0.83,0.91]   0.84 [0.78,0.90]   0.89 [0.85,0.92]   0.87 [0.84,0.91]   0.86 [0.82,0.89]   0.86 [0.83,0.89]   0.82 [0.75,0.89]   -4.5 [-5.7,-3.3]
+hashtags                   yes  0.95 [0.93,0.98]   0.95 [0.92,0.97]   0.96 [0.93,0.99]   0.95 [0.91,0.98]   0.96 [0.92,0.99]   0.97 [0.95,1.00]   0.96 [0.93,0.99]   0.96 [0.93,0.98]   0.95 [0.93,0.97]   0.90 [0.86,0.94]   -1.4 [-2.2,-0.6]
+link in text               yes  0.81 [0.78,0.83]   0.78 [0.76,0.80]   0.82 [0.79,0.85]   0.79 [0.76,0.82]   0.82 [0.79,0.86]   0.81 [0.78,0.83]   0.81 [0.78,0.84]   0.81 [0.79,0.83]   0.83 [0.81,0.85]   0.82 [0.77,0.87]   -6.8 [-7.7,-5.8]
+tags a person              yes  1.15 [1.13,1.17]   1.19 [1.16,1.21]   1.15 [1.11,1.18]   1.15 [1.12,1.18]   1.13 [1.10,1.17]   1.13 [1.11,1.16]   1.14 [1.11,1.16]   1.14 [1.12,1.17]   1.13 [1.11,1.15]   1.04 [1.00,1.09]   +4.3 [3.7,5.0]
+tags a company             yes  1.26 [1.23,1.29]   1.30 [1.28,1.33]   1.25 [1.21,1.30]   1.26 [1.23,1.30]   1.24 [1.20,1.28]   1.25 [1.22,1.28]   1.23 [1.20,1.26]   1.26 [1.23,1.29]   1.27 [1.25,1.30]   1.21 [1.16,1.28]   +7.4 [6.8,8.1]
+day: Mon                   NO   0.98 [0.96,1.00]   0.98 [0.97,1.00]   0.99 [0.97,1.01]   0.97 [0.95,1.00]   0.99 [0.96,1.01]   0.98 [0.96,1.00]   0.98 [0.96,0.99]   0.98 [0.96,1.00]   0.98 [0.97,1.00]   0.97 [0.92,1.01]   -0.6 [-1.2,-0.0]
+day: Wed                   NO   0.99 [0.98,1.01]   0.99 [0.97,1.01]   0.99 [0.97,1.01]   1.00 [0.97,1.02]   0.98 [0.96,1.01]   0.99 [0.98,1.01]   0.98 [0.97,1.00]   0.99 [0.98,1.01]   0.99 [0.98,1.01]   0.97 [0.92,1.03]   -0.1 [-0.6,0.5]
+day: Thu                   yes  0.96 [0.95,0.98]   0.96 [0.95,0.98]   0.98 [0.95,1.00]   0.96 [0.94,0.98]   0.95 [0.92,0.98]   0.97 [0.95,0.99]   0.96 [0.95,0.98]   0.96 [0.95,0.98]   0.97 [0.96,0.99]   0.96 [0.91,1.01]   -1.1 [-1.6,-0.6]
+day: Fri                   yes  0.96 [0.94,0.97]   0.95 [0.94,0.97]   0.95 [0.93,0.97]   0.96 [0.94,0.99]   0.95 [0.92,0.98]   0.96 [0.94,0.98]   0.95 [0.93,0.97]   0.95 [0.93,0.97]   0.96 [0.95,0.98]   0.90 [0.85,0.95]   -1.5 [-2.1,-0.9]
+day: Sat                   NO   0.98 [0.95,1.01]   0.98 [0.95,1.01]   0.97 [0.93,1.02]   0.98 [0.94,1.02]   0.94 [0.89,1.00]   0.98 [0.95,1.02]   0.99 [0.95,1.02]   0.97 [0.94,1.00]   0.99 [0.96,1.01]   0.93 [0.87,1.00]   -0.4 [-1.5,0.7]
+day: Sun                   NO   1.01 [0.98,1.04]   1.02 [0.99,1.05]   1.02 [0.98,1.06]   1.00 [0.97,1.04]   1.03 [0.97,1.08]   1.00 [0.97,1.03]   1.01 [0.98,1.05]   1.01 [0.98,1.04]   1.00 [0.98,1.03]   1.00 [0.90,1.12]   +1.0 [-0.0,2.0]
+hour: 0-5                  NO   1.01 [0.99,1.04]   1.01 [0.98,1.04]   1.01 [0.97,1.05]   1.01 [0.98,1.05]   0.99 [0.95,1.03]   1.02 [0.99,1.05]   1.03 [1.00,1.06]   1.02 [0.99,1.04]   1.00 [0.98,1.02]   1.01 [0.95,1.08]   +0.6 [-0.3,1.5]
+hour: 6-8                  NO   1.01 [0.98,1.04]   1.00 [0.97,1.03]   1.00 [0.95,1.04]   1.02 [0.99,1.05]   1.00 [0.96,1.04]   1.01 [0.98,1.04]   1.01 [0.97,1.04]   1.01 [0.99,1.04]   1.00 [0.98,1.02]   1.03 [0.95,1.12]   +0.2 [-0.7,1.0]
+hour: 12-14                NO   1.00 [0.99,1.02]   1.00 [0.99,1.02]   1.01 [0.99,1.04]   0.99 [0.97,1.02]   1.01 [0.98,1.04]   1.00 [0.98,1.02]   1.00 [0.99,1.02]   1.01 [0.99,1.03]   1.01 [0.99,1.02]   0.98 [0.93,1.02]   +0.0 [-0.6,0.6]
+hour: 15-17                NO   0.99 [0.97,1.01]   0.99 [0.97,1.01]   1.00 [0.97,1.03]   0.98 [0.96,1.01]   0.98 [0.95,1.01]   0.99 [0.97,1.02]   0.99 [0.97,1.02]   1.00 [0.98,1.02]   1.00 [0.99,1.02]   0.93 [0.87,0.98]   -0.2 [-0.9,0.6]
+hour: 18-23                NO   1.01 [0.98,1.03]   1.01 [0.98,1.04]   1.01 [0.98,1.05]   1.00 [0.97,1.03]   1.01 [0.97,1.04]   1.00 [0.97,1.03]   1.01 [0.98,1.04]   1.01 [0.99,1.04]   1.00 [0.98,1.02]   0.98 [0.92,1.04]   +0.3 [-0.6,1.1]
+
+== QUOTE REPOSTS as their own format (column "quotes kept")
+format: quote repost   0.432 [0.419, 0.446]  z -54.3  log10p -642.5 | quote reposts 30157 of 123635 posts (24.4%) | people with quote reposts and other posts 2327 | sample people 2740
+median reactions: quote reposts 11 | text-only posts 24 | all other own posts 33
+DESCRIPTIVE, unplanned: the EARLIER coding (quote reposts counted as text-only posts), same model, for the before/after in the text:
+  format: 1-2 images       earlier coding 1.85 [1.80,1.89]  ->  locked 1.22 [1.19,1.25]
+  format: 3+ images        earlier coding 2.77 [2.67,2.87]  ->  locked 1.74 [1.68,1.81]
+  format: video            earlier coding 1.81 [1.74,1.89]  ->  locked 1.16 [1.11,1.21]
+  format: PDF document     earlier coding 1.44 [1.34,1.55]  ->  locked 0.98 [0.92,1.05]
+  format: link card        earlier coding 1.12 [1.09,1.15]  ->  locked 0.69 [0.67,0.71]
+  ends with ?              earlier coding 0.93 [0.89,0.96]  ->  locked 0.87 [0.84,0.90]
+  hashtags                 earlier coding 0.99 [0.97,1.01]  ->  locked 0.95 [0.93,0.98]
+  link in text             earlier coding 0.85 [0.83,0.87]  ->  locked 0.81 [0.78,0.83]
+the EARLIER coding with the model as it was shared (no timing rows), next to the locked sample with the same no-timing model:
+  format: 1-2 images       earlier coding 1.85 [1.81,1.89]  ->  locked 1.22 [1.19,1.25]
+  format: 3+ images        earlier coding 2.77 [2.67,2.87]  ->  locked 1.74 [1.68,1.80]
+  format: video            earlier coding 1.81 [1.74,1.89]  ->  locked 1.16 [1.11,1.21]
+  format: PDF document     earlier coding 1.44 [1.34,1.55]  ->  locked 0.98 [0.92,1.05]
+  format: link card        earlier coding 1.12 [1.09,1.15]  ->  locked 0.69 [0.67,0.71]
+
+== FLAGS vs the main column. DIR = other side of 1.00 (DIR* = and its own 95% interval excludes 1.00); LOST = passes Holm in main, interval includes 1.00 here; GAIN = fails Holm in main, interval excludes 1.00 here
+format: PDF document        GAIN@notopic 0.92 [0.86,0.98] ; DIR@half0 1.05 [0.95,1.16] ; DIR@y2025 1.01 [0.93,1.09] ; DIR@p30 1.01 [0.93,1.09]
+topic: event                LOST@poisson 1.00 [0.94,1.08]
+topic: customer_highlight   DIR@poisson 0.95 [0.85,1.05]
+hashtags                    LOST@y2026 0.97 [0.95,1.00]
+tags a person               LOST@poisson 1.04 [1.00,1.09]
+day: Mon                    GAIN@half1 0.97 [0.95,1.00] ; GAIN@y2026 0.98 [0.96,1.00] ; GAIN@p30 0.98 [0.96,0.99] ; GAIN@age30 0.98 [0.96,1.00] ; GAIN@quotes 0.98 [0.97,1.00] ; GAIN@rank -0.6 [-1.2,-0.0]
+day: Thu                    LOST@poisson 0.96 [0.91,1.01]
+day: Sat                    GAIN@y2025 0.94 [0.89,1.00] ; GAIN@age30 0.97 [0.94,1.00]
+day: Sun                    DIR@y2026 1.00 [0.97,1.03]
+hour: 0-5                   DIR@y2025 0.99 [0.95,1.03] ; GAIN@p30 1.03 [1.00,1.06]
+hour: 6-8                   DIR@half0 1.00 [0.95,1.04] ; DIR@y2025 1.00 [0.96,1.04]
+hour: 12-14                 DIR@half1 0.99 [0.97,1.02] ; DIR@y2026 1.00 [0.98,1.02] ; DIR@poisson 0.98 [0.93,1.02]
+hour: 15-17                 DIR@quotes 1.00 [0.99,1.02] ; GAIN@poisson 0.93 [0.87,0.98]
+hour: 18-23                 DIR@quotes 1.00 [0.98,1.02] ; DIR@poisson 0.98 [0.92,1.04]
+
+rows with NO flag in any column (18 of 32): format: 1-2 images | format: 3+ images | format: video | format: link card | topic: personal_story | topic: celebratory | topic: hiring | topic: company_update | topic: product_update | topic: meme | length: 300-799 | length: 800-1499 | length: 1500+ | ends with ? | link in text | tags a company | day: Wed | day: Fri
+rows WITH a flag (14): format: PDF document | topic: event | topic: customer_highlight | hashtags | tags a person | day: Mon | day: Thu | day: Sat | day: Sun | hour: 0-5 | hour: 6-8 | hour: 12-14 | hour: 15-17 | hour: 18-23
+DIR* flags (opposite direction AND own interval excludes 1.00): none
+  DIR   14 cells; non-timing rows: format: PDF document@half0, format: PDF document@y2025, format: PDF document@p30, topic: customer_highlight@poisson; timing rows: day: Sun@y2026, hour: 0-5@y2025, hour: 6-8@half0, hour: 6-8@y2025, hour: 12-14@half1, hour: 12-14@y2026, hour: 12-14@poisson, hour: 15-17@quotes, hour: 18-23@quotes, hour: 18-23@poisson
+  DIR*  0 cells; non-timing rows: none; timing rows: none
+  LOST  4 cells; non-timing rows: topic: event@poisson, hashtags@y2026, tags a person@poisson; timing rows: day: Thu@poisson
+  GAIN  11 cells; non-timing rows: format: PDF document@notopic; timing rows: day: Mon@half1, day: Mon@y2026, day: Mon@p30, day: Mon@age30, day: Mon@quotes, day: Mon@rank, day: Sat@y2025, day: Sat@age30, hour: 0-5@p30, hour: 15-17@poisson
+non-timing rows with a flag (5 of 21): format: PDF document | topic: event | topic: customer_highlight | hashtags | tags a person
+
+== TIMING RANGE in every column (baseline 1.00 included): weekday rows, hour rows
+main      weekday 0.956 to 1.010 | hour 0.993 to 1.015 | any point estimate outside 0.90-1.10: no
+notopic   weekday 0.954 to 1.019 | hour 0.991 to 1.010 | any point estimate outside 0.90-1.10: no
+half0     weekday 0.950 to 1.019 | hour 0.995 to 1.014 | any point estimate outside 0.90-1.10: no
+half1     weekday 0.956 to 1.003 | hour 0.984 to 1.017 | any point estimate outside 0.90-1.10: no
+y2025     weekday 0.942 to 1.026 | hour 0.978 to 1.008 | any point estimate outside 0.90-1.10: no
+y2026     weekday 0.956 to 1.000 | hour 0.993 to 1.019 | any point estimate outside 0.90-1.10: no
+p30       weekday 0.947 to 1.014 | hour 0.994 to 1.030 | any point estimate outside 0.90-1.10: no
+age30     weekday 0.952 to 1.007 | hour 0.999 to 1.018 | any point estimate outside 0.90-1.10: no
+quotes    weekday 0.962 to 1.002 | hour 0.997 to 1.008 | any point estimate outside 0.90-1.10: no
+poisson   weekday 0.903 to 1.002 | hour 0.925 to 1.031 | any point estimate outside 0.90-1.10: no
+
+== SPREAD of each non-timing row across the multiplier columns (main + 9 robustness columns, rank excluded). A summary of the table above, not a new test.
+format: 1-2 images          1.14 (poisson) to 1.24 (half0)
+format: 3+ images           1.42 (poisson) to 1.80 (half0)
+format: video               1.09 (notopic) to 1.22 (half0)
+format: PDF document        0.88 (poisson) to 1.05 (half0)
+format: link card           0.62 (poisson) to 0.72 (y2026)
+topic: personal_story       1.77 (half1) to 2.00 (half0)
+topic: celebratory          1.90 (quotes) to 2.31 (poisson)
+topic: hiring               1.48 (poisson) to 1.95 (half0)
+topic: event                1.00 (poisson) to 1.24 (y2026)
+topic: company_update       1.49 (poisson) to 1.62 (age30)
+topic: product_update       1.11 (poisson) to 1.16 (age30)
+topic: customer_highlight   0.95 (poisson) to 1.08 (half1)
+topic: meme                 1.22 (half1) to 1.74 (poisson)
+length: 300-799             1.14 (notopic) to 1.21 (quotes)
+length: 800-1499            1.23 (notopic) to 1.35 (poisson)
+length: 1500+               1.27 (notopic) to 1.54 (poisson)
+ends with ?                 0.82 (poisson) to 0.89 (y2026)
+hashtags                    0.90 (poisson) to 0.97 (y2026)
+link in text                0.78 (notopic) to 0.83 (quotes)
+tags a person               1.04 (poisson) to 1.19 (notopic)
+tags a company              1.21 (poisson) to 1.30 (notopic)
+
+run time 13.7 s

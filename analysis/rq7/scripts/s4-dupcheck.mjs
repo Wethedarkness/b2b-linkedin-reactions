@@ -1,0 +1,25 @@
+// RQ7 sanity check (EXPLORATORY, added after the plan): are close-together own posts real separate posts or the same post stored twice?
+// node scripts/s4-dupcheck.mjs -> out/s4-dupcheck.txt
+import { build, fe, traits, L1, logger, fx3, np, D1, H } from './util.mjs';
+const { ALL, byP, F, S } = build();
+const { log, num, raw, save } = logger('s4-dupcheck');
+log(`RQ7 duplicate check. Run ${new Date().toISOString()}.`);
+let pairs = 0, sameLen = 0, sameLenR = 0, under60 = 0, under600 = 0; const gaps = [];
+for (const a of byP.values()) { const o = a.filter(r => !r.rep); for (let i = 1; i < o.length; i++) { const g = o[i].t - o[i - 1].t; if (g < 6 * H) { pairs++; gaps.push(g); if (o[i].len === o[i - 1].len) { sameLen++; if (o[i].r === o[i - 1].r) sameLenR++; } if (g < 60) under60++; if (g < 600) under600++; } } }
+log(`consecutive own-original pairs under 6h apart: ${pairs} | identical character length: ${sameLen} (${(100 * sameLen / pairs).toFixed(2)}%) | identical length and identical reaction count: ${sameLenR} (${(100 * sameLenR / pairs).toFixed(2)}%) | under 60 seconds apart: ${under60} (${(100 * under60 / pairs).toFixed(2)}%) | under 10 minutes apart: ${under600} (${(100 * under600 / pairs).toFixed(2)}%)`);
+{ const per = new Map(); let n10 = 0; for (const a of byP.values()) { const o = a.filter(r => !r.rep); for (let i = 1; i < o.length; i++) if (o[i].t - o[i - 1].t < 600) { n10++; per.set(o[i].pid, (per.get(o[i].pid) || 0) + 1); } } const top = [...per.values()].sort((x, y) => y - x); const t20 = top.slice(0, 20).reduce((x, y) => x + y, 0);
+  log(`BATCH pairs of own originals under 10 minutes apart: ${n10}, written by ${per.size} of ${byP.size} tracked people; the 20 people with the most such pairs account for ${(100 * t20 / n10).toFixed(1)}%`); raw('batch_people', 'tracked people with any pair of own originals under 10 minutes apart', per.size, null, byP.size, { pairs: n10 }); raw('batch_top20_share', 'share of under-10-minute pairs written by the 20 people with the most such pairs (percent)', 100 * t20 / n10, null, null); }
+gaps.sort((x, y) => x - y); log(`gap quantiles among those pairs (minutes): 10% ${(gaps[Math.floor(pairs * 0.1)] / 60).toFixed(0)}, 25% ${(gaps[Math.floor(pairs * 0.25)] / 60).toFixed(0)}, 50% ${(gaps[Math.floor(pairs * 0.5)] / 60).toFixed(0)}, 75% ${(gaps[Math.floor(pairs * 0.75)] / 60).toFixed(0)}`);
+// how concentrated are the close pairs: share of focal posts with an own original within 24h, by the person's posting volume
+{ const cnt = new Map(); for (const r of S) cnt.set(r.pid, (cnt.get(r.pid) || 0) + 1); const own = r => Math.min(r.oPO, r.oNO) < D1; const bands = [[10, 24], [25, 49], [50, 99], [100, 199], [200, 1e9]];
+  for (const [lo, hi] of bands) { const T = S.filter(r => cnt.get(r.pid) >= lo && cnt.get(r.pid) <= hi); if (lo >= 100) { log('High-volume band withheld to protect small groups.'); continue; } log(`people with ${lo}-${hi === 1e9 ? '' : hi} focal posts: ${np(T)} people, ${T.length} posts, own original within 24h on ${(100 * T.filter(own).length / T.length).toFixed(1)}%`); } }
+// rerun the main flags without focal posts whose nearest own original is less than 600 seconds away
+{ const mn = Math.min; const own = r => mn(r.oPO, r.oNO) < D1, mate = r => mn(r.mPO, r.mNO) < D1, oq = r => mn(r.oPQ, r.oNQ) < D1, mq = r => mn(r.mPQ, r.mNQ) < D1;
+  const X = [['own original within 24h', own], ['teammate original within 24h', mate], ['own quote repost within 24h', oq], ['teammate quote repost within 24h', mq]];
+  const T = S.filter(r => mn(r.oPO, r.oNO) >= 600); const m = fe(T, [...X, ...traits({ time: true })], [['reactions', L1]], { fe: [r => r.pid, r => r.mo], cluster: r => r.cid }); const c = m.res.reactions.coef;
+  log(`MAIN FLAGS without focal posts that have an own original under 10 minutes away | own original within 24h ${fx3(c[X[0][0]])} | teammate original within 24h ${fx3(c[X[1][0]])} | N=${m.N}`); num('own24_no10min', 'own original within 24h, focal posts with an own original under 10 minutes away dropped', c[X[0][0]], m.N, np(T)); num('mate24_no10min', 'teammate original within 24h, same sample', c[X[1][0]], m.N, np(T));
+  // by posting volume: is the own-post gap only a heavy-poster thing?
+  const cnt = new Map(); for (const r of S) cnt.set(r.pid, (cnt.get(r.pid) || 0) + 1);
+  for (const [lo, hi, id] of [[10, 49, 'light'], [50, 1e9, 'heavy']]) { const T2 = S.filter(r => cnt.get(r.pid) >= lo && cnt.get(r.pid) <= hi); const m2 = fe(T2, [...X, ...traits({ time: true })], [['reactions', L1]], { fe: [r => r.pid, r => r.mo], cluster: r => r.cid }); const c2 = m2.res.reactions.coef;
+    log(`MAIN FLAGS, people with ${lo}${hi === 1e9 ? '+' : '-' + hi} focal posts | own original within 24h ${fx3(c2[X[0][0]])} | teammate original within 24h ${fx3(c2[X[1][0]])} | N=${m2.N}, people=${np(T2)}`); num('own24_' + id, `own original within 24h, people with ${lo}${hi === 1e9 ? '+' : '-' + hi} focal posts`, c2[X[0][0]], m2.N, np(T2)); num('mate24_' + id, `teammate original within 24h, people with ${lo}${hi === 1e9 ? '+' : '-' + hi} focal posts`, c2[X[1][0]], m2.N, np(T2)); } }
+save();

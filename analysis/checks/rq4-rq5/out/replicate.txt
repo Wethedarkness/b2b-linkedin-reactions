@@ -1,0 +1,193 @@
+SAMPLE {"nRaw":229559,"nRep":50152,"nYoung":74238,"ageOdd":0,"afterRepAge":105169,"posts":90944,"people":2303,"companies":587,"oddCat":1,"fmt":{"link card":14499,"text only":20041,"1-2 images":39498,"video":10164,"3+ images":5579,"PDF document":1163},"cat":{"industry_insight":32222,"product_update":9474,"personal_story":13379,"celebratory":3836,"customer_highlight":2663,"meme":3173,"company_update":4306,"event":15540,"hiring":6350,"":1},"yr":{"2025":27488,"2026":63456}}
+OLS all: N 90944 G 2303 K 43 dropped []
+
+RQ4(a) ln(1+count), all 21 traits (reactions | comments | reposts)
+  format: 1-2 images         1.215x [1.185, 1.246] | 0.970x [0.944, 0.996] | 1.070x [1.050, 1.090]
+  format: 3+ images          1.740x [1.679, 1.804] | 1.227x [1.175, 1.281] | 1.072x [1.044, 1.101]
+  format: video              1.159x [1.114, 1.207] | 1.009x [0.968, 1.051] | 1.321x [1.272, 1.371]
+  format: PDF document       0.984x [0.923, 1.049] | 0.861x [0.802, 0.924] | 1.156x [1.085, 1.230]
+  format: link card          0.689x [0.666, 0.712] | 0.659x [0.639, 0.680] | 1.096x [1.070, 1.123]
+  topic: personal_story      1.874x [1.815, 1.935] | 1.709x [1.649, 1.770] | 0.895x [0.879, 0.912]
+  topic: celebratory         2.113x [2.026, 2.204] | 1.742x [1.654, 1.835] | 1.514x [1.450, 1.581]
+  topic: hiring              1.829x [1.749, 1.913] | 1.399x [1.328, 1.474] | 1.730x [1.654, 1.809]
+  topic: event               1.224x [1.189, 1.259] | 0.919x [0.893, 0.945] | 1.084x [1.058, 1.110]
+  topic: company_update      1.607x [1.546, 1.669] | 1.200x [1.157, 1.244] | 1.070x [1.039, 1.103]
+  topic: product_update      1.149x [1.112, 1.187] | 0.999x [0.969, 1.030] | 1.190x [1.156, 1.226]
+  topic: customer_highlight  1.078x [1.038, 1.120] | 0.865x [0.832, 0.900] | 1.101x [1.063, 1.140]
+  topic: meme                1.284x [1.222, 1.349] | 1.282x [1.227, 1.339] | 0.940x [0.901, 0.981]
+  length: 300-799            1.168x [1.142, 1.195] | 1.167x [1.139, 1.195] | 1.115x [1.097, 1.132]
+  length: 800-1499           1.282x [1.248, 1.317] | 1.338x [1.300, 1.378] | 1.224x [1.199, 1.249]
+  length: 1500+              1.356x [1.307, 1.406] | 1.479x [1.425, 1.535] | 1.357x [1.316, 1.398]
+  ends with ?                0.869x [0.837, 0.902] | 1.044x [1.006, 1.083] | 0.954x [0.929, 0.980]
+  hashtags                   0.954x [0.931, 0.977] | 0.919x [0.898, 0.941] | 0.980x [0.964, 0.996]
+  link in text               0.805x [0.783, 0.829] | 0.776x [0.757, 0.796] | 1.090x [1.066, 1.115]
+  tags a person              1.149x [1.124, 1.173] | 1.160x [1.135, 1.186] | 1.050x [1.030, 1.071]
+  tags a company             1.259x [1.232, 1.287] | 1.163x [1.139, 1.187] | 1.111x [1.091, 1.131]
+
+RQ4 counts {"posts":90944,"people":2303,"zeroReposts":49762,"zeroComments":27519,"zeroReactions":3321,"big":70058,"bigPeople":2212,"bigRB":70047,"bigRBPeople":2212,"rb":87611,"rbPeople":2298}
+
+RQ4(b) levels among 10+ reactions: N 70058 G 2212 | with breakdown N 70047 G 2212
+  format: 1-2 images         c/100r -3.038 [-3.525, -2.552] | s/100r 0.043 [-0.085, 0.171] | insightful -0.368 [-0.485, -0.250] | celebrate 0.225 [0.041, 0.410]
+  format: 3+ images          c/100r -3.456 [-4.092, -2.819] | s/100r -0.727 [-0.906, -0.547] | insightful -0.776 [-0.921, -0.632] | celebrate -0.029 [-0.290, 0.233]
+  format: video              c/100r -2.461 [-3.122, -1.801] | s/100r 1.175 [0.959, 1.391] | insightful -0.715 [-0.874, -0.557] | celebrate 0.428 [0.175, 0.682]
+  format: PDF document       c/100r -3.161 [-5.060, -1.262] | s/100r 1.493 [0.912, 2.074] | insightful 0.649 [0.161, 1.136] | celebrate 0.069 [-0.448, 0.586]
+  format: link card          c/100r -4.250 [-4.787, -3.713] | s/100r 1.672 [1.464, 1.880] | insightful 0.076 [-0.092, 0.245] | celebrate -0.419 [-0.663, -0.175]
+  topic: personal_story      c/100r -0.050 [-0.676, 0.577] | s/100r -1.371 [-1.494, -1.249] | insightful -3.024 [-3.194, -2.855] | celebrate 4.286 [3.994, 4.578]
+  topic: celebratory         c/100r -0.909 [-1.443, -0.374] | s/100r -0.086 [-0.265, 0.093] | insightful -3.648 [-3.822, -3.473] | celebrate 8.991 [8.625, 9.356]
+  topic: hiring              c/100r -1.872 [-2.610, -1.134] | s/100r 2.462 [2.132, 2.791] | insightful -3.675 [-3.849, -3.502] | celebrate 2.411 [2.092, 2.729]
+  topic: event               c/100r -3.162 [-3.670, -2.655] | s/100r 0.264 [0.083, 0.445] | insightful -3.240 [-3.406, -3.074] | celebrate 2.510 [2.296, 2.723]
+  topic: company_update      c/100r -2.470 [-3.084, -1.856] | s/100r -0.444 [-0.613, -0.276] | insightful -3.357 [-3.526, -3.187] | celebrate 3.413 [3.144, 3.681]
+  topic: product_update      c/100r -1.786 [-2.266, -1.305] | s/100r 0.978 [0.790, 1.166] | insightful -2.435 [-2.613, -2.258] | celebrate 3.377 [3.134, 3.620]
+  topic: customer_highlight  c/100r -3.068 [-3.654, -2.482] | s/100r 0.668 [0.432, 0.903] | insightful -2.799 [-2.989, -2.609] | celebrate 3.625 [3.288, 3.961]
+  topic: meme                c/100r 0.589 [-0.549, 1.726] | s/100r -1.155 [-1.569, -0.741] | insightful -3.294 [-3.537, -3.051] | celebrate -1.351 [-1.689, -1.014]
+  length: 300-799            c/100r 0.814 [0.415, 1.212] | s/100r 0.306 [0.172, 0.439] | insightful 0.419 [0.325, 0.512] | celebrate 0.005 [-0.157, 0.166]
+  length: 800-1499           c/100r 1.513 [1.018, 2.008] | s/100r 0.583 [0.433, 0.732] | insightful 0.987 [0.873, 1.100] | celebrate -0.046 [-0.230, 0.139]
+  length: 1500+              c/100r 1.939 [1.303, 2.574] | s/100r 0.893 [0.717, 1.068] | insightful 1.689 [1.521, 1.856] | celebrate -0.291 [-0.515, -0.067]
+  ends with ?                c/100r 3.502 [2.480, 4.525] | s/100r -0.027 [-0.233, 0.180] | insightful 0.447 [0.228, 0.666] | celebrate -1.014 [-1.243, -0.785]
+  hashtags                   c/100r -0.478 [-0.882, -0.074] | s/100r 0.095 [-0.055, 0.246] | insightful -0.026 [-0.128, 0.076] | celebrate -0.032 [-0.220, 0.157]
+  link in text               c/100r -1.741 [-2.100, -1.382] | s/100r 1.051 [0.885, 1.216] | insightful -0.053 [-0.148, 0.042] | celebrate 0.016 [-0.164, 0.195]
+  tags a person              c/100r 0.122 [-0.162, 0.406] | s/100r 0.064 [-0.038, 0.166] | insightful -0.503 [-0.578, -0.428] | celebrate 1.165 [1.026, 1.303]
+  tags a company             c/100r -0.200 [-0.515, 0.114] | s/100r 0.096 [0.000, 0.193] | insightful -0.372 [-0.452, -0.292] | celebrate 1.591 [1.440, 1.742]
+
+RQ4 log-scale paired Holm (42): {"passed":34,"comments":18,"reposts":16,"traitsAny":21,"none":[]}
+Poisson r: n 90882 people 2298 zero-total people 5 iterations 4 step 1.44e-11 scoreMax 1.10e-5
+Poisson c: n 89894 people 2261 zero-total people 42 iterations 4 step 5.89e-10 scoreMax 4.60e-5
+Poisson s: n 87962 people 2192 zero-total people 111 iterations 4 step 1.11e-10 scoreMax 2.79e-6
+Poisson time s 0.326
+
+RQ4(c) Poisson raw-count multipliers (reactions | comments | reposts | comments/reactions | reposts/reactions)
+  format: 1-2 images         1.137x [1.077, 1.200] | 0.904x [0.835, 0.979] | 1.255x [1.096, 1.438] | 0.795x [0.741, 0.854] | 1.104x [0.985, 1.238]
+  format: 3+ images          1.418x [1.318, 1.524] | 1.014x [0.917, 1.122] | 1.197x [0.984, 1.457] | 0.716x [0.655, 0.782] | 0.844x [0.712, 1.001]
+  format: video              1.142x [1.052, 1.239] | 1.092x [0.978, 1.219] | 1.988x [1.719, 2.299] | 0.957x [0.874, 1.046] | 1.742x [1.548, 1.959]
+  format: PDF document       0.891x [0.694, 1.144] | 0.900x [0.735, 1.100] | 1.103x [0.669, 1.819] | 1.010x [0.771, 1.324] | 1.239x [0.788, 1.947]
+  format: link card          0.624x [0.585, 0.665] | 0.480x [0.425, 0.543] | 1.062x [0.934, 1.208] | 0.770x [0.693, 0.855] | 1.703x [1.521, 1.905]
+  topic: personal_story      1.885x [1.744, 2.038] | 1.664x [1.446, 1.914] | 0.719x [0.576, 0.898] | 0.882x [0.789, 0.987] | 0.381x [0.304, 0.479]
+  topic: celebratory         2.320x [2.111, 2.548] | 2.399x [2.066, 2.784] | 2.509x [2.179, 2.889] | 1.034x [0.922, 1.160] | 1.082x [0.975, 1.200]
+  topic: hiring              1.483x [1.363, 1.614] | 1.485x [1.249, 1.766] | 1.897x [1.637, 2.199] | 1.001x [0.856, 1.171] | 1.279x [1.143, 1.431]
+  topic: event               1.000x [0.933, 1.072] | 0.728x [0.651, 0.815] | 0.901x [0.797, 1.020] | 0.728x [0.652, 0.813] | 0.901x [0.828, 0.981]
+  topic: company_update      1.489x [1.362, 1.629] | 1.100x [0.967, 1.250] | 1.068x [0.876, 1.301] | 0.738x [0.658, 0.828] | 0.717x [0.611, 0.840]
+  topic: product_update      1.107x [1.022, 1.199] | 1.053x [0.921, 1.204] | 1.409x [1.259, 1.577] | 0.951x [0.850, 1.065] | 1.273x [1.176, 1.378]
+  topic: customer_highlight  0.948x [0.852, 1.056] | 0.611x [0.534, 0.698] | 0.999x [0.866, 1.152] | 0.644x [0.566, 0.733] | 1.053x [0.947, 1.171]
+  topic: meme                1.740x [1.532, 1.976] | 1.332x [1.185, 1.499] | 1.111x [0.912, 1.353] | 0.766x [0.682, 0.859] | 0.638x [0.526, 0.775]
+  length: 300-799            1.167x [1.115, 1.221] | 1.249x [1.168, 1.336] | 1.399x [1.251, 1.564] | 1.071x [1.011, 1.133] | 1.199x [1.094, 1.314]
+  length: 800-1499           1.352x [1.274, 1.435] | 1.580x [1.444, 1.729] | 1.828x [1.591, 2.101] | 1.169x [1.078, 1.267] | 1.352x [1.211, 1.510]
+  length: 1500+              1.556x [1.432, 1.692] | 1.809x [1.602, 2.043] | 2.503x [2.148, 2.918] | 1.162x [1.046, 1.291] | 1.609x [1.435, 1.803]
+  ends with ?                0.814x [0.747, 0.887] | 0.954x [0.868, 1.049] | 0.837x [0.703, 0.996] | 1.172x [1.068, 1.287] | 1.028x [0.905, 1.167]
+  hashtags                   0.904x [0.864, 0.945] | 0.763x [0.701, 0.830] | 0.909x [0.806, 1.026] | 0.844x [0.791, 0.902] | 1.006x [0.912, 1.110]
+  link in text               0.819x [0.768, 0.873] | 0.791x [0.736, 0.851] | 1.014x [0.850, 1.211] | 0.966x [0.883, 1.058] | 1.239x [1.088, 1.411]
+  tags a person              1.042x [0.994, 1.092] | 1.107x [1.023, 1.198] | 0.899x [0.812, 0.994] | 1.063x [0.990, 1.141] | 0.863x [0.803, 0.927]
+  tags a company             1.215x [1.155, 1.278] | 1.268x [1.201, 1.338] | 1.149x [1.029, 1.282] | 1.043x [0.985, 1.105] | 0.945x [0.868, 1.029]
+
+RQ4 raw-count paired Holm (42): {"passed":22,"comments":10,"reposts":12,"traitsAny":18,"none":["format: PDF document","topic: celebratory","tags a company"]}
+RQ4 split half0: n 34317 | story s/100r -1.518 [-1.706, -1.329] | ? c/100r 3.591 [2.244, 4.937] | 1500+ insightful 1.642 [1.402, 1.882] | celebratory celebrate 9.278 [8.772, 9.785]
+RQ4 split half1: n 35741 | story s/100r -1.235 [-1.393, -1.078] | ? c/100r 3.419 [1.916, 4.921] | 1500+ insightful 1.738 [1.505, 1.971] | celebratory celebrate 8.695 [8.171, 9.220]
+RQ4 split 2025: n 23000 | story s/100r -1.330 [-1.533, -1.127] | ? c/100r 3.803 [2.078, 5.527] | 1500+ insightful 1.665 [1.366, 1.964] | celebratory celebrate 9.245 [8.711, 9.779]
+RQ4 split 2026: n 47058 | story s/100r -1.336 [-1.473, -1.200] | ? c/100r 3.215 [1.952, 4.478] | 1500+ insightful 1.716 [1.523, 1.908] | celebratory celebrate 8.834 [8.411, 9.257]
+RQ4 split age30: n 64131 | story s/100r -1.393 [-1.519, -1.267] | ? c/100r 3.478 [2.379, 4.577] | 1500+ insightful 1.708 [1.533, 1.884] | celebratory celebrate 9.015 [8.636, 9.395]
+
+RQ5 person checks {"people":2303,"fcVaries":0,"rcVaries":0,"multiCo":4,"tieT":0}
+RQ5(a) coverage {"withF":637,"withFPosts":30244,"noF":1666,"noFPosts":60700,"medWith":[50.5,45.5,56],"medWithout":[25.25,23.5,27],"leadWith":46.93877551020408,"leadWithout":24.54981992797119}
+RQ5(b) slope {"n":631,"posts":29960,"zeroMed":6,"zeroFc":0,"boot":[0.5686377423313845,0.5110274422680493,0.62736010851744],"hc1":[0.568637742331413,0.5102637549346628,0.6270117297281631],"doubling":[1.4831224781691872,1.4250647208033524,1.5447357967929778],"plus1All":0.5683311729554209}
+RQ5(b) follower cuts [4387,11662] per-1000 medians [{"n":213,"minF":15,"maxF":4387,"ci":[11.397058823529411,9.922231161169215,13.052936910804931]},{"n":212,"minF":4425,"maxF":11662,"ci":[7.3904794970278616,6.366306447742785,7.958492351209516]},{"n":212,"minF":11746,"maxF":1671462,"ci":[4.419661209153214,3.6913695651669993,5.058179314258924]}]
+prior cuts [18,51] emp cuts [40,231,481] cfc cuts [5499,21655,568]
+
+RQ5(c/d) model fc: N 30244 people 637 groups [[6156,213],[8274,212],[15814,212]] dropped ["main g1","main g2"] | Holm passes 1: tags a person
+  format: 3+ images        low 1.739x [1.564, 1.933] | high 1.570x [1.423, 1.733] | ratio 0.903x [0.782, 1.043] | p 1.66e-1 holm 0.9966
+  format: 1-2 images       low 1.205x [1.113, 1.304] | high 1.176x [1.105, 1.251] | ratio 0.976x [0.885, 1.077] | p 6.27e-1 holm 1.0000
+  format: video            low 1.159x [1.034, 1.298] | high 1.182x [1.079, 1.294] | ratio 1.020x [0.885, 1.176] | p 7.85e-1 holm 1.0000
+  format: link card        low 0.687x [0.631, 0.748] | high 0.689x [0.630, 0.755] | ratio 1.004x [0.888, 1.136] | p 9.48e-1 holm 1.0000
+  topic: personal_story    low 1.775x [1.625, 1.939] | high 1.616x [1.502, 1.740] | ratio 0.910x [0.817, 1.015] | p 8.96e-2 holm 0.6359
+  topic: celebratory       low 1.826x [1.584, 2.105] | high 2.153x [1.969, 2.354] | ratio 1.179x [1.009, 1.377] | p 3.76e-2 holm 0.3759
+  topic: hiring            low 1.867x [1.650, 2.114] | high 1.808x [1.630, 2.005] | ratio 0.968x [0.834, 1.124] | p 6.69e-1 holm 1.0000
+  length: 1500+            low 1.317x [1.215, 1.427] | high 1.539x [1.404, 1.687] | ratio 1.169x [1.048, 1.304] | p 4.98e-3 holm 0.0548
+  ends with ?              low 0.789x [0.703, 0.886] | high 0.903x [0.819, 0.997] | ratio 1.145x [0.984, 1.332] | p 7.95e-2 holm 0.6359
+  link in text             low 0.859x [0.785, 0.940] | high 0.847x [0.793, 0.906] | ratio 0.986x [0.882, 1.103] | p 8.12e-1 holm 1.0000
+  hashtags                 low 1.050x [0.969, 1.137] | high 0.911x [0.813, 1.022] | ratio 0.868x [0.755, 0.999] | p 4.85e-2 holm 0.4362
+  tags a person            low 1.204x [1.144, 1.267] | high 1.011x [0.949, 1.076] | ratio 0.839x [0.773, 0.912] | p 3.47e-5 holm 0.0004
+
+RQ5(c/d) model prior: N 46045 people 2303 groups [[15179,785],[15339,756],[15527,762]] dropped ["main g1","main g2"] | Holm passes 4: format: 3+ images; length: 1500+; link in text; tags a person
+  format: 3+ images        low 1.936x [1.731, 2.166] | high 1.505x [1.412, 1.603] | ratio 0.777x [0.684, 0.883] | p 1.06e-4 holm 0.0011
+  format: 1-2 images       low 1.223x [1.152, 1.299] | high 1.197x [1.138, 1.259] | ratio 0.979x [0.906, 1.056] | p 5.79e-1 holm 1.0000
+  format: video            low 1.043x [0.946, 1.150] | high 1.228x [1.139, 1.325] | ratio 1.178x [1.043, 1.331] | p 8.55e-3 holm 0.0684
+  format: link card        low 0.644x [0.594, 0.697] | high 0.728x [0.679, 0.780] | ratio 1.131x [1.018, 1.256] | p 2.23e-2 holm 0.1336
+  topic: personal_story    low 1.773x [1.654, 1.901] | high 1.884x [1.773, 2.002] | ratio 1.062x [0.971, 1.163] | p 1.88e-1 holm 0.9420
+  topic: celebratory       low 1.907x [1.737, 2.094] | high 2.195x [2.046, 2.354] | ratio 1.151x [1.029, 1.287] | p 1.40e-2 holm 0.0980
+  topic: hiring            low 1.882x [1.689, 2.098] | high 1.743x [1.631, 1.862] | ratio 0.926x [0.818, 1.047] | p 2.21e-1 holm 0.9420
+  length: 1500+            low 1.195x [1.113, 1.283] | high 1.449x [1.358, 1.546] | ratio 1.212x [1.108, 1.327] | p 2.97e-5 holm 0.0003
+  ends with ?              low 0.851x [0.782, 0.926] | high 0.874x [0.801, 0.954] | ratio 1.027x [0.910, 1.160] | p 6.62e-1 holm 1.0000
+  link in text             low 0.720x [0.669, 0.776] | high 0.834x [0.797, 0.872] | ratio 1.157x [1.061, 1.263] | p 9.69e-4 holm 0.0087
+  hashtags                 low 0.946x [0.891, 1.004] | high 0.952x [0.903, 1.005] | ratio 1.007x [0.929, 1.090] | p 8.73e-1 holm 1.0000
+  tags a person            low 1.399x [1.309, 1.495] | high 1.021x [0.980, 1.064] | ratio 0.730x [0.675, 0.790] | p 6.01e-15 holm 0.0000
+
+RQ5(c/d) model role: N 90944 people 2303 groups [[56785,1595],[0,0],[34159,708]] dropped ["main g2"] | Holm passes 7: format: video; format: link card; topic: personal_story; topic: celebratory; length: 1500+; link in text; tags a person
+  format: 3+ images        low 1.758x [1.679, 1.841] | high 1.674x [1.587, 1.765] | ratio 0.952x [0.888, 1.020] | p 1.65e-1 holm 0.3299
+  format: 1-2 images       low 1.192x [1.155, 1.231] | high 1.263x [1.218, 1.309] | ratio 1.059x [1.011, 1.110] | p 1.60e-2 holm 0.0800
+  format: video            low 1.062x [1.011, 1.117] | high 1.286x [1.213, 1.363] | ratio 1.210x [1.123, 1.304] | p 5.70e-7 holm 0.0000
+  format: link card        low 0.628x [0.603, 0.654] | high 0.820x [0.779, 0.864] | ratio 1.306x [1.223, 1.393] | p 1.01e-15 holm 0.0000
+  topic: personal_story    low 1.945x [1.871, 2.022] | high 1.717x [1.638, 1.799] | ratio 0.883x [0.834, 0.935] | p 1.85e-5 holm 0.0001
+  topic: celebratory       low 1.761x [1.672, 1.854] | high 2.478x [2.351, 2.613] | ratio 1.407x [1.316, 1.505] | p 2.38e-23 holm 0.0000
+  topic: hiring            low 1.842x [1.740, 1.950] | high 1.829x [1.721, 1.944] | ratio 0.993x [0.918, 1.074] | p 8.58e-1 holm 0.8583
+  length: 1500+            low 1.280x [1.233, 1.328] | high 1.451x [1.378, 1.529] | ratio 1.134x [1.072, 1.199] | p 1.09e-5 holm 0.0001
+  ends with ?              low 0.842x [0.802, 0.884] | high 0.905x [0.857, 0.956] | ratio 1.075x [0.999, 1.157] | p 5.46e-2 holm 0.2183
+  link in text             low 0.753x [0.727, 0.781] | high 0.897x [0.858, 0.938] | ratio 1.191x [1.125, 1.261] | p 2.05e-9 holm 0.0000
+  hashtags                 low 0.966x [0.939, 0.993] | high 0.925x [0.886, 0.965] | ratio 0.957x [0.910, 1.008] | p 9.48e-2 holm 0.2845
+  tags a person            low 1.192x [1.163, 1.223] | high 1.085x [1.045, 1.125] | ratio 0.910x [0.869, 0.952] | p 5.43e-5 holm 0.0003
+
+RQ5(c/d) model emp: N 82648 people 2100 groups [[11919,274],[23175,576],[47554,1251]] dropped ["main g2"] | Holm passes 5: format: 1-2 images; format: video; format: link card; topic: celebratory; link in text
+  format: 3+ images        low 1.752x [1.593, 1.927] | high 1.753x [1.668, 1.843] | ratio 1.000x [0.900, 1.113] | p 9.93e-1 holm 1.0000
+  format: 1-2 images       low 1.312x [1.242, 1.387] | high 1.188x [1.146, 1.231] | ratio 0.905x [0.848, 0.966] | p 2.61e-3 holm 0.0209
+  format: video            low 1.363x [1.196, 1.553] | high 1.078x [1.024, 1.136] | ratio 0.791x [0.688, 0.910] | p 1.01e-3 holm 0.0091
+  format: link card        low 0.871x [0.794, 0.955] | high 0.623x [0.596, 0.652] | ratio 0.716x [0.646, 0.793] | p 1.61e-10 holm 0.0000
+  topic: personal_story    low 1.770x [1.638, 1.914] | high 1.963x [1.876, 2.055] | ratio 1.109x [1.016, 1.211] | p 2.12e-2 holm 0.1270
+  topic: celebratory       low 2.737x [2.488, 3.010] | high 1.907x [1.807, 2.013] | ratio 0.697x [0.629, 0.772] | p 5.83e-12 holm 0.0000
+  topic: hiring            low 1.827x [1.631, 2.046] | high 1.807x [1.699, 1.922] | ratio 0.989x [0.874, 1.119] | p 8.62e-1 holm 1.0000
+  length: 1500+            low 1.455x [1.298, 1.630] | high 1.316x [1.263, 1.372] | ratio 0.905x [0.805, 1.018] | p 9.62e-2 holm 0.4811
+  ends with ?              low 0.881x [0.813, 0.954] | high 0.862x [0.816, 0.910] | ratio 0.978x [0.888, 1.077] | p 6.54e-1 holm 1.0000
+  link in text             low 0.950x [0.881, 1.024] | high 0.750x [0.721, 0.781] | ratio 0.790x [0.725, 0.860] | p 5.08e-8 holm 0.0000
+  hashtags                 low 0.895x [0.837, 0.957] | high 0.983x [0.953, 1.014] | ratio 1.098x [1.020, 1.182] | p 1.26e-2 holm 0.0882
+  tags a person            low 1.199x [1.103, 1.304] | high 1.149x [1.115, 1.184] | ratio 0.958x [0.876, 1.049] | p 3.54e-1 holm 1.0000
+
+RQ5(c/d) model cfc: N 88769 people 2267 groups [[13735,327],[22192,620],[52842,1321]] dropped ["main g1"] | Holm passes 5: format: 1-2 images; format: link card; topic: celebratory; link in text; hashtags
+  format: 3+ images        low 1.750x [1.605, 1.907] | high 1.712x [1.632, 1.796] | ratio 0.978x [0.887, 1.079] | p 6.63e-1 holm 1.0000
+  format: 1-2 images       low 1.287x [1.216, 1.363] | high 1.170x [1.133, 1.209] | ratio 0.909x [0.852, 0.970] | p 3.94e-3 holm 0.0354
+  format: video            low 1.263x [1.114, 1.433] | high 1.098x [1.048, 1.151] | ratio 0.869x [0.761, 0.993] | p 3.90e-2 holm 0.2732
+  format: link card        low 0.873x [0.802, 0.951] | high 0.640x [0.614, 0.667] | ratio 0.733x [0.667, 0.805] | p 8.07e-11 holm 0.0000
+  topic: personal_story    low 1.778x [1.657, 1.908] | high 1.915x [1.837, 1.996] | ratio 1.077x [0.995, 1.166] | p 6.71e-2 holm 0.4027
+  topic: celebratory       low 2.815x [2.604, 3.044] | high 1.930x [1.832, 2.033] | ratio 0.686x [0.627, 0.750] | p 1.35e-16 holm 0.0000
+  topic: hiring            low 1.969x [1.790, 2.167] | high 1.867x [1.767, 1.973] | ratio 0.948x [0.851, 1.056] | p 3.31e-1 holm 1.0000
+  length: 1500+            low 1.359x [1.272, 1.452] | high 1.350x [1.298, 1.404] | ratio 0.993x [0.927, 1.064] | p 8.44e-1 holm 1.0000
+  ends with ?              low 0.879x [0.816, 0.947] | high 0.870x [0.825, 0.916] | ratio 0.990x [0.903, 1.084] | p 8.20e-1 holm 1.0000
+  link in text             low 0.995x [0.927, 1.067] | high 0.775x [0.747, 0.803] | ratio 0.779x [0.720, 0.843] | p 5.45e-10 holm 0.0000
+  hashtags                 low 0.891x [0.839, 0.946] | high 0.983x [0.954, 1.014] | ratio 1.104x [1.032, 1.181] | p 4.01e-3 holm 0.0354
+  tags a person            low 1.155x [1.105, 1.207] | high 1.127x [1.097, 1.158] | ratio 0.976x [0.927, 1.028] | p 3.63e-1 holm 1.0000
+
+RQ5 direction of upper-minus-lower across fc, prior, role, emp, cfc: {"format: 3+ images":["-","-","-","+","-"],"format: 1-2 images":["-","-","+","-","-"],"format: video":["+","+","+","-","-"],"format: link card":["+","+","+","-","-"],"topic: personal_story":["-","+","-","+","+"],"topic: celebratory":["+","+","+","-","-"],"topic: hiring":["-","-","-","-","-"],"length: 1500+":["+","+","+","-","-"],"ends with ?":["+","+","+","-","-"],"link in text":["-","+","+","-","-"],"hashtags":["-","+","-","+","+"],"tags a person":["-","-","-","-","-"]}
+RQ5 split fc half0: N 16232 | tags a person upper/lower 0.875x [0.778, 0.984] | holm p 0.2340 miss
+RQ5 split fc half1: N 14012 | tags a person upper/lower 0.794x [0.719, 0.877] | holm p 0.0001 PASS
+RQ5 split fc 2025: N 11660 | tags a person upper/lower 0.872x [0.775, 0.983] | holm p 0.2441 miss
+RQ5 split fc 2026: N 18584 | tags a person upper/lower 0.845x [0.776, 0.921] | holm p 0.0014 PASS
+RQ5 split prior half0: N 22285 | tags a person upper/lower 0.777x [0.701, 0.861] | holm p 0.0000 PASS
+RQ5 split prior half1: N 23760 | tags a person upper/lower 0.675x [0.599, 0.761] | holm p 0.0000 PASS
+RQ5 split prior 2025: N 4297 | tags a person upper/lower 0.613x [0.502, 0.749] | holm p 0.0000 PASS
+RQ5 split prior 2026: N 41748 | tags a person upper/lower 0.754x [0.698, 0.815] | holm p 0.0000 PASS
+RQ5 split cfc half0: N 43650 | topic: celebratory upper/lower 0.677x [0.602, 0.761] | holm p 0.0000 PASS
+RQ5 split cfc half1: N 45119 | topic: celebratory upper/lower 0.709x [0.617, 0.815] | holm p 0.0000 PASS
+RQ5 split cfc 2025: N 27166 | topic: celebratory upper/lower 0.730x [0.638, 0.835] | holm p 0.0001 PASS
+RQ5 split cfc 2026: N 61603 | topic: celebratory upper/lower 0.672x [0.598, 0.756] | holm p 0.0000 PASS
+
+APP4 exact {"n":69518,"g":2211,"ins1500":[1.6960615502672394,1.5289003402983101,1.8632227602361686],"celCel":[9.000421507172328,8.633315450000998,9.367527564343659],"missingPositive":12,"mismatch":541,"mismatchShare":529} union {"c":[90897,2299],"s":[90907,2300]} flips ["ends with ? / c","ends with ? / funny","format: 3+ images / support","format: 3+ images / funny","format: 1-2 images / insightful"]
+APP4 poisCover {"r":{"zeroPosts":3321,"zeroPeople":5,"n":90882,"g":2298},"c":{"zeroPosts":27519,"zeroPeople":42,"n":89894,"g":2261},"s":{"zeroPosts":49762,"zeroPeople":111,"n":87962,"g":2192},"like":{"zeroPosts":335,"zeroPeople":0,"n":87611,"g":2298,"it":4,"scoreMax":0.000003956222826673184},"celebrate":{"zeroPosts":33842,"zeroPeople":91,"n":85949,"g":2207,"it":5,"scoreMax":2.8135493934655642e-11},"love":{"zeroPosts":32378,"zeroPeople":89,"n":86022,"g":2209,"it":4,"scoreMax":0.000002804626356656126},"support":{"zeroPosts":59970,"zeroPeople":206,"n":83674,"g":2092,"it":4,"scoreMax":1.828320206342937e-8},"insightful":{"zeroPosts":56780,"zeroPeople":240,"n":82342,"g":2058,"it":5,"scoreMax":4.3416159556386447e-11},"funny":{"zeroPosts":78779,"zeroPeople":935,"n":63018,"g":1363,"it":6,"scoreMax":4.090239258403017e-11}}
+APP4 split Company half A {"all":[44055,1083],"rb":[42865,1082],"big":[34317,1050],"bt":[34307,1050],"anyT":20}
+APP4 split Company half B {"all":[46889,1224],"rb":[44746,1220],"big":[35741,1166],"bt":[35740,1166],"anyT":20}
+APP4 split 2025 {"all":[27488,1566],"rb":[27073,1566],"big":[23000,1527],"bt":[22992,1527],"anyT":19}
+APP4 split 2026 {"all":[63456,2290],"rb":[60538,2285],"big":[47058,2183],"bt":[47055,2183],"anyT":21}
+APP4 split Read at 30+ days {"all":[81448,2224],"rb":[79158,2220],"big":[64131,2144],"bt":[64121,2144],"anyT":21}
+APP4 people in both halves 4
+
+APP5 coverage {"postsPer":[{"n":637,"ci":[34,31,39]},{"n":1666,"ci":[30,28,31]}],"emp":[{"n":579,"ci":[173,144,216]},{"n":1521,"ci":[625,562,683]}],"cfc":[{"n":608,"ci":[27682,22492,31812]},{"n":1659,"ci":[38305,33031,42655]}],"leaders":[299,409],"noRole":11,"leadPct":[{"n":637,"ci":[46.93877551020408,43.01412872841444,50.706436420722135]},{"n":1666,"ci":[24.54981992797119,22.509003601440575,26.5906362545018]}]}
+APP5 slope companies 281 company bootstrap [0.5686377423313802,0.5065530666597453,0.6387001176306027] log(1+median) all [0.5683311729554209,0.5107437510772295,0.6266485694233977] zero-median posts 284
+APP5 per doubling: cfc celebratory {"ratio":[0.945866533315375,0.9335707191643836,0.9583242923972989],"adj":9.1803403533892e-16} N 88769 | fc tags {"ratio":[0.9490328628083428,0.931533253946891,0.9668612160372192],"adj":4.330182653493288e-7} | prior tags {"ratio":[0.9239325736577861,0.9067110591015647,0.9414811831144537],"adj":2.0392292922092716e-15} N 44988 G 2246
+APP5 cluster by company: cfc celebratory {"ratio":[0.6855547695834558,0.6228692031231162,0.7545490124444764],"adj":1.4344251082406597e-13} | fc tags {"ratio":[0.8394215842159635,0.774530066671258,0.9097498294365257],"adj":0.00024074667388304373} | prior tags {"ratio":[0.7300640421566791,0.6668148529378193,0.7993125877474286],"adj":1.2132276666223584e-10}
+APP5 mix {"fc":[{"comments":16.449968132568515,"nC":[1090,180],"loveSupport":13.437873797702732,"nLS":[1038,175],"excluded":52},{"comments":13.273469540628101,"nC":[1916,175],"loveSupport":10.583459592350133,"nLS":[1885,175],"excluded":31}],"prior":[{"comments":16.65236051502146,"nC":[2089,460],"loveSupport":12.072688564476886,"nLS":[1929,447],"excluded":160},{"comments":12.719566547234116,"nC":[1919,473],"loveSupport":11.795379772946688,"nLS":[1904,470],"excluded":15}]}
+
+done in s 24.183

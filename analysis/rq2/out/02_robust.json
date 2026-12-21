@@ -1,0 +1,4516 @@
+{
+ "col.main.N": {
+  "text": "posts in robustness column: locked sample, standard model with timing",
+  "value": 90944,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:2"
+ },
+ "col.main.G": {
+  "text": "people in robustness column: locked sample, standard model with timing",
+  "value": 2303,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:2"
+ },
+ "col.notopic.N": {
+  "text": "posts in robustness column: no topic controls",
+  "value": 90944,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:3"
+ },
+ "col.notopic.G": {
+  "text": "people in robustness column: no topic controls",
+  "value": 2303,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:3"
+ },
+ "col.half0.N": {
+  "text": "posts in robustness column: company half 0",
+  "value": 44055,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "source": "out/02_robust.txt:4"
+ },
+ "col.half0.G": {
+  "text": "people in robustness column: company half 0",
+  "value": 1083,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "source": "out/02_robust.txt:4"
+ },
+ "col.half1.N": {
+  "text": "posts in robustness column: company half 1",
+  "value": 46889,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "source": "out/02_robust.txt:5"
+ },
+ "col.half1.G": {
+  "text": "people in robustness column: company half 1",
+  "value": 1224,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "source": "out/02_robust.txt:5"
+ },
+ "col.y2025.N": {
+  "text": "posts in robustness column: posts from 2025 only (people with 2+ posts that year)",
+  "value": 27430,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "source": "out/02_robust.txt:6"
+ },
+ "col.y2025.G": {
+  "text": "people in robustness column: posts from 2025 only (people with 2+ posts that year)",
+  "value": 1508,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "source": "out/02_robust.txt:6"
+ },
+ "col.y2026.N": {
+  "text": "posts in robustness column: posts from 2026 only (people with 2+ posts that year)",
+  "value": 63431,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "source": "out/02_robust.txt:7"
+ },
+ "col.y2026.G": {
+  "text": "people in robustness column: posts from 2026 only (people with 2+ posts that year)",
+  "value": 2265,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "source": "out/02_robust.txt:7"
+ },
+ "col.p30.N": {
+  "text": "posts in robustness column: people with 30+ posts, loadBench({minPosts:30})",
+  "value": 71268,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "source": "out/02_robust.txt:8"
+ },
+ "col.p30.G": {
+  "text": "people in robustness column: people with 30+ posts, loadBench({minPosts:30})",
+  "value": 1197,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "source": "out/02_robust.txt:8"
+ },
+ "col.age30.N": {
+  "text": "posts in robustness column: reactions read 30+ days after posting, loadBench({minAge:30})",
+  "value": 80499,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "source": "out/02_robust.txt:9"
+ },
+ "col.age30.G": {
+  "text": "people in robustness column: reactions read 30+ days after posting, loadBench({minAge:30})",
+  "value": 2090,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "source": "out/02_robust.txt:9"
+ },
+ "col.quotes.N": {
+  "text": "posts in robustness column: quote reposts kept as their own format, loadBench({quotes:true})",
+  "value": 123635,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:10"
+ },
+ "col.quotes.G": {
+  "text": "people in robustness column: quote reposts kept as their own format, loadBench({quotes:true})",
+  "value": 2740,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:10"
+ },
+ "col.poisson.N": {
+  "text": "posts in robustness column: Poisson with person fixed effects on raw reaction counts, calendar-month dummies",
+  "value": 90882,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:11"
+ },
+ "col.poisson.G": {
+  "text": "people in robustness column: Poisson with person fixed effects on raw reaction counts, calendar-month dummies",
+  "value": 2298,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:11"
+ },
+ "col.rank.N": {
+  "text": "posts in robustness column: OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers",
+  "value": 90944,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:12"
+ },
+ "col.rank.G": {
+  "text": "people in robustness column: OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers",
+  "value": 2303,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:12"
+ },
+ "poisson.steps": {
+  "text": "Newton steps until the Poisson model converged (max coefficient change below 1e-8)",
+  "value": 5,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:14"
+ },
+ "poisson.dropped": {
+  "text": "posts dropped from the Poisson model because the person has zero reactions in total",
+  "value": 62,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:14"
+ },
+ "rob.main.format: 1-2 images": {
+  "text": "locked sample, standard model with timing; row format: 1-2 images (multiplier)",
+  "value": 1.215139353664767,
+  "lo": 1.1853261038743468,
+  "hi": 1.2457024644935635,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.notopic.format: 1-2 images": {
+  "text": "no topic controls; row format: 1-2 images (multiplier)",
+  "value": 1.2233298256220837,
+  "lo": 1.191235237918025,
+  "hi": 1.2562891145430855,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.half0.format: 1-2 images": {
+  "text": "company half 0; row format: 1-2 images (multiplier)",
+  "value": 1.2433010893034,
+  "lo": 1.1979671558137581,
+  "hi": 1.2903505669260085,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.half1.format: 1-2 images": {
+  "text": "company half 1; row format: 1-2 images (multiplier)",
+  "value": 1.1896647239987743,
+  "lo": 1.1510912342078359,
+  "hi": 1.2295308255918307,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.y2025.format: 1-2 images": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row format: 1-2 images (multiplier)",
+  "value": 1.1610949318016819,
+  "lo": 1.1208172900672178,
+  "hi": 1.2028199891301652,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.y2026.format: 1-2 images": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row format: 1-2 images (multiplier)",
+  "value": 1.2428907173325596,
+  "lo": 1.204562634505213,
+  "hi": 1.2824383647480304,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.p30.format: 1-2 images": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row format: 1-2 images (multiplier)",
+  "value": 1.2305852384898834,
+  "lo": 1.195303109379623,
+  "hi": 1.2669088010447531,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.age30.format: 1-2 images": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row format: 1-2 images (multiplier)",
+  "value": 1.2249416232907466,
+  "lo": 1.194826834280586,
+  "hi": 1.2558154348564,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.quotes.format: 1-2 images": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row format: 1-2 images (multiplier)",
+  "value": 1.2153303430867615,
+  "lo": 1.1856180126122475,
+  "hi": 1.2457872831849781,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.poisson.format: 1-2 images": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row format: 1-2 images (multiplier)",
+  "value": 1.1354944999137295,
+  "lo": 1.0755912759047248,
+  "hi": 1.1987339319480874,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.rank.format: 1-2 images": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row format: 1-2 images (percentile points)",
+  "value": 7.6773271229730655,
+  "lo": 6.813707026076955,
+  "hi": 8.540947219869176,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:22"
+ },
+ "rob.main.format: 3+ images": {
+  "text": "locked sample, standard model with timing; row format: 3+ images (multiplier)",
+  "value": 1.7427928251535578,
+  "lo": 1.6812456983446324,
+  "hi": 1.8065930722661747,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.notopic.format: 3+ images": {
+  "text": "no topic controls; row format: 3+ images (multiplier)",
+  "value": 1.7524951052972337,
+  "lo": 1.6865565642411255,
+  "hi": 1.82101161574304,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.half0.format: 3+ images": {
+  "text": "company half 0; row format: 3+ images (multiplier)",
+  "value": 1.796796018150363,
+  "lo": 1.707677346880793,
+  "hi": 1.8905655314442538,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.half1.format: 3+ images": {
+  "text": "company half 1; row format: 3+ images (multiplier)",
+  "value": 1.6891428281891343,
+  "lo": 1.6060487777453207,
+  "hi": 1.7765360140731878,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.y2025.format: 3+ images": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row format: 3+ images (multiplier)",
+  "value": 1.6612483001972178,
+  "lo": 1.5690584534897651,
+  "hi": 1.7588547506118435,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.y2026.format: 3+ images": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row format: 3+ images (multiplier)",
+  "value": 1.7653875952720586,
+  "lo": 1.6920044903083948,
+  "hi": 1.8419533632398415,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.p30.format: 3+ images": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row format: 3+ images (multiplier)",
+  "value": 1.7608481784542258,
+  "lo": 1.6854369609614874,
+  "hi": 1.8396335071451027,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.age30.format: 3+ images": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row format: 3+ images (multiplier)",
+  "value": 1.7678809049101019,
+  "lo": 1.7031327569642822,
+  "hi": 1.8350905888960634,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.quotes.format: 3+ images": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row format: 3+ images (multiplier)",
+  "value": 1.747539564926837,
+  "lo": 1.6866756606796751,
+  "hi": 1.8105997508460279,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.poisson.format: 3+ images": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row format: 3+ images (multiplier)",
+  "value": 1.4192868244512813,
+  "lo": 1.3200027570572836,
+  "hi": 1.526038547488871,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.rank.format: 3+ images": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row format: 3+ images (percentile points)",
+  "value": 21.48514515150094,
+  "lo": 20.28071192185606,
+  "hi": 22.68957838114582,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:23"
+ },
+ "rob.main.format: video": {
+  "text": "locked sample, standard model with timing; row format: video (multiplier)",
+  "value": 1.1598061948462501,
+  "lo": 1.1144066307185667,
+  "hi": 1.2070552817299625,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.notopic.format: video": {
+  "text": "no topic controls; row format: video (multiplier)",
+  "value": 1.0908172956804902,
+  "lo": 1.0482362099807334,
+  "hi": 1.13512809539137,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.half0.format: video": {
+  "text": "company half 0; row format: video (multiplier)",
+  "value": 1.2201265837060022,
+  "lo": 1.1496402770833911,
+  "hi": 1.294934519902954,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.half1.format: video": {
+  "text": "company half 1; row format: video (multiplier)",
+  "value": 1.10216445762999,
+  "lo": 1.0462679861295905,
+  "hi": 1.161047176982389,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.y2025.format: video": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row format: video (multiplier)",
+  "value": 1.1218977078043118,
+  "lo": 1.0564767570914366,
+  "hi": 1.1913697659016589,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.y2026.format: video": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row format: video (multiplier)",
+  "value": 1.1836711657007812,
+  "lo": 1.1293210082558494,
+  "hi": 1.2406370007012482,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.p30.format: video": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row format: video (multiplier)",
+  "value": 1.177401269320867,
+  "lo": 1.1244857227771075,
+  "hi": 1.2328068920028188,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.age30.format: video": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row format: video (multiplier)",
+  "value": 1.1630454101103267,
+  "lo": 1.1172266552024912,
+  "hi": 1.2107432450522166,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.quotes.format: video": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row format: video (multiplier)",
+  "value": 1.1629017800894144,
+  "lo": 1.1172227036121303,
+  "hi": 1.2104485039221196,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.poisson.format: video": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row format: video (multiplier)",
+  "value": 1.1386598849747636,
+  "lo": 1.0490550840054582,
+  "hi": 1.235918259602082,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.rank.format: video": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row format: video (percentile points)",
+  "value": 5.772901655852543,
+  "lo": 4.427748108244945,
+  "hi": 7.118055203460141,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:24"
+ },
+ "rob.main.format: PDF document": {
+  "text": "locked sample, standard model with timing; row format: PDF document (multiplier)",
+  "value": 0.9826772953097017,
+  "lo": 0.9214663521373172,
+  "hi": 1.0479543441574182,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.notopic.format: PDF document": {
+  "text": "no topic controls; row format: PDF document (multiplier)",
+  "value": 0.9174446472889303,
+  "lo": 0.855539073073768,
+  "hi": 0.9838296196280618,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.half0.format: PDF document": {
+  "text": "company half 0; row format: PDF document (multiplier)",
+  "value": 1.0507454484972258,
+  "lo": 0.9524968076233463,
+  "hi": 1.1591282917708488,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.half1.format: PDF document": {
+  "text": "company half 1; row format: PDF document (multiplier)",
+  "value": 0.9327877358379989,
+  "lo": 0.8573428756427135,
+  "hi": 1.0148716282006878,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.y2025.format: PDF document": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row format: PDF document (multiplier)",
+  "value": 1.0090983594315024,
+  "lo": 0.9321799990336137,
+  "hi": 1.0923635993724334,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.y2026.format: PDF document": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row format: PDF document (multiplier)",
+  "value": 0.9988906274736628,
+  "lo": 0.9239407952547009,
+  "hi": 1.0799203702004208,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.p30.format: PDF document": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row format: PDF document (multiplier)",
+  "value": 1.0087556459562448,
+  "lo": 0.9332367469248635,
+  "hi": 1.0903856460878607,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.age30.format: PDF document": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row format: PDF document (multiplier)",
+  "value": 0.9881213744481387,
+  "lo": 0.9221221763147495,
+  "hi": 1.0588443437543011,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.quotes.format: PDF document": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row format: PDF document (multiplier)",
+  "value": 0.9586826244416093,
+  "lo": 0.8933479003742706,
+  "hi": 1.028795583468886,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.poisson.format: PDF document": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row format: PDF document (multiplier)",
+  "value": 0.8835769759434973,
+  "lo": 0.6882762599162138,
+  "hi": 1.1342949305159733,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.rank.format: PDF document": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row format: PDF document (percentile points)",
+  "value": -0.14771102804096542,
+  "lo": -2.433223908650329,
+  "hi": 2.1378018525683986,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:25"
+ },
+ "rob.main.format: link card": {
+  "text": "locked sample, standard model with timing; row format: link card (multiplier)",
+  "value": 0.6887602972705928,
+  "lo": 0.666250574210419,
+  "hi": 0.7120305264404182,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.notopic.format: link card": {
+  "text": "no topic controls; row format: link card (multiplier)",
+  "value": 0.6435233662011816,
+  "lo": 0.6207372329246643,
+  "hi": 0.6671459369300632,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.half0.format: link card": {
+  "text": "company half 0; row format: link card (multiplier)",
+  "value": 0.6975827242433736,
+  "lo": 0.6663508003589281,
+  "hi": 0.7302784913002118,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.half1.format: link card": {
+  "text": "company half 1; row format: link card (multiplier)",
+  "value": 0.681653169166698,
+  "lo": 0.649785469195245,
+  "hi": 0.7150837700487059,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.y2025.format: link card": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row format: link card (multiplier)",
+  "value": 0.6410176284251434,
+  "lo": 0.6115073819020646,
+  "hi": 0.671951986374554,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.y2026.format: link card": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row format: link card (multiplier)",
+  "value": 0.7164991024843774,
+  "lo": 0.6883272428261704,
+  "hi": 0.7458239801073291,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.p30.format: link card": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row format: link card (multiplier)",
+  "value": 0.7051892623144241,
+  "lo": 0.6768864066993502,
+  "hi": 0.7346755537734438,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.age30.format: link card": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row format: link card (multiplier)",
+  "value": 0.6882519935469739,
+  "lo": 0.6654854459488174,
+  "hi": 0.7117973946763299,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.quotes.format: link card": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row format: link card (multiplier)",
+  "value": 0.6970435945864131,
+  "lo": 0.6751819980211108,
+  "hi": 0.7196130438577781,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.poisson.format: link card": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row format: link card (multiplier)",
+  "value": 0.6232982788959969,
+  "lo": 0.5846018180648311,
+  "hi": 0.6645561687795297,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.rank.format: link card": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row format: link card (percentile points)",
+  "value": -11.697610052816355,
+  "lo": -12.75651174726145,
+  "hi": -10.63870835837126,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:26"
+ },
+ "rob.main.topic: personal_story": {
+  "text": "locked sample, standard model with timing; row topic: personal_story (multiplier)",
+  "value": 1.8729029145999045,
+  "lo": 1.8138693184211938,
+  "hi": 1.9338577988462828,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.half0.topic: personal_story": {
+  "text": "company half 0; row topic: personal_story (multiplier)",
+  "value": 1.9990321047670514,
+  "lo": 1.9080266917058388,
+  "hi": 2.0943781202121006,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.half1.topic: personal_story": {
+  "text": "company half 1; row topic: personal_story (multiplier)",
+  "value": 1.7654515373067938,
+  "lo": 1.6910490956086162,
+  "hi": 1.8431275228334894,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.y2025.topic: personal_story": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: personal_story (multiplier)",
+  "value": 1.9082099881099186,
+  "lo": 1.8150341494969484,
+  "hi": 2.006169062841965,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.y2026.topic: personal_story": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: personal_story (multiplier)",
+  "value": 1.8084081771626193,
+  "lo": 1.7429085295424855,
+  "hi": 1.8763693445731733,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.p30.topic: personal_story": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: personal_story (multiplier)",
+  "value": 1.773467388412444,
+  "lo": 1.7102198479443724,
+  "hi": 1.8390539564506072,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.age30.topic: personal_story": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: personal_story (multiplier)",
+  "value": 1.8803492193034461,
+  "lo": 1.8201376994309426,
+  "hi": 1.942552581401123,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.quotes.topic: personal_story": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: personal_story (multiplier)",
+  "value": 1.8951431570982353,
+  "lo": 1.838802747243966,
+  "hi": 1.9532098215968945,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.poisson.topic: personal_story": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: personal_story (multiplier)",
+  "value": 1.8863671306830014,
+  "lo": 1.7455346023941702,
+  "hi": 2.0385622529857357,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.rank.topic: personal_story": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: personal_story (percentile points)",
+  "value": 20.888851898062924,
+  "lo": 19.91880752515514,
+  "hi": 21.858896270970707,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:27"
+ },
+ "rob.main.topic: celebratory": {
+  "text": "locked sample, standard model with timing; row topic: celebratory (multiplier)",
+  "value": 2.1119862629713033,
+  "lo": 2.025190354730941,
+  "hi": 2.2025020831052173,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.half0.topic: celebratory": {
+  "text": "company half 0; row topic: celebratory (multiplier)",
+  "value": 2.132143053028931,
+  "lo": 2.0143497970758966,
+  "hi": 2.2568245123953745,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.half1.topic: celebratory": {
+  "text": "company half 1; row topic: celebratory (multiplier)",
+  "value": 2.0938802001440404,
+  "lo": 1.9672488497055807,
+  "hi": 2.2286627811277704,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.y2025.topic: celebratory": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: celebratory (multiplier)",
+  "value": 2.0900724959145993,
+  "lo": 1.9668405412923702,
+  "hi": 2.221025521117383,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.y2026.topic: celebratory": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: celebratory (multiplier)",
+  "value": 2.0872829343338988,
+  "lo": 1.986773191358656,
+  "hi": 2.1928774089115652,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.p30.topic: celebratory": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: celebratory (multiplier)",
+  "value": 2.13258083030983,
+  "lo": 2.028910094020286,
+  "hi": 2.241548805542831,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.age30.topic: celebratory": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: celebratory (multiplier)",
+  "value": 2.082792081104318,
+  "lo": 1.9956452039556611,
+  "hi": 2.173744533603598,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.quotes.topic: celebratory": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: celebratory (multiplier)",
+  "value": 1.8991030117687286,
+  "lo": 1.8399258298726726,
+  "hi": 1.9601834980264619,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.poisson.topic: celebratory": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: celebratory (multiplier)",
+  "value": 2.3112510392798002,
+  "lo": 2.1031768297799025,
+  "hi": 2.539910715510775,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.rank.topic: celebratory": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: celebratory (percentile points)",
+  "value": 27.015219008050867,
+  "lo": 25.67583943252757,
+  "hi": 28.354598583574163,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:28"
+ },
+ "rob.main.topic: hiring": {
+  "text": "locked sample, standard model with timing; row topic: hiring (multiplier)",
+  "value": 1.8301831923483438,
+  "lo": 1.7500336142357726,
+  "hi": 1.9140035313076593,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.half0.topic: hiring": {
+  "text": "company half 0; row topic: hiring (multiplier)",
+  "value": 1.9475164846453965,
+  "lo": 1.8261060703506022,
+  "hi": 2.0769989868317795,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.half1.topic: hiring": {
+  "text": "company half 1; row topic: hiring (multiplier)",
+  "value": 1.7170589551344557,
+  "lo": 1.6172155456375676,
+  "hi": 1.8230664819914904,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.y2025.topic: hiring": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: hiring (multiplier)",
+  "value": 1.7438196828216237,
+  "lo": 1.6254954695888202,
+  "hi": 1.8707570356780665,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.y2026.topic: hiring": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: hiring (multiplier)",
+  "value": 1.826409818280228,
+  "lo": 1.7402320032579288,
+  "hi": 1.9168552342822318,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.p30.topic: hiring": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: hiring (multiplier)",
+  "value": 1.8568257277949756,
+  "lo": 1.7587547759140973,
+  "hi": 1.9603652712808564,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.age30.topic: hiring": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: hiring (multiplier)",
+  "value": 1.8507408826434963,
+  "lo": 1.7698687771757808,
+  "hi": 1.9353083453756172,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.quotes.topic: hiring": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: hiring (multiplier)",
+  "value": 1.6367164882620053,
+  "lo": 1.5817151076500988,
+  "hi": 1.6936304458320406,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.poisson.topic: hiring": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: hiring (multiplier)",
+  "value": 1.4831558982338438,
+  "lo": 1.364763722953994,
+  "hi": 1.6118185012307755,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.rank.topic: hiring": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: hiring (percentile points)",
+  "value": 23.13976862126344,
+  "lo": 21.668787907929527,
+  "hi": 24.61074933459735,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:29"
+ },
+ "rob.main.topic: event": {
+  "text": "locked sample, standard model with timing; row topic: event (multiplier)",
+  "value": 1.2237260302032476,
+  "lo": 1.189037200313722,
+  "hi": 1.2594268678910043,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.half0.topic: event": {
+  "text": "company half 0; row topic: event (multiplier)",
+  "value": 1.221310842744826,
+  "lo": 1.172929443916942,
+  "hi": 1.2716878942223069,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.half1.topic: event": {
+  "text": "company half 1; row topic: event (multiplier)",
+  "value": 1.227754461583127,
+  "lo": 1.1790758369906347,
+  "hi": 1.2784428029536892,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.y2025.topic: event": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: event (multiplier)",
+  "value": 1.1500712834071805,
+  "lo": 1.0978452021030962,
+  "hi": 1.204781834801543,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.y2026.topic: event": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: event (multiplier)",
+  "value": 1.2383320846293746,
+  "lo": 1.2010719618943548,
+  "hi": 1.2767481054206935,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.p30.topic: event": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: event (multiplier)",
+  "value": 1.2276336562535466,
+  "lo": 1.1864422327519464,
+  "hi": 1.270255181721555,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.age30.topic: event": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: event (multiplier)",
+  "value": 1.215439146988596,
+  "lo": 1.1797214109870857,
+  "hi": 1.252238288017761,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.quotes.topic: event": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: event (multiplier)",
+  "value": 1.2303434829454503,
+  "lo": 1.2020782841419864,
+  "hi": 1.2592732985828916,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.poisson.topic: event": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: event (multiplier)",
+  "value": 1.0037248759800002,
+  "lo": 0.9370194287375079,
+  "hi": 1.0751790152510197,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.rank.topic: event": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: event (percentile points)",
+  "value": 7.968877955858029,
+  "lo": 6.9970089737353565,
+  "hi": 8.940746937980702,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:30"
+ },
+ "rob.main.topic: company_update": {
+  "text": "locked sample, standard model with timing; row topic: company_update (multiplier)",
+  "value": 1.6082135684251424,
+  "lo": 1.5482208548712797,
+  "hi": 1.6705309669024975,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.half0.topic: company_update": {
+  "text": "company half 0; row topic: company_update (multiplier)",
+  "value": 1.607125729319252,
+  "lo": 1.5285884093778106,
+  "hi": 1.6896982169917474,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.half1.topic: company_update": {
+  "text": "company half 1; row topic: company_update (multiplier)",
+  "value": 1.6139936826611065,
+  "lo": 1.524695715965969,
+  "hi": 1.7085216285398832,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.y2025.topic: company_update": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: company_update (multiplier)",
+  "value": 1.5872155378092294,
+  "lo": 1.4921754369279543,
+  "hi": 1.6883089622823462,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.y2026.topic: company_update": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: company_update (multiplier)",
+  "value": 1.6064365228452504,
+  "lo": 1.5441306011179317,
+  "hi": 1.6712564986813863,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.p30.topic: company_update": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: company_update (multiplier)",
+  "value": 1.6183564452604773,
+  "lo": 1.5481838864068642,
+  "hi": 1.6917096262994125,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.age30.topic: company_update": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: company_update (multiplier)",
+  "value": 1.6184841481321761,
+  "lo": 1.5565140642161384,
+  "hi": 1.6829214704682502,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.quotes.topic: company_update": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: company_update (multiplier)",
+  "value": 1.5566507754035908,
+  "lo": 1.5093231788324308,
+  "hi": 1.605462415570328,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.poisson.topic: company_update": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: company_update (multiplier)",
+  "value": 1.4911702959477071,
+  "lo": 1.3636989172269447,
+  "hi": 1.6305570265014198,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.rank.topic: company_update": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: company_update (percentile points)",
+  "value": 19.01935671660352,
+  "lo": 17.740899462181016,
+  "hi": 20.297813971026027,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:31"
+ },
+ "rob.main.topic: product_update": {
+  "text": "locked sample, standard model with timing; row topic: product_update (multiplier)",
+  "value": 1.1491502137030276,
+  "lo": 1.1123821622413237,
+  "hi": 1.1871335755627037,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.half0.topic: product_update": {
+  "text": "company half 0; row topic: product_update (multiplier)",
+  "value": 1.144934297232779,
+  "lo": 1.0906438745756604,
+  "hi": 1.2019272060643469,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.half1.topic: product_update": {
+  "text": "company half 1; row topic: product_update (multiplier)",
+  "value": 1.1533153410688437,
+  "lo": 1.1064387500273585,
+  "hi": 1.2021779569016844,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.y2025.topic: product_update": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: product_update (multiplier)",
+  "value": 1.1469524154632127,
+  "lo": 1.0767899988196976,
+  "hi": 1.2216865357022795,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.y2026.topic: product_update": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: product_update (multiplier)",
+  "value": 1.1506849973767932,
+  "lo": 1.1154052144364905,
+  "hi": 1.1870806645430307,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.p30.topic: product_update": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: product_update (multiplier)",
+  "value": 1.1418868312367496,
+  "lo": 1.09895923124179,
+  "hi": 1.186491271271758,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.age30.topic: product_update": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: product_update (multiplier)",
+  "value": 1.1583759462252812,
+  "lo": 1.1196709736927901,
+  "hi": 1.1984188786888046,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.quotes.topic: product_update": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: product_update (multiplier)",
+  "value": 1.1407875856090528,
+  "lo": 1.1117069523562897,
+  "hi": 1.1706289258346285,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.poisson.topic: product_update": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: product_update (multiplier)",
+  "value": 1.1069234067576725,
+  "lo": 1.0225971089857555,
+  "hi": 1.1982034934983172,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.rank.topic: product_update": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: product_update (percentile points)",
+  "value": 5.566141062386189,
+  "lo": 4.390825670593978,
+  "hi": 6.741456454178399,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:32"
+ },
+ "rob.main.topic: customer_highlight": {
+  "text": "locked sample, standard model with timing; row topic: customer_highlight (multiplier)",
+  "value": 1.0786392924274235,
+  "lo": 1.0384550097437502,
+  "hi": 1.1203785549221144,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.half0.topic: customer_highlight": {
+  "text": "company half 0; row topic: customer_highlight (multiplier)",
+  "value": 1.0784851463661305,
+  "lo": 1.0273683004041634,
+  "hi": 1.1321453177743581,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.half1.topic: customer_highlight": {
+  "text": "company half 1; row topic: customer_highlight (multiplier)",
+  "value": 1.0842915214044735,
+  "lo": 1.0218911467074006,
+  "hi": 1.1505022889940586,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.y2025.topic: customer_highlight": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: customer_highlight (multiplier)",
+  "value": 1.0710995735474902,
+  "lo": 1.0023664767419518,
+  "hi": 1.1445457555430234,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.y2026.topic: customer_highlight": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: customer_highlight (multiplier)",
+  "value": 1.0841480928600316,
+  "lo": 1.0399908551505452,
+  "hi": 1.13018021401919,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.p30.topic: customer_highlight": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: customer_highlight (multiplier)",
+  "value": 1.0805877689352221,
+  "lo": 1.034155552538004,
+  "hi": 1.1291047304312476,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.age30.topic: customer_highlight": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: customer_highlight (multiplier)",
+  "value": 1.0776868497203336,
+  "lo": 1.0353457238316828,
+  "hi": 1.1217595430460758,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.quotes.topic: customer_highlight": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: customer_highlight (multiplier)",
+  "value": 1.069862047101142,
+  "lo": 1.0363542038497655,
+  "hi": 1.1044532801387403,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.poisson.topic: customer_highlight": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: customer_highlight (multiplier)",
+  "value": 0.9473238604605906,
+  "lo": 0.8523484208953653,
+  "hi": 1.0528822188175608,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.rank.topic: customer_highlight": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: customer_highlight (percentile points)",
+  "value": 3.446495234260445,
+  "lo": 1.972442963995289,
+  "hi": 4.920547504525601,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:33"
+ },
+ "rob.main.topic: meme": {
+  "text": "locked sample, standard model with timing; row topic: meme (multiplier)",
+  "value": 1.2853039613022088,
+  "lo": 1.2238798714593186,
+  "hi": 1.349810803710127,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.half0.topic: meme": {
+  "text": "company half 0; row topic: meme (multiplier)",
+  "value": 1.3589487551859385,
+  "lo": 1.2635748875690365,
+  "hi": 1.4615213845966162,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.half1.topic: meme": {
+  "text": "company half 1; row topic: meme (multiplier)",
+  "value": 1.2185392892857159,
+  "lo": 1.1463285844288629,
+  "hi": 1.2952987648587084,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.y2025.topic: meme": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row topic: meme (multiplier)",
+  "value": 1.299933023308682,
+  "lo": 1.1749036905265782,
+  "hi": 1.4382675607488222,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.y2026.topic: meme": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row topic: meme (multiplier)",
+  "value": 1.2669870704487267,
+  "lo": 1.2000012999708942,
+  "hi": 1.3377120814145635,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.p30.topic: meme": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row topic: meme (multiplier)",
+  "value": 1.300576633253722,
+  "lo": 1.2325581863150314,
+  "hi": 1.3723486629240997,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.age30.topic: meme": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row topic: meme (multiplier)",
+  "value": 1.3045832195146125,
+  "lo": 1.2350650578130757,
+  "hi": 1.3780143530679467,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.quotes.topic: meme": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row topic: meme (multiplier)",
+  "value": 1.3042107580633384,
+  "lo": 1.2491826880859613,
+  "hi": 1.3616628837967832,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.poisson.topic: meme": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row topic: meme (multiplier)",
+  "value": 1.7416826569633372,
+  "lo": 1.5326572172423973,
+  "hi": 1.9792152109685421,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.rank.topic: meme": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row topic: meme (percentile points)",
+  "value": 8.753847546786622,
+  "lo": 7.286996335940549,
+  "hi": 10.220698757632693,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:34"
+ },
+ "rob.main.length: 300-799": {
+  "text": "locked sample, standard model with timing; row length: 300-799 (multiplier)",
+  "value": 1.1680746521608139,
+  "lo": 1.1420749405764585,
+  "hi": 1.1946662557291823,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.notopic.length: 300-799": {
+  "text": "no topic controls; row length: 300-799 (multiplier)",
+  "value": 1.1399627518732411,
+  "lo": 1.1143016680661806,
+  "hi": 1.166214780880353,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.half0.length: 300-799": {
+  "text": "company half 0; row length: 300-799 (multiplier)",
+  "value": 1.194746466549349,
+  "lo": 1.1548948883660868,
+  "hi": 1.235973190037777,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.half1.length: 300-799": {
+  "text": "company half 1; row length: 300-799 (multiplier)",
+  "value": 1.143166974097019,
+  "lo": 1.1106737177882189,
+  "hi": 1.1766108351501643,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.y2025.length: 300-799": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row length: 300-799 (multiplier)",
+  "value": 1.1756164410827332,
+  "lo": 1.1293573191034785,
+  "hi": 1.2237703631665202,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.y2026.length: 300-799": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row length: 300-799 (multiplier)",
+  "value": 1.1662234036936845,
+  "lo": 1.1385527384086989,
+  "hi": 1.1945665593179264,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.p30.length: 300-799": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row length: 300-799 (multiplier)",
+  "value": 1.174370506423582,
+  "lo": 1.142890631105578,
+  "hi": 1.2067174660653754,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.age30.length: 300-799": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row length: 300-799 (multiplier)",
+  "value": 1.17714810388274,
+  "lo": 1.1498041817467053,
+  "hi": 1.2051423020306828,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.quotes.length: 300-799": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row length: 300-799 (multiplier)",
+  "value": 1.2144434757748654,
+  "lo": 1.193434003263432,
+  "hi": 1.2358228036230847,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.poisson.length: 300-799": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row length: 300-799 (multiplier)",
+  "value": 1.1645880128831938,
+  "lo": 1.1135667959978686,
+  "hi": 1.2179469113353678,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.rank.length: 300-799": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row length: 300-799 (percentile points)",
+  "value": 5.435499862426799,
+  "lo": 4.695222923529409,
+  "hi": 6.17577680132419,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:35"
+ },
+ "rob.main.length: 800-1499": {
+  "text": "locked sample, standard model with timing; row length: 800-1499 (multiplier)",
+  "value": 1.2817783236749647,
+  "lo": 1.247847471347756,
+  "hi": 1.3166318069855958,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.notopic.length: 800-1499": {
+  "text": "no topic controls; row length: 800-1499 (multiplier)",
+  "value": 1.2272131668743498,
+  "lo": 1.19348082217727,
+  "hi": 1.2618989169865973,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.half0.length: 800-1499": {
+  "text": "company half 0; row length: 800-1499 (multiplier)",
+  "value": 1.3285287534463028,
+  "lo": 1.275689455126806,
+  "hi": 1.3835566654881095,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.half1.length: 800-1499": {
+  "text": "company half 1; row length: 800-1499 (multiplier)",
+  "value": 1.237660512754446,
+  "lo": 1.1963362685635937,
+  "hi": 1.2804121926946093,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.y2025.length: 800-1499": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row length: 800-1499 (multiplier)",
+  "value": 1.3246029444024905,
+  "lo": 1.2669741644749393,
+  "hi": 1.3848529903108793,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.y2026.length: 800-1499": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row length: 800-1499 (multiplier)",
+  "value": 1.2658263001722003,
+  "lo": 1.230064212244797,
+  "hi": 1.302628111814997,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.p30.length: 800-1499": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row length: 800-1499 (multiplier)",
+  "value": 1.285156559925555,
+  "lo": 1.2444265868126914,
+  "hi": 1.3272196214884358,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.age30.length: 800-1499": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row length: 800-1499 (multiplier)",
+  "value": 1.2933030560853667,
+  "lo": 1.2574803472155964,
+  "hi": 1.3301462711392773,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.quotes.length: 800-1499": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row length: 800-1499 (multiplier)",
+  "value": 1.336863603756949,
+  "lo": 1.307022964893563,
+  "hi": 1.3673855341903327,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.poisson.length: 800-1499": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row length: 800-1499 (multiplier)",
+  "value": 1.345025506257059,
+  "lo": 1.2684550065288884,
+  "hi": 1.4262181970747396,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.rank.length: 800-1499": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row length: 800-1499 (percentile points)",
+  "value": 8.38909129591839,
+  "lo": 7.490920574704995,
+  "hi": 9.287262017131786,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:36"
+ },
+ "rob.main.length: 1500+": {
+  "text": "locked sample, standard model with timing; row length: 1500+ (multiplier)",
+  "value": 1.355049097231396,
+  "lo": 1.3069490698447417,
+  "hi": 1.4049193639395194,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.notopic.length: 1500+": {
+  "text": "no topic controls; row length: 1500+ (multiplier)",
+  "value": 1.2737262989731548,
+  "lo": 1.2265875596667217,
+  "hi": 1.322676617669814,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.half0.length: 1500+": {
+  "text": "company half 0; row length: 1500+ (multiplier)",
+  "value": 1.4042586778376602,
+  "lo": 1.3278314781850873,
+  "hi": 1.4850848670779166,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.half1.length: 1500+": {
+  "text": "company half 1; row length: 1500+ (multiplier)",
+  "value": 1.307946652201845,
+  "lo": 1.250679653922321,
+  "hi": 1.3678358320141555,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.y2025.length: 1500+": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row length: 1500+ (multiplier)",
+  "value": 1.4249987261651396,
+  "lo": 1.3446082302668403,
+  "hi": 1.5101955527739777,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.y2026.length: 1500+": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row length: 1500+ (multiplier)",
+  "value": 1.3242858290138262,
+  "lo": 1.2739707475680393,
+  "hi": 1.37658808907084,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.p30.length: 1500+": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row length: 1500+ (multiplier)",
+  "value": 1.3578568650803278,
+  "lo": 1.3009332035263497,
+  "hi": 1.417271279607578,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.age30.length: 1500+": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row length: 1500+ (multiplier)",
+  "value": 1.3610658974004544,
+  "lo": 1.310886587468799,
+  "hi": 1.41316601662964,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.quotes.length: 1500+": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row length: 1500+ (multiplier)",
+  "value": 1.4058105963218848,
+  "lo": 1.357994126345759,
+  "hi": 1.4553107369094076,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.poisson.length: 1500+": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row length: 1500+ (multiplier)",
+  "value": 1.5437544781111976,
+  "lo": 1.4224293144754556,
+  "hi": 1.6754279909980712,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.rank.length: 1500+": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row length: 1500+ (percentile points)",
+  "value": 9.851546865017283,
+  "lo": 8.69404600216634,
+  "hi": 11.009047727868227,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:37"
+ },
+ "rob.main.ends with ?": {
+  "text": "locked sample, standard model with timing; row ends with ? (multiplier)",
+  "value": 0.8688856542509132,
+  "lo": 0.8372267089006346,
+  "hi": 0.9017417530245556,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.notopic.ends with ?": {
+  "text": "no topic controls; row ends with ? (multiplier)",
+  "value": 0.8308977722863974,
+  "lo": 0.7990990994460166,
+  "hi": 0.8639618145848473,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.half0.ends with ?": {
+  "text": "company half 0; row ends with ? (multiplier)",
+  "value": 0.8762886709849422,
+  "lo": 0.8250416820086504,
+  "hi": 0.9307188371708294,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.half1.ends with ?": {
+  "text": "company half 1; row ends with ? (multiplier)",
+  "value": 0.8653269811769303,
+  "lo": 0.8258971828377801,
+  "hi": 0.9066392281178834,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.y2025.ends with ?": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row ends with ? (multiplier)",
+  "value": 0.8359331995918182,
+  "lo": 0.7764783143205769,
+  "hi": 0.8999405408910292,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.y2026.ends with ?": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row ends with ? (multiplier)",
+  "value": 0.8862315561386532,
+  "lo": 0.8535682567383149,
+  "hi": 0.9201447744755192,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.p30.ends with ?": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row ends with ? (multiplier)",
+  "value": 0.8743784840424502,
+  "lo": 0.8389753135453608,
+  "hi": 0.9112756013351246,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.age30.ends with ?": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row ends with ? (multiplier)",
+  "value": 0.8568003591632044,
+  "lo": 0.823120479026928,
+  "hi": 0.8918583295728937,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.quotes.ends with ?": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row ends with ? (multiplier)",
+  "value": 0.8574937208574116,
+  "lo": 0.8280839198182637,
+  "hi": 0.8879480252089196,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.poisson.ends with ?": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row ends with ? (multiplier)",
+  "value": 0.816430882357574,
+  "lo": 0.7503874331454065,
+  "hi": 0.8882869784654351,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.rank.ends with ?": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row ends with ? (percentile points)",
+  "value": -4.473138080600075,
+  "lo": -5.689466321947963,
+  "hi": -3.256809839252186,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:38"
+ },
+ "rob.main.hashtags": {
+  "text": "locked sample, standard model with timing; row hashtags (multiplier)",
+  "value": 0.9537006996390341,
+  "lo": 0.931289238127552,
+  "hi": 0.9766514926347826,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.notopic.hashtags": {
+  "text": "no topic controls; row hashtags (multiplier)",
+  "value": 0.9459278076640197,
+  "lo": 0.9219050709561454,
+  "hi": 0.9705765219232891,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.half0.hashtags": {
+  "text": "company half 0; row hashtags (multiplier)",
+  "value": 0.9614546509396991,
+  "lo": 0.9321791863097955,
+  "hi": 0.9916495233850566,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.half1.hashtags": {
+  "text": "company half 1; row hashtags (multiplier)",
+  "value": 0.946641781017584,
+  "lo": 0.9134582949719385,
+  "hi": 0.9810307339709172,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.y2025.hashtags": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row hashtags (multiplier)",
+  "value": 0.9561376738658371,
+  "lo": 0.9243104429110096,
+  "hi": 0.9890608273410916,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.y2026.hashtags": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row hashtags (multiplier)",
+  "value": 0.9732976070523193,
+  "lo": 0.9459581883347878,
+  "hi": 1.0014271704348368,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.p30.hashtags": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row hashtags (multiplier)",
+  "value": 0.9576044546226303,
+  "lo": 0.9304548601980096,
+  "hi": 0.9855462427462172,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.age30.hashtags": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row hashtags (multiplier)",
+  "value": 0.9576005103789363,
+  "lo": 0.9341242796779972,
+  "hi": 0.9816667411686364,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.quotes.hashtags": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row hashtags (multiplier)",
+  "value": 0.9514263298886276,
+  "lo": 0.9316646548156897,
+  "hi": 0.9716071727379428,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.poisson.hashtags": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row hashtags (multiplier)",
+  "value": 0.9035936071478848,
+  "lo": 0.8643577325531848,
+  "hi": 0.9446105196129395,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.rank.hashtags": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row hashtags (percentile points)",
+  "value": -1.3825540358424722,
+  "lo": -2.1861027835753317,
+  "hi": -0.5790052881096125,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:39"
+ },
+ "rob.main.link in text": {
+  "text": "locked sample, standard model with timing; row link in text (multiplier)",
+  "value": 0.8053005887404192,
+  "lo": 0.7829310818853275,
+  "hi": 0.8283092257163067,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.notopic.link in text": {
+  "text": "no topic controls; row link in text (multiplier)",
+  "value": 0.7781154812048389,
+  "lo": 0.7550220692304117,
+  "hi": 0.8019152376668706,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.half0.link in text": {
+  "text": "company half 0; row link in text (multiplier)",
+  "value": 0.8197487816138733,
+  "lo": 0.7888499812039182,
+  "hi": 0.8518578702782785,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.half1.link in text": {
+  "text": "company half 1; row link in text (multiplier)",
+  "value": 0.7895801931993993,
+  "lo": 0.7580042490226483,
+  "hi": 0.8224714865340723,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.y2025.link in text": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row link in text (multiplier)",
+  "value": 0.8206456511571248,
+  "lo": 0.7866570360484885,
+  "hi": 0.8561027918163696,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.y2026.link in text": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row link in text (multiplier)",
+  "value": 0.8094249334934337,
+  "lo": 0.7847820807815848,
+  "hi": 0.8348415936158353,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.p30.link in text": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row link in text (multiplier)",
+  "value": 0.8079564729023366,
+  "lo": 0.7812702400809157,
+  "hi": 0.8355542405367633,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.age30.link in text": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row link in text (multiplier)",
+  "value": 0.8090445046020898,
+  "lo": 0.7859947123071147,
+  "hi": 0.8327702466414112,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.quotes.link in text": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row link in text (multiplier)",
+  "value": 0.8291985191052373,
+  "lo": 0.8092488568307823,
+  "hi": 0.8496399819197925,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.poisson.link in text": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row link in text (multiplier)",
+  "value": 0.8184242183460122,
+  "lo": 0.7678752833577056,
+  "hi": 0.8723007703104492,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.rank.link in text": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row link in text (percentile points)",
+  "value": -6.775140730779267,
+  "lo": -7.707368094336193,
+  "hi": -5.842913367222341,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:40"
+ },
+ "rob.main.tags a person": {
+  "text": "locked sample, standard model with timing; row tags a person (multiplier)",
+  "value": 1.1490486030053424,
+  "lo": 1.1250472371972693,
+  "hi": 1.173562005589834,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.notopic.tags a person": {
+  "text": "no topic controls; row tags a person (multiplier)",
+  "value": 1.188247334858439,
+  "lo": 1.1622312582807588,
+  "hi": 1.2148457707864408,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.half0.tags a person": {
+  "text": "company half 0; row tags a person (multiplier)",
+  "value": 1.148851079430013,
+  "lo": 1.1144511395170205,
+  "hi": 1.184312847739117,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.half1.tags a person": {
+  "text": "company half 1; row tags a person (multiplier)",
+  "value": 1.149000590097515,
+  "lo": 1.1160008966759918,
+  "hi": 1.1829760710557315,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.y2025.tags a person": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row tags a person (multiplier)",
+  "value": 1.134968098486983,
+  "lo": 1.09789212029829,
+  "hi": 1.1732961379057674,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.y2026.tags a person": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row tags a person (multiplier)",
+  "value": 1.1331788198857242,
+  "lo": 1.1075652807938097,
+  "hi": 1.1593846973221043,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.p30.tags a person": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row tags a person (multiplier)",
+  "value": 1.135116122397822,
+  "lo": 1.1063779431331966,
+  "hi": 1.1646007761855264,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.age30.tags a person": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row tags a person (multiplier)",
+  "value": 1.1447456944931993,
+  "lo": 1.1200225769896646,
+  "hi": 1.1700145443343237,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.quotes.tags a person": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row tags a person (multiplier)",
+  "value": 1.1294892152912799,
+  "lo": 1.1104966592328367,
+  "hi": 1.1488065964472451,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.poisson.tags a person": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row tags a person (multiplier)",
+  "value": 1.0430938985305342,
+  "lo": 0.9957482254174602,
+  "hi": 1.092690755934286,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.rank.tags a person": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row tags a person (percentile points)",
+  "value": 4.3473191397803115,
+  "lo": 3.670894217612883,
+  "hi": 5.02374406194774,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:41"
+ },
+ "rob.main.tags a company": {
+  "text": "locked sample, standard model with timing; row tags a company (multiplier)",
+  "value": 1.2595564797730232,
+  "lo": 1.2321006518411732,
+  "hi": 1.2876241266226678,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.notopic.tags a company": {
+  "text": "no topic controls; row tags a company (multiplier)",
+  "value": 1.3044513808521945,
+  "lo": 1.2753969234828932,
+  "hi": 1.3341677196150301,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.half0.tags a company": {
+  "text": "company half 0; row tags a company (multiplier)",
+  "value": 1.2549323646805508,
+  "lo": 1.212288159328756,
+  "hi": 1.2990766492305894,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.half1.tags a company": {
+  "text": "company half 1; row tags a company (multiplier)",
+  "value": 1.2626190494399623,
+  "lo": 1.2285647622471525,
+  "hi": 1.2976172791190348,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.y2025.tags a company": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row tags a company (multiplier)",
+  "value": 1.2386254573358986,
+  "lo": 1.1978000411050245,
+  "hi": 1.2808423534075033,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.y2026.tags a company": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row tags a company (multiplier)",
+  "value": 1.249608756488748,
+  "lo": 1.221074247510443,
+  "hi": 1.278810070294272,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.p30.tags a company": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row tags a company (multiplier)",
+  "value": 1.2306405267820317,
+  "lo": 1.1984307037066362,
+  "hi": 1.2637160425498286,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.age30.tags a company": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row tags a company (multiplier)",
+  "value": 1.259840485382415,
+  "lo": 1.2314441015631368,
+  "hi": 1.2888916732752098,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.quotes.tags a company": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row tags a company (multiplier)",
+  "value": 1.2727699590516546,
+  "lo": 1.250341083748336,
+  "hi": 1.2956011681292612,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.poisson.tags a company": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row tags a company (multiplier)",
+  "value": 1.214643700338722,
+  "lo": 1.1555211053422483,
+  "hi": 1.2767913212070356,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.rank.tags a company": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row tags a company (percentile points)",
+  "value": 7.4167613493656,
+  "lo": 6.762377377018188,
+  "hi": 8.071145321713011,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:42"
+ },
+ "rob.main.day: Mon": {
+  "text": "locked sample, standard model with timing; row day: Mon (multiplier)",
+  "value": 0.9806265567151702,
+  "lo": 0.9644725875520764,
+  "hi": 0.9970510890058117,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.notopic.day: Mon": {
+  "text": "no topic controls; row day: Mon (multiplier)",
+  "value": 0.984082027696846,
+  "lo": 0.966756484842171,
+  "hi": 1.0017180669794383,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.half0.day: Mon": {
+  "text": "company half 0; row day: Mon (multiplier)",
+  "value": 0.9892312523483039,
+  "lo": 0.9659334850116599,
+  "hi": 1.0130909486078963,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.half1.day: Mon": {
+  "text": "company half 1; row day: Mon (multiplier)",
+  "value": 0.972779307296386,
+  "lo": 0.9505735205388948,
+  "hi": 0.9955038303271531,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.y2025.day: Mon": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row day: Mon (multiplier)",
+  "value": 0.9861959200875475,
+  "lo": 0.9584915986647258,
+  "hi": 1.0147010095364724,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.y2026.day: Mon": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row day: Mon (multiplier)",
+  "value": 0.9797290763756359,
+  "lo": 0.9603993682640638,
+  "hi": 0.9994478284912183,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.p30.day: Mon": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row day: Mon (multiplier)",
+  "value": 0.9753927384107898,
+  "lo": 0.9573956989683845,
+  "hi": 0.9937280846045627,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.age30.day: Mon": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row day: Mon (multiplier)",
+  "value": 0.9806379081770457,
+  "lo": 0.9635405492700886,
+  "hi": 0.9980386478621286,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.quotes.day: Mon": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row day: Mon (multiplier)",
+  "value": 0.9821930364376603,
+  "lo": 0.9682711700816747,
+  "hi": 0.9963150723007247,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.poisson.day: Mon": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row day: Mon (multiplier)",
+  "value": 0.9671584754270035,
+  "lo": 0.9221667581280739,
+  "hi": 1.0143452996387172,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.rank.day: Mon": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row day: Mon (percentile points)",
+  "value": -0.6096012198575771,
+  "lo": -1.1899310967847105,
+  "hi": -0.029271342930443756,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:43"
+ },
+ "rob.main.day: Wed": {
+  "text": "locked sample, standard model with timing; row day: Wed (multiplier)",
+  "value": 0.991691958634343,
+  "lo": 0.9762405780188851,
+  "hi": 1.007387894913947,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.notopic.day: Wed": {
+  "text": "no topic controls; row day: Wed (multiplier)",
+  "value": 0.9910173727602886,
+  "lo": 0.9746068204445808,
+  "hi": 1.0077042480214726,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.half0.day: Wed": {
+  "text": "company half 0; row day: Wed (multiplier)",
+  "value": 0.9882822867406543,
+  "lo": 0.9674205497033421,
+  "hi": 1.0095938923199852,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.half1.day: Wed": {
+  "text": "company half 1; row day: Wed (multiplier)",
+  "value": 0.9957968018661643,
+  "lo": 0.9732680297617962,
+  "hi": 1.0188470598891182,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.y2025.day: Wed": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row day: Wed (multiplier)",
+  "value": 0.9834369151701863,
+  "lo": 0.9575429116298045,
+  "hi": 1.0100311478190558,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.y2026.day: Wed": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row day: Wed (multiplier)",
+  "value": 0.9941865114649142,
+  "lo": 0.9754150389489288,
+  "hi": 1.013319233465835,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.p30.day: Wed": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row day: Wed (multiplier)",
+  "value": 0.9835462718671678,
+  "lo": 0.9664302645653464,
+  "hi": 1.000965412997365,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.age30.day: Wed": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row day: Wed (multiplier)",
+  "value": 0.9923542562398407,
+  "lo": 0.9761899179262732,
+  "hi": 1.0087862533647907,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.quotes.day: Wed": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row day: Wed (multiplier)",
+  "value": 0.9922754595809367,
+  "lo": 0.979061199560269,
+  "hi": 1.005668070728145,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.poisson.day: Wed": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row day: Wed (multiplier)",
+  "value": 0.9740374891264779,
+  "lo": 0.9236681302457299,
+  "hi": 1.0271535838000725,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.rank.day: Wed": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row day: Wed (percentile points)",
+  "value": -0.06802232008424966,
+  "lo": -0.6195773495329671,
+  "hi": 0.4835327093644677,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:44"
+ },
+ "rob.main.day: Thu": {
+  "text": "locked sample, standard model with timing; row day: Thu (multiplier)",
+  "value": 0.9649146473276611,
+  "lo": 0.9503647727840818,
+  "hi": 0.9796872772334932,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.notopic.day: Thu": {
+  "text": "no topic controls; row day: Thu (multiplier)",
+  "value": 0.9623896064318618,
+  "lo": 0.9470870432261794,
+  "hi": 0.9779394208720941,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.half0.day: Thu": {
+  "text": "company half 0; row day: Thu (multiplier)",
+  "value": 0.9751810782318374,
+  "lo": 0.9546078956011831,
+  "hi": 0.9961976427426381,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.half1.day: Thu": {
+  "text": "company half 1; row day: Thu (multiplier)",
+  "value": 0.9558959713307661,
+  "lo": 0.9354309645957579,
+  "hi": 0.9768087037842029,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.y2025.day: Thu": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row day: Thu (multiplier)",
+  "value": 0.9510010672170046,
+  "lo": 0.9249294190142608,
+  "hi": 0.9778076156467647,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.y2026.day: Thu": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row day: Thu (multiplier)",
+  "value": 0.9705278085619198,
+  "lo": 0.9531631636989766,
+  "hi": 0.9882088010374228,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.p30.day: Thu": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row day: Thu (multiplier)",
+  "value": 0.9614489299262263,
+  "lo": 0.9451899251950588,
+  "hi": 0.9779876194358721,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.age30.day: Thu": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row day: Thu (multiplier)",
+  "value": 0.9645814325261322,
+  "lo": 0.9492198147509164,
+  "hi": 0.9801916537301899,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.quotes.day: Thu": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row day: Thu (multiplier)",
+  "value": 0.9733916517465419,
+  "lo": 0.960612600326256,
+  "hi": 0.9863407031805137,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.poisson.day: Thu": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row day: Thu (multiplier)",
+  "value": 0.9569925176653531,
+  "lo": 0.9083901905638607,
+  "hi": 1.0081952539568808,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.rank.day: Thu": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row day: Thu (percentile points)",
+  "value": -1.101261097050386,
+  "lo": -1.6442788238949866,
+  "hi": -0.5582433702057854,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:45"
+ },
+ "rob.main.day: Fri": {
+  "text": "locked sample, standard model with timing; row day: Fri (multiplier)",
+  "value": 0.9555262599918267,
+  "lo": 0.9386030632158833,
+  "hi": 0.9727545853150135,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.notopic.day: Fri": {
+  "text": "no topic controls; row day: Fri (multiplier)",
+  "value": 0.9538798569865959,
+  "lo": 0.936051475207168,
+  "hi": 0.9720478047036799,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.half0.day: Fri": {
+  "text": "company half 0; row day: Fri (multiplier)",
+  "value": 0.9497626821650593,
+  "lo": 0.9254192213392376,
+  "hi": 0.9747465058354315,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.half1.day: Fri": {
+  "text": "company half 1; row day: Fri (multiplier)",
+  "value": 0.9615229623510997,
+  "lo": 0.9382330511383156,
+  "hi": 0.9853910028076163,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.y2025.day: Fri": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row day: Fri (multiplier)",
+  "value": 0.9533683765757364,
+  "lo": 0.9249692422546298,
+  "hi": 0.9826394434902148,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.y2026.day: Fri": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row day: Fri (multiplier)",
+  "value": 0.9559791178041717,
+  "lo": 0.9357608372401882,
+  "hi": 0.9766342395488243,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.p30.day: Fri": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row day: Fri (multiplier)",
+  "value": 0.9466522946881633,
+  "lo": 0.9277816300675775,
+  "hi": 0.9659067802119466,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.age30.day: Fri": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row day: Fri (multiplier)",
+  "value": 0.9515704824072311,
+  "lo": 0.9342791847227658,
+  "hi": 0.9691818011095054,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.quotes.day: Fri": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row day: Fri (multiplier)",
+  "value": 0.961812901611768,
+  "lo": 0.9471635416590458,
+  "hi": 0.9766888367414112,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.poisson.day: Fri": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row day: Fri (multiplier)",
+  "value": 0.9025991920647236,
+  "lo": 0.854787897073783,
+  "hi": 0.9530847410273643,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.rank.day: Fri": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row day: Fri (percentile points)",
+  "value": -1.5017866502886972,
+  "lo": -2.138618955239429,
+  "hi": -0.8649543453379653,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": true,
+  "source": "out/02_robust.txt:46"
+ },
+ "rob.main.day: Sat": {
+  "text": "locked sample, standard model with timing; row day: Sat (multiplier)",
+  "value": 0.9767903166714704,
+  "lo": 0.9470359087606146,
+  "hi": 1.007479562197179,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.notopic.day: Sat": {
+  "text": "no topic controls; row day: Sat (multiplier)",
+  "value": 0.982554530478468,
+  "lo": 0.9516822433713018,
+  "hi": 1.0144283053383645,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.half0.day: Sat": {
+  "text": "company half 0; row day: Sat (multiplier)",
+  "value": 0.9746510845741043,
+  "lo": 0.9326046221528217,
+  "hi": 1.0185932109886269,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.half1.day: Sat": {
+  "text": "company half 1; row day: Sat (multiplier)",
+  "value": 0.9771656679554137,
+  "lo": 0.9360490086680904,
+  "hi": 1.020088407539062,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.y2025.day: Sat": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row day: Sat (multiplier)",
+  "value": 0.9421869504019642,
+  "lo": 0.8909575301817062,
+  "hi": 0.9963620256138451,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": true,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.y2026.day: Sat": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row day: Sat (multiplier)",
+  "value": 0.9848084129416906,
+  "lo": 0.9508358986968437,
+  "hi": 1.019994734664461,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.p30.day: Sat": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row day: Sat (multiplier)",
+  "value": 0.9858205023943392,
+  "lo": 0.9518073794880373,
+  "hi": 1.0210490944751514,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.age30.day: Sat": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row day: Sat (multiplier)",
+  "value": 0.9669187072893906,
+  "lo": 0.9355547570558729,
+  "hi": 0.9993341164213122,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": true,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.quotes.day: Sat": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row day: Sat (multiplier)",
+  "value": 0.9862394797673808,
+  "lo": 0.9603119515232176,
+  "hi": 1.0128670271249016,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.poisson.day: Sat": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row day: Sat (multiplier)",
+  "value": 0.9331558867311853,
+  "lo": 0.8671369903491568,
+  "hi": 1.0042010877548206,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.rank.day: Sat": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row day: Sat (percentile points)",
+  "value": -0.36646497320541616,
+  "lo": -1.4754128371779447,
+  "hi": 0.7424828907671124,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:47"
+ },
+ "rob.main.day: Sun": {
+  "text": "locked sample, standard model with timing; row day: Sun (multiplier)",
+  "value": 1.009584399659503,
+  "lo": 0.9812042395044748,
+  "hi": 1.0387854220346453,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.notopic.day: Sun": {
+  "text": "no topic controls; row day: Sun (multiplier)",
+  "value": 1.0189793107178138,
+  "lo": 0.9897329419110762,
+  "hi": 1.0490899026418785,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.half0.day: Sun": {
+  "text": "company half 0; row day: Sun (multiplier)",
+  "value": 1.0186946005323068,
+  "lo": 0.9761122262623021,
+  "hi": 1.0631346081252893,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.half1.day: Sun": {
+  "text": "company half 1; row day: Sun (multiplier)",
+  "value": 1.002682672670231,
+  "lo": 0.9650808690791093,
+  "hi": 1.041749530308745,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.y2025.day: Sun": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row day: Sun (multiplier)",
+  "value": 1.0255638187265412,
+  "lo": 0.9739174481253916,
+  "hi": 1.0799489713480823,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.y2026.day: Sun": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row day: Sun (multiplier)",
+  "value": 0.9989901490602008,
+  "lo": 0.9658264267101374,
+  "hi": 1.03329261896334,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.p30.day: Sun": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row day: Sun (multiplier)",
+  "value": 1.0137913533297833,
+  "lo": 0.9821858339760333,
+  "hi": 1.046413899013038,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.age30.day: Sun": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row day: Sun (multiplier)",
+  "value": 1.0074443835708673,
+  "lo": 0.9779830643257068,
+  "hi": 1.0377932123888685,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.quotes.day: Sun": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row day: Sun (multiplier)",
+  "value": 1.0020491353241285,
+  "lo": 0.9774754883555573,
+  "hi": 1.027240561595127,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.poisson.day: Sun": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row day: Sun (multiplier)",
+  "value": 1.0020734466994246,
+  "lo": 0.9002879438980196,
+  "hi": 1.115366699494323,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.rank.day: Sun": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row day: Sun (percentile points)",
+  "value": 0.9782138810897915,
+  "lo": -0.04692750013413838,
+  "hi": 2.0033552623137214,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:48"
+ },
+ "rob.main.hour: 0-5": {
+  "text": "locked sample, standard model with timing; row hour: 0-5 (multiplier)",
+  "value": 1.0145998751374619,
+  "lo": 0.9900972393537517,
+  "hi": 1.0397088949574926,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.notopic.hour: 0-5": {
+  "text": "no topic controls; row hour: 0-5 (multiplier)",
+  "value": 1.0097475383282866,
+  "lo": 0.9843556426607357,
+  "hi": 1.0357944293426908,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.half0.hour: 0-5": {
+  "text": "company half 0; row hour: 0-5 (multiplier)",
+  "value": 1.0107998375296836,
+  "lo": 0.9737431487957107,
+  "hi": 1.0492667525452226,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.half1.hour: 0-5": {
+  "text": "company half 1; row hour: 0-5 (multiplier)",
+  "value": 1.0148194221798204,
+  "lo": 0.9826470943189348,
+  "hi": 1.0480450871807356,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.y2025.hour: 0-5": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row hour: 0-5 (multiplier)",
+  "value": 0.9922677206786763,
+  "lo": 0.9515803527471387,
+  "hi": 1.034694786056065,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.y2026.hour: 0-5": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row hour: 0-5 (multiplier)",
+  "value": 1.0194958521058777,
+  "lo": 0.9919525890890813,
+  "hi": 1.0478039010065527,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.p30.hour: 0-5": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row hour: 0-5 (multiplier)",
+  "value": 1.0301355485112744,
+  "lo": 1.001265710967457,
+  "hi": 1.0598377999794646,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": true,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.age30.hour: 0-5": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row hour: 0-5 (multiplier)",
+  "value": 1.0179682887006942,
+  "lo": 0.9924202216203054,
+  "hi": 1.0441740446484848,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.quotes.hour: 0-5": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row hour: 0-5 (multiplier)",
+  "value": 1.001445387242268,
+  "lo": 0.9805103496997544,
+  "hi": 1.0228274122103,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.poisson.hour: 0-5": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row hour: 0-5 (multiplier)",
+  "value": 1.0138164640490113,
+  "lo": 0.9490847672677284,
+  "hi": 1.082963143256202,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.rank.hour: 0-5": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row hour: 0-5 (percentile points)",
+  "value": 0.5860199588381866,
+  "lo": -0.27839623387814916,
+  "hi": 1.4504361515545223,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:49"
+ },
+ "rob.main.hour: 6-8": {
+  "text": "locked sample, standard model with timing; row hour: 6-8 (multiplier)",
+  "value": 1.0085418081337747,
+  "lo": 0.981045418529835,
+  "hi": 1.0368088566969955,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.notopic.hour: 6-8": {
+  "text": "no topic controls; row hour: 6-8 (multiplier)",
+  "value": 1.001898393570753,
+  "lo": 0.974414638124015,
+  "hi": 1.0301573393562882,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.half0.hour: 6-8": {
+  "text": "company half 0; row hour: 6-8 (multiplier)",
+  "value": 0.9953568092035313,
+  "lo": 0.948341658497335,
+  "hi": 1.044702791183584,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.half1.hour: 6-8": {
+  "text": "company half 1; row hour: 6-8 (multiplier)",
+  "value": 1.0171678709191578,
+  "lo": 0.9861159427979868,
+  "hi": 1.0491975970843466,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.y2025.hour: 6-8": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row hour: 6-8 (multiplier)",
+  "value": 0.9978641815424409,
+  "lo": 0.956401609954627,
+  "hi": 1.0411242666693172,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.y2026.hour: 6-8": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row hour: 6-8 (multiplier)",
+  "value": 1.005912424030568,
+  "lo": 0.9758260676878675,
+  "hi": 1.0369263932624428,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.p30.hour: 6-8": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row hour: 6-8 (multiplier)",
+  "value": 1.0069094117129092,
+  "lo": 0.9744064130535856,
+  "hi": 1.0404966036900265,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.age30.hour: 6-8": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row hour: 6-8 (multiplier)",
+  "value": 1.0125400890705305,
+  "lo": 0.9861043021308261,
+  "hi": 1.0396845747042893,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.quotes.hour: 6-8": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row hour: 6-8 (multiplier)",
+  "value": 1.0003538706907182,
+  "lo": 0.977337646037427,
+  "hi": 1.0239121256233492,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.poisson.hour: 6-8": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row hour: 6-8 (multiplier)",
+  "value": 1.0312214428810464,
+  "lo": 0.9514555437861322,
+  "hi": 1.1176745684049554,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.rank.hour: 6-8": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row hour: 6-8 (percentile points)",
+  "value": 0.1828196970785789,
+  "lo": -0.6687185849930132,
+  "hi": 1.034357979150171,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:50"
+ },
+ "rob.main.hour: 12-14": {
+  "text": "locked sample, standard model with timing; row hour: 12-14 (multiplier)",
+  "value": 1.004777094726742,
+  "lo": 0.9880622023579015,
+  "hi": 1.0217747502923074,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.notopic.hour: 12-14": {
+  "text": "no topic controls; row hour: 12-14 (multiplier)",
+  "value": 1.004513184667003,
+  "lo": 0.9865651127933862,
+  "hi": 1.0227877765845612,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.half0.hour: 12-14": {
+  "text": "company half 0; row hour: 12-14 (multiplier)",
+  "value": 1.0138981911571743,
+  "lo": 0.9901101727630635,
+  "hi": 1.0382577316249746,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.half1.hour: 12-14": {
+  "text": "company half 1; row hour: 12-14 (multiplier)",
+  "value": 0.9945617959858969,
+  "lo": 0.9717620806159089,
+  "hi": 1.0178964437547937,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.y2025.hour: 12-14": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row hour: 12-14 (multiplier)",
+  "value": 1.0083563409276763,
+  "lo": 0.9788530257068219,
+  "hi": 1.038748906716452,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.y2026.hour: 12-14": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row hour: 12-14 (multiplier)",
+  "value": 0.9993040420222074,
+  "lo": 0.979984299097086,
+  "hi": 1.0190046609134404,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.p30.hour: 12-14": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row hour: 12-14 (multiplier)",
+  "value": 1.0047764827566563,
+  "lo": 0.98571356902278,
+  "hi": 1.0242080580281694,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.age30.hour: 12-14": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row hour: 12-14 (multiplier)",
+  "value": 1.0074496259878907,
+  "lo": 0.9901194843840501,
+  "hi": 1.0250830984651724,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.quotes.hour: 12-14": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row hour: 12-14 (multiplier)",
+  "value": 1.0075657945236698,
+  "lo": 0.9933725755702343,
+  "hi": 1.0219618049263703,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.poisson.hour: 12-14": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row hour: 12-14 (multiplier)",
+  "value": 0.976091761881124,
+  "lo": 0.934401146899603,
+  "hi": 1.0196425066188044,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.rank.hour: 12-14": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row hour: 12-14 (percentile points)",
+  "value": 0.044027658333734926,
+  "lo": -0.5549750073154737,
+  "hi": 0.6430303239829435,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:51"
+ },
+ "rob.main.hour: 15-17": {
+  "text": "locked sample, standard model with timing; row hour: 15-17 (multiplier)",
+  "value": 0.9927801966607709,
+  "lo": 0.9728129251243308,
+  "hi": 1.0131573023208262,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.notopic.hour: 15-17": {
+  "text": "no topic controls; row hour: 15-17 (multiplier)",
+  "value": 0.9907200267431575,
+  "lo": 0.9697880056727067,
+  "hi": 1.0121038470764687,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.half0.hour: 15-17": {
+  "text": "company half 0; row hour: 15-17 (multiplier)",
+  "value": 0.9996728510917714,
+  "lo": 0.9701320881887141,
+  "hi": 1.0301131375581858,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.half1.hour: 15-17": {
+  "text": "company half 1; row hour: 15-17 (multiplier)",
+  "value": 0.983580245291216,
+  "lo": 0.9570878686817522,
+  "hi": 1.0108059359895778,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.y2025.hour: 15-17": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row hour: 15-17 (multiplier)",
+  "value": 0.9784457184333883,
+  "lo": 0.9466866517886264,
+  "hi": 1.0112702255934893,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.y2026.hour: 15-17": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row hour: 15-17 (multiplier)",
+  "value": 0.9930911064256398,
+  "lo": 0.968826174214227,
+  "hi": 1.0179637709123517,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.p30.hour: 15-17": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row hour: 15-17 (multiplier)",
+  "value": 0.9938047947070372,
+  "lo": 0.9703682784573119,
+  "hi": 1.0178073540829835,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.age30.hour: 15-17": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row hour: 15-17 (multiplier)",
+  "value": 0.9985424376373383,
+  "lo": 0.9780088658657682,
+  "hi": 1.0195071175352393,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.quotes.hour: 15-17": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row hour: 15-17 (multiplier)",
+  "value": 1.0031564639235135,
+  "lo": 0.9865651658682048,
+  "hi": 1.0200267817341142,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.poisson.hour: 15-17": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row hour: 15-17 (multiplier)",
+  "value": 0.9254007272689166,
+  "lo": 0.8711762994386999,
+  "hi": 0.9830002338006646,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": true,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.rank.hour: 15-17": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row hour: 15-17 (percentile points)",
+  "value": -0.17573551770793128,
+  "lo": -0.908785812369275,
+  "hi": 0.5573147769534125,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:52"
+ },
+ "rob.main.hour: 18-23": {
+  "text": "locked sample, standard model with timing; row hour: 18-23 (multiplier)",
+  "value": 1.008216863357338,
+  "lo": 0.9841339826562383,
+  "hi": 1.0328890796093735,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.notopic.hour: 18-23": {
+  "text": "no topic controls; row hour: 18-23 (multiplier)",
+  "value": 1.0090307074339036,
+  "lo": 0.9836817807900321,
+  "hi": 1.0350328616708289,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.half0.hour: 18-23": {
+  "text": "company half 0; row hour: 18-23 (multiplier)",
+  "value": 1.0141393835945722,
+  "lo": 0.9781389259601972,
+  "hi": 1.051464840076746,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.half1.hour: 18-23": {
+  "text": "company half 1; row hour: 18-23 (multiplier)",
+  "value": 1.0011534287108375,
+  "lo": 0.9696929546721792,
+  "hi": 1.033634598447003,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.y2025.hour: 18-23": {
+  "text": "posts from 2025 only (people with 2+ posts that year); row hour: 18-23 (multiplier)",
+  "value": 1.005268090965072,
+  "lo": 0.9675558486373517,
+  "hi": 1.0444502362688197,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.y2026.hour: 18-23": {
+  "text": "posts from 2026 only (people with 2+ posts that year); row hour: 18-23 (multiplier)",
+  "value": 1.0006497399999783,
+  "lo": 0.9729034080234406,
+  "hi": 1.0291873724610279,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.p30.hour: 18-23": {
+  "text": "people with 30+ posts, loadBench({minPosts:30}); row hour: 18-23 (multiplier)",
+  "value": 1.0098044885439004,
+  "lo": 0.9810911353189694,
+  "hi": 1.0393581884234278,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.age30.hour: 18-23": {
+  "text": "reactions read 30+ days after posting, loadBench({minAge:30}); row hour: 18-23 (multiplier)",
+  "value": 1.0148396450291721,
+  "lo": 0.9891582339442732,
+  "hi": 1.0411878198862148,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.quotes.hour: 18-23": {
+  "text": "quote reposts kept as their own format, loadBench({quotes:true}); row hour: 18-23 (multiplier)",
+  "value": 0.9970139336488962,
+  "lo": 0.9776872826195953,
+  "hi": 1.0167226285552613,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.poisson.hour: 18-23": {
+  "text": "Poisson with person fixed effects on raw reaction counts, calendar-month dummies; row hour: 18-23 (multiplier)",
+  "value": 0.9769531649019008,
+  "lo": 0.9150600844641298,
+  "hi": 1.0430325861834207,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "rob.rank.hour: 18-23": {
+  "text": "OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers; row hour: 18-23 (percentile points)",
+  "value": 0.2869499482857008,
+  "lo": -0.5529395398578265,
+  "hi": 1.1268394364292282,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "sig": false,
+  "source": "out/02_robust.txt:53"
+ },
+ "quote.mult": {
+  "text": "quote repost vs text-only post, model with quote reposts kept as their own format (with timing, topic, tags)",
+  "value": 0.4323221183531802,
+  "lo": 0.4194366090553495,
+  "hi": 0.4456034832970843,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:56"
+ },
+ "quote.n": {
+  "text": "quote reposts in loadBench({quotes:true})",
+  "value": 30157,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:56"
+ },
+ "quote.share": {
+  "text": "quote reposts as a share of own posts when they are kept (percent)",
+  "value": 24.4,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:56"
+ },
+ "quote.people_both": {
+  "text": "people with both quote reposts and other posts",
+  "value": 2327,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:56"
+ },
+ "quote.median_r": {
+  "text": "median reactions on quote reposts",
+  "value": 11,
+  "n_posts": 30157,
+  "n_people": 2347,
+  "source": "out/02_robust.txt:57"
+ },
+ "quote.text_median_r": {
+  "text": "median reactions on text-only posts",
+  "value": 24,
+  "n_posts": 20648,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:57"
+ },
+ "old.format: 1-2 images": {
+  "text": "EARLIER coding (quote reposts counted as text only), format: 1-2 images, same model with timing",
+  "value": 1.8481043771026968,
+  "lo": 1.8046345227429867,
+  "hi": 1.8926213289296452,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:59"
+ },
+ "old.format: 3+ images": {
+  "text": "EARLIER coding (quote reposts counted as text only), format: 3+ images, same model with timing",
+  "value": 2.7669583103754407,
+  "lo": 2.6701560126911166,
+  "hi": 2.8672700227877526,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:60"
+ },
+ "old.format: video": {
+  "text": "EARLIER coding (quote reposts counted as text only), format: video, same model with timing",
+  "value": 1.8147915464922484,
+  "lo": 1.7417891194898796,
+  "hi": 1.8908536747458207,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:61"
+ },
+ "old.format: PDF document": {
+  "text": "EARLIER coding (quote reposts counted as text only), format: PDF document, same model with timing",
+  "value": 1.4405563732720643,
+  "lo": 1.3425519088413838,
+  "hi": 1.5457150303898892,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:62"
+ },
+ "old.format: link card": {
+  "text": "EARLIER coding (quote reposts counted as text only), format: link card, same model with timing",
+  "value": 1.121633664840197,
+  "lo": 1.0901400289536287,
+  "hi": 1.1540371371468696,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:63"
+ },
+ "old.ends with ?": {
+  "text": "EARLIER coding (quote reposts counted as text only), ends with ?, same model with timing",
+  "value": 0.9266156079979755,
+  "lo": 0.8943433400053651,
+  "hi": 0.9600524167601081,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:64"
+ },
+ "old.hashtags": {
+  "text": "EARLIER coding (quote reposts counted as text only), hashtags, same model with timing",
+  "value": 0.9933198288472764,
+  "lo": 0.9725228976322355,
+  "hi": 1.0145614923652957,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:65"
+ },
+ "old.link in text": {
+  "text": "EARLIER coding (quote reposts counted as text only), link in text, same model with timing",
+  "value": 0.8519612074334244,
+  "lo": 0.8313372907066832,
+  "hi": 0.8730967647973733,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:66"
+ },
+ "old0.format: 1-2 images": {
+  "text": "EARLIER coding as shared (quote reposts counted as text only, no timing rows), format: 1-2 images",
+  "value": 1.8485094981696282,
+  "lo": 1.8050133874557048,
+  "hi": 1.8930537516066948,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:68"
+ },
+ "nt.format: 1-2 images": {
+  "text": "locked sample, standard model without timing rows, format: 1-2 images",
+  "value": 1.2151076127808793,
+  "lo": 1.185297659034476,
+  "hi": 1.2456672797622577,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:68"
+ },
+ "old0.format: 3+ images": {
+  "text": "EARLIER coding as shared (quote reposts counted as text only, no timing rows), format: 3+ images",
+  "value": 2.7650940994008932,
+  "lo": 2.6683484947157634,
+  "hi": 2.8653473838529004,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:69"
+ },
+ "nt.format: 3+ images": {
+  "text": "locked sample, standard model without timing rows, format: 3+ images",
+  "value": 1.7404357164789954,
+  "lo": 1.6789067073944124,
+  "hi": 1.8042196566697901,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:69"
+ },
+ "old0.format: video": {
+  "text": "EARLIER coding as shared (quote reposts counted as text only, no timing rows), format: video",
+  "value": 1.814597322782251,
+  "lo": 1.7414035042482854,
+  "hi": 1.8908675880205636,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:70"
+ },
+ "nt.format: video": {
+  "text": "locked sample, standard model without timing rows, format: video",
+  "value": 1.1593128132299593,
+  "lo": 1.1139125437165882,
+  "hi": 1.2065634833726377,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:70"
+ },
+ "old0.format: PDF document": {
+  "text": "EARLIER coding as shared (quote reposts counted as text only, no timing rows), format: PDF document",
+  "value": 1.442075650041224,
+  "lo": 1.3441589552465896,
+  "hi": 1.547125191053251,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:71"
+ },
+ "nt.format: PDF document": {
+  "text": "locked sample, standard model without timing rows, format: PDF document",
+  "value": 0.9838885539103855,
+  "lo": 0.9227305802739273,
+  "hi": 1.0491000376604973,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:71"
+ },
+ "old0.format: link card": {
+  "text": "EARLIER coding as shared (quote reposts counted as text only, no timing rows), format: link card",
+  "value": 1.1222238381876042,
+  "lo": 1.0906762894524098,
+  "hi": 1.1546838921645681,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:72"
+ },
+ "nt.format: link card": {
+  "text": "locked sample, standard model without timing rows, format: link card",
+  "value": 0.688934836350726,
+  "lo": 0.6664140026077665,
+  "hi": 0.7122167404650963,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:72"
+ },
+ "flag.format: PDF document": {
+  "text": "flags for format: PDF document: GAIN@notopic, DIR@half0, DIR@y2025, DIR@p30",
+  "value": 4,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:75"
+ },
+ "flag.topic: event": {
+  "text": "flags for topic: event: LOST@poisson",
+  "value": 1,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:76"
+ },
+ "flag.topic: customer_highlight": {
+  "text": "flags for topic: customer_highlight: DIR@poisson",
+  "value": 1,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:77"
+ },
+ "flag.hashtags": {
+  "text": "flags for hashtags: LOST@y2026",
+  "value": 1,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:78"
+ },
+ "flag.tags a person": {
+  "text": "flags for tags a person: LOST@poisson",
+  "value": 1,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:79"
+ },
+ "flag.day: Mon": {
+  "text": "flags for day: Mon: GAIN@half1, GAIN@y2026, GAIN@p30, GAIN@age30, GAIN@quotes, GAIN@rank",
+  "value": 6,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:80"
+ },
+ "flag.day: Thu": {
+  "text": "flags for day: Thu: LOST@poisson",
+  "value": 1,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:81"
+ },
+ "flag.day: Sat": {
+  "text": "flags for day: Sat: GAIN@y2025, GAIN@age30",
+  "value": 2,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:82"
+ },
+ "flag.day: Sun": {
+  "text": "flags for day: Sun: DIR@y2026",
+  "value": 1,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:83"
+ },
+ "flag.hour: 0-5": {
+  "text": "flags for hour: 0-5: DIR@y2025, GAIN@p30",
+  "value": 2,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:84"
+ },
+ "flag.hour: 6-8": {
+  "text": "flags for hour: 6-8: DIR@half0, DIR@y2025",
+  "value": 2,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:85"
+ },
+ "flag.hour: 12-14": {
+  "text": "flags for hour: 12-14: DIR@half1, DIR@y2026, DIR@poisson",
+  "value": 3,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:86"
+ },
+ "flag.hour: 15-17": {
+  "text": "flags for hour: 15-17: DIR@quotes, GAIN@poisson",
+  "value": 2,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:87"
+ },
+ "flag.hour: 18-23": {
+  "text": "flags for hour: 18-23: DIR@quotes, DIR@poisson",
+  "value": 2,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:88"
+ },
+ "flag.nclean": {
+  "text": "rows with no flag in any robustness column",
+  "value": 18,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:90"
+ },
+ "flag.nflag": {
+  "text": "rows with at least one flag: format: PDF document, topic: event, topic: customer_highlight, hashtags, tags a person, day: Mon, day: Thu, day: Sat, day: Sun, hour: 0-5, hour: 6-8, hour: 12-14, hour: 15-17, hour: 18-23",
+  "value": 14,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:91"
+ },
+ "flag.ndirstar": {
+  "text": "cells that are significant in the opposite direction: none",
+  "value": 0,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:92"
+ },
+ "flag.ncontent": {
+  "text": "non-timing rows with at least one flag: format: PDF document, topic: event, topic: customer_highlight, hashtags, tags a person",
+  "value": 5,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:97"
+ },
+ "trange.main.day.min": {
+  "text": "lowest weekday multiplier, locked sample, standard model with timing",
+  "value": 0.9555262599918267,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:100"
+ },
+ "trange.main.day.max": {
+  "text": "highest weekday multiplier, locked sample, standard model with timing",
+  "value": 1.009584399659503,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:100"
+ },
+ "trange.main.hour.min": {
+  "text": "lowest hour-band multiplier, locked sample, standard model with timing",
+  "value": 0.9927801966607709,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:100"
+ },
+ "trange.main.hour.max": {
+  "text": "highest hour-band multiplier, locked sample, standard model with timing",
+  "value": 1.0145998751374619,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:100"
+ },
+ "trange.notopic.day.min": {
+  "text": "lowest weekday multiplier, no topic controls",
+  "value": 0.9538798569865959,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:101"
+ },
+ "trange.notopic.day.max": {
+  "text": "highest weekday multiplier, no topic controls",
+  "value": 1.0189793107178138,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:101"
+ },
+ "trange.notopic.hour.min": {
+  "text": "lowest hour-band multiplier, no topic controls",
+  "value": 0.9907200267431575,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:101"
+ },
+ "trange.notopic.hour.max": {
+  "text": "highest hour-band multiplier, no topic controls",
+  "value": 1.0097475383282866,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:101"
+ },
+ "trange.half0.day.min": {
+  "text": "lowest weekday multiplier, company half 0",
+  "value": 0.9497626821650593,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "source": "out/02_robust.txt:102"
+ },
+ "trange.half0.day.max": {
+  "text": "highest weekday multiplier, company half 0",
+  "value": 1.0186946005323068,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "source": "out/02_robust.txt:102"
+ },
+ "trange.half0.hour.min": {
+  "text": "lowest hour-band multiplier, company half 0",
+  "value": 0.9953568092035313,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "source": "out/02_robust.txt:102"
+ },
+ "trange.half0.hour.max": {
+  "text": "highest hour-band multiplier, company half 0",
+  "value": 1.0141393835945722,
+  "n_posts": 44055,
+  "n_people": 1083,
+  "source": "out/02_robust.txt:102"
+ },
+ "trange.half1.day.min": {
+  "text": "lowest weekday multiplier, company half 1",
+  "value": 0.9558959713307661,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "source": "out/02_robust.txt:103"
+ },
+ "trange.half1.day.max": {
+  "text": "highest weekday multiplier, company half 1",
+  "value": 1.002682672670231,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "source": "out/02_robust.txt:103"
+ },
+ "trange.half1.hour.min": {
+  "text": "lowest hour-band multiplier, company half 1",
+  "value": 0.983580245291216,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "source": "out/02_robust.txt:103"
+ },
+ "trange.half1.hour.max": {
+  "text": "highest hour-band multiplier, company half 1",
+  "value": 1.0171678709191578,
+  "n_posts": 46889,
+  "n_people": 1224,
+  "source": "out/02_robust.txt:103"
+ },
+ "trange.y2025.day.min": {
+  "text": "lowest weekday multiplier, posts from 2025 only (people with 2+ posts that year)",
+  "value": 0.9421869504019642,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "source": "out/02_robust.txt:104"
+ },
+ "trange.y2025.day.max": {
+  "text": "highest weekday multiplier, posts from 2025 only (people with 2+ posts that year)",
+  "value": 1.0255638187265412,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "source": "out/02_robust.txt:104"
+ },
+ "trange.y2025.hour.min": {
+  "text": "lowest hour-band multiplier, posts from 2025 only (people with 2+ posts that year)",
+  "value": 0.9784457184333883,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "source": "out/02_robust.txt:104"
+ },
+ "trange.y2025.hour.max": {
+  "text": "highest hour-band multiplier, posts from 2025 only (people with 2+ posts that year)",
+  "value": 1.0083563409276763,
+  "n_posts": 27430,
+  "n_people": 1508,
+  "source": "out/02_robust.txt:104"
+ },
+ "trange.y2026.day.min": {
+  "text": "lowest weekday multiplier, posts from 2026 only (people with 2+ posts that year)",
+  "value": 0.9559791178041717,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "source": "out/02_robust.txt:105"
+ },
+ "trange.y2026.day.max": {
+  "text": "highest weekday multiplier, posts from 2026 only (people with 2+ posts that year)",
+  "value": 1,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "source": "out/02_robust.txt:105"
+ },
+ "trange.y2026.hour.min": {
+  "text": "lowest hour-band multiplier, posts from 2026 only (people with 2+ posts that year)",
+  "value": 0.9930911064256398,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "source": "out/02_robust.txt:105"
+ },
+ "trange.y2026.hour.max": {
+  "text": "highest hour-band multiplier, posts from 2026 only (people with 2+ posts that year)",
+  "value": 1.0194958521058777,
+  "n_posts": 63431,
+  "n_people": 2265,
+  "source": "out/02_robust.txt:105"
+ },
+ "trange.p30.day.min": {
+  "text": "lowest weekday multiplier, people with 30+ posts, loadBench({minPosts:30})",
+  "value": 0.9466522946881633,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "source": "out/02_robust.txt:106"
+ },
+ "trange.p30.day.max": {
+  "text": "highest weekday multiplier, people with 30+ posts, loadBench({minPosts:30})",
+  "value": 1.0137913533297833,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "source": "out/02_robust.txt:106"
+ },
+ "trange.p30.hour.min": {
+  "text": "lowest hour-band multiplier, people with 30+ posts, loadBench({minPosts:30})",
+  "value": 0.9938047947070372,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "source": "out/02_robust.txt:106"
+ },
+ "trange.p30.hour.max": {
+  "text": "highest hour-band multiplier, people with 30+ posts, loadBench({minPosts:30})",
+  "value": 1.0301355485112744,
+  "n_posts": 71268,
+  "n_people": 1197,
+  "source": "out/02_robust.txt:106"
+ },
+ "trange.age30.day.min": {
+  "text": "lowest weekday multiplier, reactions read 30+ days after posting, loadBench({minAge:30})",
+  "value": 0.9515704824072311,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "source": "out/02_robust.txt:107"
+ },
+ "trange.age30.day.max": {
+  "text": "highest weekday multiplier, reactions read 30+ days after posting, loadBench({minAge:30})",
+  "value": 1.0074443835708673,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "source": "out/02_robust.txt:107"
+ },
+ "trange.age30.hour.min": {
+  "text": "lowest hour-band multiplier, reactions read 30+ days after posting, loadBench({minAge:30})",
+  "value": 0.9985424376373383,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "source": "out/02_robust.txt:107"
+ },
+ "trange.age30.hour.max": {
+  "text": "highest hour-band multiplier, reactions read 30+ days after posting, loadBench({minAge:30})",
+  "value": 1.0179682887006942,
+  "n_posts": 80499,
+  "n_people": 2090,
+  "source": "out/02_robust.txt:107"
+ },
+ "trange.quotes.day.min": {
+  "text": "lowest weekday multiplier, quote reposts kept as their own format, loadBench({quotes:true})",
+  "value": 0.961812901611768,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:108"
+ },
+ "trange.quotes.day.max": {
+  "text": "highest weekday multiplier, quote reposts kept as their own format, loadBench({quotes:true})",
+  "value": 1.0020491353241285,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:108"
+ },
+ "trange.quotes.hour.min": {
+  "text": "lowest hour-band multiplier, quote reposts kept as their own format, loadBench({quotes:true})",
+  "value": 0.9970139336488962,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:108"
+ },
+ "trange.quotes.hour.max": {
+  "text": "highest hour-band multiplier, quote reposts kept as their own format, loadBench({quotes:true})",
+  "value": 1.0075657945236698,
+  "n_posts": 123635,
+  "n_people": 2740,
+  "source": "out/02_robust.txt:108"
+ },
+ "trange.poisson.day.min": {
+  "text": "lowest weekday multiplier, Poisson with person fixed effects on raw reaction counts, calendar-month dummies",
+  "value": 0.9025991920647236,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:109"
+ },
+ "trange.poisson.day.max": {
+  "text": "highest weekday multiplier, Poisson with person fixed effects on raw reaction counts, calendar-month dummies",
+  "value": 1.0020734466994246,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:109"
+ },
+ "trange.poisson.hour.min": {
+  "text": "lowest hour-band multiplier, Poisson with person fixed effects on raw reaction counts, calendar-month dummies",
+  "value": 0.9254007272689166,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:109"
+ },
+ "trange.poisson.hour.max": {
+  "text": "highest hour-band multiplier, Poisson with person fixed effects on raw reaction counts, calendar-month dummies",
+  "value": 1.0312214428810464,
+  "n_posts": 90882,
+  "n_people": 2298,
+  "source": "out/02_robust.txt:109"
+ },
+ "spread.format: 1-2 images.min": {
+  "text": "lowest multiplier for format: 1-2 images across main and robustness columns (poisson)",
+  "value": 1.1354944999137295,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:112"
+ },
+ "spread.format: 1-2 images.max": {
+  "text": "highest multiplier for format: 1-2 images across main and robustness columns (half0)",
+  "value": 1.2433010893034,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:112"
+ },
+ "spread.format: 3+ images.min": {
+  "text": "lowest multiplier for format: 3+ images across main and robustness columns (poisson)",
+  "value": 1.4192868244512813,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:113"
+ },
+ "spread.format: 3+ images.max": {
+  "text": "highest multiplier for format: 3+ images across main and robustness columns (half0)",
+  "value": 1.796796018150363,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:113"
+ },
+ "spread.format: video.min": {
+  "text": "lowest multiplier for format: video across main and robustness columns (notopic)",
+  "value": 1.0908172956804902,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:114"
+ },
+ "spread.format: video.max": {
+  "text": "highest multiplier for format: video across main and robustness columns (half0)",
+  "value": 1.2201265837060022,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:114"
+ },
+ "spread.format: PDF document.min": {
+  "text": "lowest multiplier for format: PDF document across main and robustness columns (poisson)",
+  "value": 0.8835769759434973,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:115"
+ },
+ "spread.format: PDF document.max": {
+  "text": "highest multiplier for format: PDF document across main and robustness columns (half0)",
+  "value": 1.0507454484972258,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:115"
+ },
+ "spread.format: link card.min": {
+  "text": "lowest multiplier for format: link card across main and robustness columns (poisson)",
+  "value": 0.6232982788959969,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:116"
+ },
+ "spread.format: link card.max": {
+  "text": "highest multiplier for format: link card across main and robustness columns (y2026)",
+  "value": 0.7164991024843774,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:116"
+ },
+ "spread.topic: personal_story.min": {
+  "text": "lowest multiplier for topic: personal_story across main and robustness columns (half1)",
+  "value": 1.7654515373067938,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:117"
+ },
+ "spread.topic: personal_story.max": {
+  "text": "highest multiplier for topic: personal_story across main and robustness columns (half0)",
+  "value": 1.9990321047670514,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:117"
+ },
+ "spread.topic: celebratory.min": {
+  "text": "lowest multiplier for topic: celebratory across main and robustness columns (quotes)",
+  "value": 1.8991030117687286,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:118"
+ },
+ "spread.topic: celebratory.max": {
+  "text": "highest multiplier for topic: celebratory across main and robustness columns (poisson)",
+  "value": 2.3112510392798002,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:118"
+ },
+ "spread.topic: hiring.min": {
+  "text": "lowest multiplier for topic: hiring across main and robustness columns (poisson)",
+  "value": 1.4831558982338438,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:119"
+ },
+ "spread.topic: hiring.max": {
+  "text": "highest multiplier for topic: hiring across main and robustness columns (half0)",
+  "value": 1.9475164846453965,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:119"
+ },
+ "spread.topic: event.min": {
+  "text": "lowest multiplier for topic: event across main and robustness columns (poisson)",
+  "value": 1.0037248759800002,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:120"
+ },
+ "spread.topic: event.max": {
+  "text": "highest multiplier for topic: event across main and robustness columns (y2026)",
+  "value": 1.2383320846293746,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:120"
+ },
+ "spread.topic: company_update.min": {
+  "text": "lowest multiplier for topic: company_update across main and robustness columns (poisson)",
+  "value": 1.4911702959477071,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:121"
+ },
+ "spread.topic: company_update.max": {
+  "text": "highest multiplier for topic: company_update across main and robustness columns (age30)",
+  "value": 1.6184841481321761,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:121"
+ },
+ "spread.topic: product_update.min": {
+  "text": "lowest multiplier for topic: product_update across main and robustness columns (poisson)",
+  "value": 1.1069234067576725,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:122"
+ },
+ "spread.topic: product_update.max": {
+  "text": "highest multiplier for topic: product_update across main and robustness columns (age30)",
+  "value": 1.1583759462252812,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:122"
+ },
+ "spread.topic: customer_highlight.min": {
+  "text": "lowest multiplier for topic: customer_highlight across main and robustness columns (poisson)",
+  "value": 0.9473238604605906,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:123"
+ },
+ "spread.topic: customer_highlight.max": {
+  "text": "highest multiplier for topic: customer_highlight across main and robustness columns (half1)",
+  "value": 1.0842915214044735,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:123"
+ },
+ "spread.topic: meme.min": {
+  "text": "lowest multiplier for topic: meme across main and robustness columns (half1)",
+  "value": 1.2185392892857159,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:124"
+ },
+ "spread.topic: meme.max": {
+  "text": "highest multiplier for topic: meme across main and robustness columns (poisson)",
+  "value": 1.7416826569633372,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:124"
+ },
+ "spread.length: 300-799.min": {
+  "text": "lowest multiplier for length: 300-799 across main and robustness columns (notopic)",
+  "value": 1.1399627518732411,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:125"
+ },
+ "spread.length: 300-799.max": {
+  "text": "highest multiplier for length: 300-799 across main and robustness columns (quotes)",
+  "value": 1.2144434757748654,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:125"
+ },
+ "spread.length: 800-1499.min": {
+  "text": "lowest multiplier for length: 800-1499 across main and robustness columns (notopic)",
+  "value": 1.2272131668743498,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:126"
+ },
+ "spread.length: 800-1499.max": {
+  "text": "highest multiplier for length: 800-1499 across main and robustness columns (poisson)",
+  "value": 1.345025506257059,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:126"
+ },
+ "spread.length: 1500+.min": {
+  "text": "lowest multiplier for length: 1500+ across main and robustness columns (notopic)",
+  "value": 1.2737262989731548,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:127"
+ },
+ "spread.length: 1500+.max": {
+  "text": "highest multiplier for length: 1500+ across main and robustness columns (poisson)",
+  "value": 1.5437544781111976,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:127"
+ },
+ "spread.ends with ?.min": {
+  "text": "lowest multiplier for ends with ? across main and robustness columns (poisson)",
+  "value": 0.816430882357574,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:128"
+ },
+ "spread.ends with ?.max": {
+  "text": "highest multiplier for ends with ? across main and robustness columns (y2026)",
+  "value": 0.8862315561386532,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:128"
+ },
+ "spread.hashtags.min": {
+  "text": "lowest multiplier for hashtags across main and robustness columns (poisson)",
+  "value": 0.9035936071478848,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:129"
+ },
+ "spread.hashtags.max": {
+  "text": "highest multiplier for hashtags across main and robustness columns (y2026)",
+  "value": 0.9732976070523193,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:129"
+ },
+ "spread.link in text.min": {
+  "text": "lowest multiplier for link in text across main and robustness columns (notopic)",
+  "value": 0.7781154812048389,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:130"
+ },
+ "spread.link in text.max": {
+  "text": "highest multiplier for link in text across main and robustness columns (quotes)",
+  "value": 0.8291985191052373,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:130"
+ },
+ "spread.tags a person.min": {
+  "text": "lowest multiplier for tags a person across main and robustness columns (poisson)",
+  "value": 1.0430938985305342,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:131"
+ },
+ "spread.tags a person.max": {
+  "text": "highest multiplier for tags a person across main and robustness columns (notopic)",
+  "value": 1.188247334858439,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:131"
+ },
+ "spread.tags a company.min": {
+  "text": "lowest multiplier for tags a company across main and robustness columns (poisson)",
+  "value": 1.214643700338722,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:132"
+ },
+ "spread.tags a company.max": {
+  "text": "highest multiplier for tags a company across main and robustness columns (notopic)",
+  "value": 1.3044513808521945,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/02_robust.txt:132"
+ }
+}

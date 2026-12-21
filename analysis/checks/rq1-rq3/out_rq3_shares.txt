@@ -1,0 +1,5 @@
+1-2 images    left, both: 97.8 [87.1, 108.5]       | left, alternative: 97.3 [88.1, 106.5]
+3+ images     left, both: 74.1 [69.5, 78.7]        | left, alternative: 78.9 [75.0, 82.8]
+video         left, both: 177.8 [121.6, 234.0]     | left, alternative: 170.5 [120.5, 220.5]
+PDF document  left, both: -77.9 [-215.6, 59.9]     | left, alternative: -23.2 [-119.2, 72.8]
+link card     left, both: 83.9 [76.3, 91.4]        | left, alternative: 96.5 [90.0, 102.9]

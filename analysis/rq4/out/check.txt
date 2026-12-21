@@ -1,0 +1,3 @@
+PASS: locked samples, nine solver convergence tests and exact known-parameter check 8.347037505629373e-10
+PASS: 2751 estimates, intervals and independently checked Holm decisions, paired identities, five sensitivity checks
+PASS: 88 ledger rows linked to output lines; 65 estimates cited; all five reversal flags present

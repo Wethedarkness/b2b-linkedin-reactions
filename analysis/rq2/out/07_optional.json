@@ -1,0 +1,110 @@
+{
+ "opt.people tagged: 1": {
+  "text": "people tagged: 1 vs no person tagged, main model",
+  "value": 1.0634252200218253,
+  "lo": 1.0366945491323745,
+  "hi": 1.0908451284179248,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:3"
+ },
+ "opt.people tagged: 2-4": {
+  "text": "people tagged: 2-4 vs no person tagged, main model",
+  "value": 1.1706824582422046,
+  "lo": 1.1399635506205814,
+  "hi": 1.2022291566163936,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:4"
+ },
+ "opt.step.people tagged: 2-4": {
+  "text": "people tagged: 2-4 vs the row below it in count",
+  "value": 1.1008601603582224,
+  "lo": 1.0692877894463844,
+  "hi": 1.1333647542083873,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:4"
+ },
+ "opt.people tagged: 5+": {
+  "text": "people tagged: 5+ vs no person tagged, main model",
+  "value": 1.4677324994009169,
+  "lo": 1.4142504141603585,
+  "hi": 1.523237093111714,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:5"
+ },
+ "opt.step.people tagged: 5+": {
+  "text": "people tagged: 5+ vs the row below it in count",
+  "value": 1.2537409175881364,
+  "lo": 1.2093814375255498,
+  "hi": 1.2997274802322527,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:5"
+ },
+ "opt.images: 1": {
+  "text": "images: 1 vs text only, main model",
+  "value": 1.2097675765174087,
+  "lo": 1.179879442747862,
+  "hi": 1.2404128219950346,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:9"
+ },
+ "opt.images: 2": {
+  "text": "images: 2 vs text only, main model",
+  "value": 1.3106082536353927,
+  "lo": 1.2616436873602073,
+  "hi": 1.361473141510517,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:10"
+ },
+ "opt.step.images: 2": {
+  "text": "images: 2 vs the row below it in count",
+  "value": 1.0833554139451125,
+  "lo": 1.049095346027712,
+  "hi": 1.1187343051021252,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:10"
+ },
+ "opt.images: 3-4": {
+  "text": "images: 3-4 vs text only, main model",
+  "value": 1.6676869582368312,
+  "lo": 1.6071557848864177,
+  "hi": 1.7304979497490147,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:11"
+ },
+ "opt.step.images: 3-4": {
+  "text": "images: 3-4 vs the row below it in count",
+  "value": 1.2724526597562362,
+  "lo": 1.225599464883842,
+  "hi": 1.321096995970193,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:11"
+ },
+ "opt.images: 5+": {
+  "text": "images: 5+ vs text only, main model",
+  "value": 1.888213436730347,
+  "lo": 1.8002883354283745,
+  "hi": 1.9804327520683849,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:12"
+ },
+ "opt.step.images: 5+": {
+  "text": "images: 5+ vs the row below it in count",
+  "value": 1.132234936181709,
+  "lo": 1.0853666340693748,
+  "hi": 1.1811271053210373,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/07_optional.txt:12"
+ }
+}

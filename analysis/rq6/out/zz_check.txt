@@ -1,0 +1,2 @@
+numbers.json entries 728 | section entries 82 | sources verified against out/ lines 727
+ALL CHECKS PASSED

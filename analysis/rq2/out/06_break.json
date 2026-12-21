@@ -1,0 +1,1271 @@
+{
+ "pq.cells": {
+  "text": "person-quarter cells in the person x quarter model",
+  "value": 10651,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/06_break.txt:2"
+ },
+ "pq.format: 1-2 images": {
+  "text": "person x calendar-quarter fixed effects; row format: 1-2 images",
+  "value": 1.2211518323916402,
+  "lo": 1.1922726285755187,
+  "hi": 1.2507305477062762,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 1.0253300059210795,
+  "source": "out/06_break.txt:4"
+ },
+ "pq.format: 3+ images": {
+  "text": "person x calendar-quarter fixed effects; row format: 3+ images",
+  "value": 1.7256008476405376,
+  "lo": 1.6636251886030804,
+  "hi": 1.7898853093695148,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9821533947422093,
+  "source": "out/06_break.txt:5"
+ },
+ "pq.format: video": {
+  "text": "person x calendar-quarter fixed effects; row format: video",
+  "value": 1.1664028657625776,
+  "lo": 1.1214684062025873,
+  "hi": 1.2131377377504002,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 1.038256390047575,
+  "source": "out/06_break.txt:6"
+ },
+ "pq.format: PDF document": {
+  "text": "person x calendar-quarter fixed effects; row format: PDF document",
+  "value": 1.009985622433988,
+  "lo": 0.9475755684290255,
+  "hi": 1.0765061822082793,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": -0.5686054832852505,
+  "source": "out/06_break.txt:7"
+ },
+ "pq.format: link card": {
+  "text": "person x calendar-quarter fixed effects; row format: link card",
+  "value": 0.6941308752298752,
+  "lo": 0.6724029629683862,
+  "hi": 0.7165608994647541,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9791686645529902,
+  "source": "out/06_break.txt:8"
+ },
+ "pq.topic: personal_story": {
+  "text": "person x calendar-quarter fixed effects; row topic: personal_story",
+  "value": 1.7615826419789282,
+  "lo": 1.7077765708422386,
+  "hi": 1.8170839543670765,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9023458623983447,
+  "source": "out/06_break.txt:9"
+ },
+ "pq.topic: celebratory": {
+  "text": "person x calendar-quarter fixed effects; row topic: celebratory",
+  "value": 2.0229214266557634,
+  "lo": 1.9412865481599446,
+  "hi": 2.1079892107127645,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9423696083115768,
+  "source": "out/06_break.txt:10"
+ },
+ "pq.topic: hiring": {
+  "text": "person x calendar-quarter fixed effects; row topic: hiring",
+  "value": 1.739875046111669,
+  "lo": 1.667811113325775,
+  "hi": 1.815052767004068,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9162782532594396,
+  "source": "out/06_break.txt:11"
+ },
+ "pq.topic: event": {
+  "text": "person x calendar-quarter fixed effects; row topic: event",
+  "value": 1.183568210058762,
+  "lo": 1.151894307240357,
+  "hi": 1.2161130574711663,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.8347375389693059,
+  "source": "out/06_break.txt:12"
+ },
+ "pq.topic: company_update": {
+  "text": "person x calendar-quarter fixed effects; row topic: company_update",
+  "value": 1.5692321312291364,
+  "lo": 1.5158206174618674,
+  "hi": 1.624525655156478,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.948355444212988,
+  "source": "out/06_break.txt:13"
+ },
+ "pq.topic: product_update": {
+  "text": "person x calendar-quarter fixed effects; row topic: product_update",
+  "value": 1.1366819137070057,
+  "lo": 1.1021539400338598,
+  "hi": 1.172291570185674,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9215285969301658,
+  "source": "out/06_break.txt:14"
+ },
+ "pq.topic: customer_highlight": {
+  "text": "person x calendar-quarter fixed effects; row topic: customer_highlight",
+  "value": 1.065430794904248,
+  "lo": 1.0273550278313288,
+  "hi": 1.1049177236485632,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.8372383271780655,
+  "source": "out/06_break.txt:15"
+ },
+ "pq.topic: meme": {
+  "text": "person x calendar-quarter fixed effects; row topic: meme",
+  "value": 1.2647774669200555,
+  "lo": 1.2072314544135854,
+  "hi": 1.3250665686189815,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9358591614857225,
+  "source": "out/06_break.txt:16"
+ },
+ "pq.length: 300-799": {
+  "text": "person x calendar-quarter fixed effects; row length: 300-799",
+  "value": 1.1718512221660928,
+  "lo": 1.1468877492987817,
+  "hi": 1.1973580568209703,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 1.020777608269541,
+  "source": "out/06_break.txt:17"
+ },
+ "pq.length: 800-1499": {
+  "text": "person x calendar-quarter fixed effects; row length: 800-1499",
+  "value": 1.2891640505655757,
+  "lo": 1.2569635713223783,
+  "hi": 1.3221894310924283,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 1.0231443817091355,
+  "source": "out/06_break.txt:18"
+ },
+ "pq.length: 1500+": {
+  "text": "person x calendar-quarter fixed effects; row length: 1500+",
+  "value": 1.358992530977012,
+  "lo": 1.3127285297416473,
+  "hi": 1.406886997127104,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 1.0095641571354799,
+  "source": "out/06_break.txt:19"
+ },
+ "pq.ends with ?": {
+  "text": "person x calendar-quarter fixed effects; row ends with ?",
+  "value": 0.8865247993812415,
+  "lo": 0.8567666379470577,
+  "hi": 0.9173165540165622,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.8570013481028452,
+  "source": "out/06_break.txt:20"
+ },
+ "pq.hashtags": {
+  "text": "person x calendar-quarter fixed effects; row hashtags",
+  "value": 0.9723552881204333,
+  "lo": 0.9512686474440216,
+  "hi": 0.9939093534472954,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.5913677593463315,
+  "source": "out/06_break.txt:21"
+ },
+ "pq.link in text": {
+  "text": "person x calendar-quarter fixed effects; row link in text",
+  "value": 0.8182802754671283,
+  "lo": 0.7975278517951554,
+  "hi": 0.8395726966919035,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.9261599357505188,
+  "source": "out/06_break.txt:22"
+ },
+ "pq.tags a person": {
+  "text": "person x calendar-quarter fixed effects; row tags a person",
+  "value": 1.1252451816207465,
+  "lo": 1.1019787701833825,
+  "hi": 1.1490028238475045,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.8493291622462373,
+  "source": "out/06_break.txt:23"
+ },
+ "pq.tags a company": {
+  "text": "person x calendar-quarter fixed effects; row tags a company",
+  "value": 1.2277231452920063,
+  "lo": 1.2020169463834205,
+  "hi": 1.2539790940725184,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "keep": 0.8890694051220782,
+  "source": "out/06_break.txt:24"
+ },
+ "pq.minkeep": {
+  "text": "person x quarter model: smallest share of a main-model log-multiplier that survives (hashtags), percent",
+  "value": 59,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/06_break.txt:25"
+ },
+ "pq.nlost": {
+  "text": "person x quarter model: main-significant non-timing rows whose interval now includes 1.00: none",
+  "value": 0,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/06_break.txt:25"
+ },
+ "placebo.N": {
+  "text": "posts that have a later post by the same person (the next-post placebo model)",
+  "value": 88641,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:28"
+ },
+ "placebo.format: 1-2 images": {
+  "text": "next-post placebo: the NEXT post's format: 1-2 images in the model of this post's reactions",
+  "value": 1.0010217399810255,
+  "lo": 0.981827303993809,
+  "hi": 1.0205914215652716,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.0052007899143689095,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:30"
+ },
+ "placebo.own.format: 1-2 images": {
+  "text": "own-post row format: 1-2 images in the placebo model",
+  "value": 1.2169628869627482,
+  "lo": 1.1874699760350529,
+  "hi": 1.2471883063433256,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:30"
+ },
+ "placebo.format: 3+ images": {
+  "text": "next-post placebo: the NEXT post's format: 3+ images in the model of this post's reactions",
+  "value": 1.0395342722862693,
+  "lo": 1.0106522033697412,
+  "hi": 1.06924172297322,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.06905857767414496,
+  "holmLog10p": -0.979083472038587,
+  "source": "out/06_break.txt:31"
+ },
+ "placebo.own.format: 3+ images": {
+  "text": "own-post row format: 3+ images in the placebo model",
+  "value": 1.7532092449571872,
+  "lo": 1.6911502097950328,
+  "hi": 1.8175456200167388,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:31"
+ },
+ "placebo.format: video": {
+  "text": "next-post placebo: the NEXT post's format: video in the model of this post's reactions",
+  "value": 1.0128581551097378,
+  "lo": 0.9868792121191047,
+  "hi": 1.039520976604065,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.08600438473842958,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:32"
+ },
+ "placebo.own.format: video": {
+  "text": "own-post row format: video in the placebo model",
+  "value": 1.160154035108073,
+  "lo": 1.1148997428616843,
+  "hi": 1.2072452198462162,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:32"
+ },
+ "placebo.format: PDF document": {
+  "text": "next-post placebo: the NEXT post's format: PDF document in the model of this post's reactions",
+  "value": 0.9754678070780752,
+  "lo": 0.9281382524729256,
+  "hi": 1.025210888690816,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 2.2964207492514315,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:33"
+ },
+ "placebo.own.format: PDF document": {
+  "text": "own-post row format: PDF document in the placebo model",
+  "value": 0.9892422679222294,
+  "lo": 0.9285048045314738,
+  "hi": 1.0539528281038033,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:33"
+ },
+ "placebo.format: link card": {
+  "text": "next-post placebo: the NEXT post's format: link card in the model of this post's reactions",
+  "value": 1.0213350489282071,
+  "lo": 0.9977162937001308,
+  "hi": 1.0455129266263148,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": -0.056558915257813244,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:34"
+ },
+ "placebo.own.format: link card": {
+  "text": "own-post row format: link card in the placebo model",
+  "value": 0.6884927490502031,
+  "lo": 0.6662091856113547,
+  "hi": 0.7115216597617366,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:34"
+ },
+ "placebo.topic: personal_story": {
+  "text": "next-post placebo: the NEXT post's topic: personal_story in the model of this post's reactions",
+  "value": 1.0337879722255365,
+  "lo": 1.0146029519959123,
+  "hi": 1.0533357599796263,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.05390484815857389,
+  "holmLog10p": -2.0643078582867034,
+  "source": "out/06_break.txt:35"
+ },
+ "placebo.own.topic: personal_story": {
+  "text": "own-post row topic: personal_story in the placebo model",
+  "value": 1.852342455458142,
+  "lo": 1.7941699654507244,
+  "hi": 1.9124010759096242,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:35"
+ },
+ "placebo.topic: celebratory": {
+  "text": "next-post placebo: the NEXT post's topic: celebratory in the model of this post's reactions",
+  "value": 1.0642593377517118,
+  "lo": 1.034797247060001,
+  "hi": 1.0945602543973882,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.08498959646067798,
+  "holmLog10p": -3.561248539744313,
+  "source": "out/06_break.txt:36"
+ },
+ "placebo.own.topic: celebratory": {
+  "text": "own-post row topic: celebratory in the placebo model",
+  "value": 2.080867719585126,
+  "lo": 1.994987195833465,
+  "hi": 2.170445241681069,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:36"
+ },
+ "placebo.topic: hiring": {
+  "text": "next-post placebo: the NEXT post's topic: hiring in the model of this post's reactions",
+  "value": 1.0604057378589202,
+  "lo": 1.0293876330448666,
+  "hi": 1.0923584981859895,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.09820671109025202,
+  "holmLog10p": -2.7119475007088076,
+  "source": "out/06_break.txt:37"
+ },
+ "placebo.own.topic: hiring": {
+  "text": "own-post row topic: hiring in the placebo model",
+  "value": 1.8170713434862547,
+  "lo": 1.7373875362650784,
+  "hi": 1.9004097810076526,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:37"
+ },
+ "placebo.topic: event": {
+  "text": "next-post placebo: the NEXT post's topic: event in the model of this post's reactions",
+  "value": 1.0669485232170897,
+  "lo": 1.0465840291264716,
+  "hi": 1.0877092708411322,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.33669194617229214,
+  "holmLog10p": -9.036977067126042,
+  "source": "out/06_break.txt:38"
+ },
+ "placebo.own.topic: event": {
+  "text": "own-post row topic: event in the placebo model",
+  "value": 1.2122387961201326,
+  "lo": 1.1780824059249262,
+  "hi": 1.2473854896975982,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:38"
+ },
+ "placebo.topic: company_update": {
+  "text": "next-post placebo: the NEXT post's topic: company_update in the model of this post's reactions",
+  "value": 1.0586464939938038,
+  "lo": 1.0286617736974237,
+  "hi": 1.0895052464300392,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.12140464397341218,
+  "holmLog10p": -2.7160374204336883,
+  "source": "out/06_break.txt:39"
+ },
+ "placebo.own.topic: company_update": {
+  "text": "own-post row topic: company_update in the placebo model",
+  "value": 1.5990853241407463,
+  "lo": 1.5392065416456235,
+  "hi": 1.6612935331917522,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:39"
+ },
+ "placebo.topic: product_update": {
+  "text": "next-post placebo: the NEXT post's topic: product_update in the model of this post's reactions",
+  "value": 1.0189326232995852,
+  "lo": 0.9976836960427168,
+  "hi": 1.0406341157445578,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.14075516825187967,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:40"
+ },
+ "placebo.own.topic: product_update": {
+  "text": "own-post row topic: product_update in the placebo model",
+  "value": 1.1425356409492282,
+  "lo": 1.1059718714978957,
+  "hi": 1.1803082198386161,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:40"
+ },
+ "placebo.topic: customer_highlight": {
+  "text": "next-post placebo: the NEXT post's topic: customer_highlight in the model of this post's reactions",
+  "value": 1.0183313119830413,
+  "lo": 0.9860525770632663,
+  "hi": 1.0516667012357162,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.2613599586157177,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:41"
+ },
+ "placebo.own.topic: customer_highlight": {
+  "text": "own-post row topic: customer_highlight in the placebo model",
+  "value": 1.0719753500937763,
+  "lo": 1.0319039306064728,
+  "hi": 1.1136028433706076,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:41"
+ },
+ "placebo.topic: meme": {
+  "text": "next-post placebo: the NEXT post's topic: meme in the model of this post's reactions",
+  "value": 1.0131403310199538,
+  "lo": 0.9746942016739881,
+  "hi": 1.0531029409801964,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.05128658293024704,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:42"
+ },
+ "placebo.own.topic: meme": {
+  "text": "own-post row topic: meme in the placebo model",
+  "value": 1.289874658488173,
+  "lo": 1.227749764818348,
+  "hi": 1.355143110009999,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:42"
+ },
+ "placebo.length: 300-799": {
+  "text": "next-post placebo: the NEXT post's length: 300-799 in the model of this post's reactions",
+  "value": 1.0119102259620671,
+  "lo": 0.9951592461648586,
+  "hi": 1.0289431659834787,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.07609016526256404,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:43"
+ },
+ "placebo.own.length: 300-799": {
+  "text": "own-post row length: 300-799 in the placebo model",
+  "value": 1.1683622622986873,
+  "lo": 1.1423536665968084,
+  "hi": 1.1949630100373332,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:43"
+ },
+ "placebo.length: 800-1499": {
+  "text": "next-post placebo: the NEXT post's length: 800-1499 in the model of this post's reactions",
+  "value": 1.0117714148130499,
+  "lo": 0.9917878730576795,
+  "hi": 1.0321576051104495,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.04706048928773947,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:44"
+ },
+ "placebo.own.length: 800-1499": {
+  "text": "own-post row length: 800-1499 in the placebo model",
+  "value": 1.282322579832298,
+  "lo": 1.2483820643203933,
+  "hi": 1.3171858565934527,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:44"
+ },
+ "placebo.length: 1500+": {
+  "text": "next-post placebo: the NEXT post's length: 1500+ in the model of this post's reactions",
+  "value": 1.0309708839445755,
+  "lo": 1.005385797046251,
+  "hi": 1.0572070608757191,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.09955992543451607,
+  "holmLog10p": -0.6142612922674962,
+  "source": "out/06_break.txt:45"
+ },
+ "placebo.own.length: 1500+": {
+  "text": "own-post row length: 1500+ in the placebo model",
+  "value": 1.3584683384274874,
+  "lo": 1.3104732256971061,
+  "hi": 1.408221236666822,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:45"
+ },
+ "placebo.ends with ?": {
+  "text": "next-post placebo: the NEXT post's ends with ? in the model of this post's reactions",
+  "value": 1.0029523467030477,
+  "lo": 0.974081253102891,
+  "hi": 1.032679159518633,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": -0.02124627127415681,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:46"
+ },
+ "placebo.own.ends with ?": {
+  "text": "own-post row ends with ? in the placebo model",
+  "value": 0.8704424601931962,
+  "lo": 0.8387017949160704,
+  "hi": 0.9033843507906222,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:46"
+ },
+ "placebo.hashtags": {
+  "text": "next-post placebo: the NEXT post's hashtags in the model of this post's reactions",
+  "value": 0.9869954798772175,
+  "lo": 0.9678702021473566,
+  "hi": 1.0064986763067476,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.29448872319869984,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:47"
+ },
+ "placebo.own.hashtags": {
+  "text": "own-post row hashtags in the placebo model",
+  "value": 0.9565240893953899,
+  "lo": 0.9346002430075606,
+  "hi": 0.9789622252283946,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:47"
+ },
+ "placebo.link in text": {
+  "text": "next-post placebo: the NEXT post's link in text in the model of this post's reactions",
+  "value": 0.9942152153168441,
+  "lo": 0.9735525751436774,
+  "hi": 1.0153163985228435,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.027061991193401778,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:48"
+ },
+ "placebo.own.link in text": {
+  "text": "own-post row link in text in the placebo model",
+  "value": 0.8070407059778991,
+  "lo": 0.7850449458961578,
+  "hi": 0.8296527536545134,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:48"
+ },
+ "placebo.tags a person": {
+  "text": "next-post placebo: the NEXT post's tags a person in the model of this post's reactions",
+  "value": 1.0112905665147736,
+  "lo": 0.9962453125313631,
+  "hi": 1.0265630332785887,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.08193219187956458,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:49"
+ },
+ "placebo.own.tags a person": {
+  "text": "own-post row tags a person in the placebo model",
+  "value": 1.146864451289148,
+  "lo": 1.1224993961818353,
+  "hi": 1.1717583760888644,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:49"
+ },
+ "placebo.tags a company": {
+  "text": "next-post placebo: the NEXT post's tags a company in the model of this post's reactions",
+  "value": 1.0218724216969386,
+  "lo": 1.0067162127753175,
+  "hi": 1.0372568087942569,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "share": 0.09509186672468393,
+  "holmLog10p": -1.1388428303528075,
+  "source": "out/06_break.txt:50"
+ },
+ "placebo.own.tags a company": {
+  "text": "own-post row tags a company in the placebo model",
+  "value": 1.2555003793583086,
+  "lo": 1.2280784178952338,
+  "hi": 1.2835346502305587,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:50"
+ },
+ "placebo.nsig": {
+  "text": "next-post placebo rows whose 95% interval excludes 1.00",
+  "value": 8,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:51"
+ },
+ "placebo.nholm": {
+  "text": "next-post placebo rows passing Holm: topic: personal_story, topic: celebratory, topic: hiring, topic: event, topic: company_update",
+  "value": 5,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:51"
+ },
+ "placebo.nrows": {
+  "text": "next-post placebo rows",
+  "value": 21,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:51"
+ },
+ "placebo.max": {
+  "text": "largest next-post placebo row (topic: event)",
+  "value": 1.0669485232170897,
+  "lo": 1.0465840291264716,
+  "hi": 1.0877092708411322,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:51"
+ },
+ "placebo.pq.format: 1-2 images": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's format: 1-2 images",
+  "value": 0.9979580413177924,
+  "lo": 0.9796445297503689,
+  "hi": 1.0166139063570572,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:54"
+ },
+ "placebo.pq.format: 3+ images": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's format: 3+ images",
+  "value": 1.0224899634312943,
+  "lo": 0.9941294395901612,
+  "hi": 1.0516595562734172,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:55"
+ },
+ "placebo.pq.format: video": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's format: video",
+  "value": 1.0089977714198934,
+  "lo": 0.9845585464614718,
+  "hi": 1.0340436395471901,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:56"
+ },
+ "placebo.pq.format: PDF document": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's format: PDF document",
+  "value": 0.9952701548389881,
+  "lo": 0.946374506538713,
+  "hi": 1.0466920592949243,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:57"
+ },
+ "placebo.pq.format: link card": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's format: link card",
+  "value": 1.02207355957115,
+  "lo": 0.9994868057019655,
+  "hi": 1.0451707368370589,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": -0.02529382961797566,
+  "source": "out/06_break.txt:58"
+ },
+ "placebo.pq.topic: personal_story": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: personal_story",
+  "value": 1.0101335814862522,
+  "lo": 0.9916219671042654,
+  "hi": 1.0289907709748776,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:59"
+ },
+ "placebo.pq.topic: celebratory": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: celebratory",
+  "value": 1.0341009002998387,
+  "lo": 1.0061777372570007,
+  "hi": 1.0627989791507353,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": -0.531172641366408,
+  "source": "out/06_break.txt:60"
+ },
+ "placebo.pq.topic: hiring": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: hiring",
+  "value": 1.0171397208605688,
+  "lo": 0.9890267317162288,
+  "hi": 1.04605181900094,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:61"
+ },
+ "placebo.pq.topic: event": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: event",
+  "value": 1.0409383648279076,
+  "lo": 1.0223022697509916,
+  "hi": 1.0599141872535658,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": -3.5499332968624486,
+  "source": "out/06_break.txt:62"
+ },
+ "placebo.pq.topic: company_update": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: company_update",
+  "value": 1.0382655771632958,
+  "lo": 1.0117862810733562,
+  "hi": 1.0654378586539417,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": -1.0791764969256414,
+  "source": "out/06_break.txt:63"
+ },
+ "placebo.pq.topic: product_update": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: product_update",
+  "value": 1.0154373636759555,
+  "lo": 0.9954267288144348,
+  "hi": 1.0358502637127722,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:64"
+ },
+ "placebo.pq.topic: customer_highlight": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: customer_highlight",
+  "value": 1.0099740285068248,
+  "lo": 0.9790776795829549,
+  "hi": 1.0418453607203066,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:65"
+ },
+ "placebo.pq.topic: meme": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's topic: meme",
+  "value": 1.0005961463881041,
+  "lo": 0.9657098398857377,
+  "hi": 1.0367427221050007,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:66"
+ },
+ "placebo.pq.length: 300-799": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's length: 300-799",
+  "value": 1.0121919181628027,
+  "lo": 0.9959354375781035,
+  "hi": 1.0287137504470492,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:67"
+ },
+ "placebo.pq.length: 800-1499": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's length: 800-1499",
+  "value": 1.017447396236488,
+  "lo": 0.9986082932171124,
+  "hi": 1.0366419056799694,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:68"
+ },
+ "placebo.pq.length: 1500+": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's length: 1500+",
+  "value": 1.0388036260002464,
+  "lo": 1.014151780574593,
+  "hi": 1.0640547046911082,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": -1.4222367459383345,
+  "source": "out/06_break.txt:69"
+ },
+ "placebo.pq.ends with ?": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's ends with ?",
+  "value": 1.0145445716668786,
+  "lo": 0.9873811489610465,
+  "hi": 1.0424552757380399,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:70"
+ },
+ "placebo.pq.hashtags": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's hashtags",
+  "value": 0.9931753102561585,
+  "lo": 0.9752450013889705,
+  "hi": 1.0114352757487224,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:71"
+ },
+ "placebo.pq.link in text": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's link in text",
+  "value": 1.0057651589853602,
+  "lo": 0.9870038972493664,
+  "hi": 1.024883040328336,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:72"
+ },
+ "placebo.pq.tags a person": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's tags a person",
+  "value": 0.9968726600780159,
+  "lo": 0.982457212859493,
+  "hi": 1.011499622989833,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:73"
+ },
+ "placebo.pq.tags a company": {
+  "text": "next-post placebo with person x calendar-quarter fixed effects: the NEXT post's tags a company",
+  "value": 1.009762081086782,
+  "lo": 0.9958299028539711,
+  "hi": 1.0238891777386465,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "holmLog10p": 0,
+  "source": "out/06_break.txt:74"
+ },
+ "placebo.pq.nsig": {
+  "text": "next-post placebo rows with person x quarter effects whose interval excludes 1.00",
+  "value": 4,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:75"
+ },
+ "placebo.pq.nholm": {
+  "text": "next-post placebo rows with person x quarter effects passing Holm: next: topic: event, next: length: 1500+",
+  "value": 2,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:75"
+ },
+ "placebo.pq.max": {
+  "text": "largest next-post placebo row with person x quarter effects (next: topic: event)",
+  "value": 1.0409383648279076,
+  "lo": 1.0223022697509916,
+  "hi": 1.0599141872535658,
+  "n_posts": 88641,
+  "n_people": 2303,
+  "source": "out/06_break.txt:75"
+ },
+ "cc.format: 1-2 images": {
+  "text": "main model with intervals clustered by company; row format: 1-2 images",
+  "value": 1.215139353664767,
+  "lo": 1.183733074535016,
+  "hi": 1.2473788902154639,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:80"
+ },
+ "cc.format: 3+ images": {
+  "text": "main model with intervals clustered by company; row format: 3+ images",
+  "value": 1.7427928251535578,
+  "lo": 1.6793286257642441,
+  "hi": 1.8086554262269336,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:81"
+ },
+ "cc.format: video": {
+  "text": "main model with intervals clustered by company; row format: video",
+  "value": 1.1598061948462501,
+  "lo": 1.1084208562259232,
+  "hi": 1.2135737089825773,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:82"
+ },
+ "cc.format: PDF document": {
+  "text": "main model with intervals clustered by company; row format: PDF document",
+  "value": 0.9826772953097017,
+  "lo": 0.9200584431624312,
+  "hi": 1.0495579643810842,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:83"
+ },
+ "cc.format: link card": {
+  "text": "main model with intervals clustered by company; row format: link card",
+  "value": 0.6887602972705928,
+  "lo": 0.6611757430240137,
+  "hi": 0.7174956917302481,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:84"
+ },
+ "cc.topic: personal_story": {
+  "text": "main model with intervals clustered by company; row topic: personal_story",
+  "value": 1.8729029145999045,
+  "lo": 1.7737867931861622,
+  "hi": 1.9775574725167495,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:85"
+ },
+ "cc.topic: celebratory": {
+  "text": "main model with intervals clustered by company; row topic: celebratory",
+  "value": 2.1119862629713033,
+  "lo": 2.0055723290234377,
+  "hi": 2.224046428258916,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:86"
+ },
+ "cc.topic: hiring": {
+  "text": "main model with intervals clustered by company; row topic: hiring",
+  "value": 1.8301831923483438,
+  "lo": 1.7268163443343476,
+  "hi": 1.9397375572360394,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:87"
+ },
+ "cc.topic: event": {
+  "text": "main model with intervals clustered by company; row topic: event",
+  "value": 1.2237260302032476,
+  "lo": 1.1799293599377605,
+  "hi": 1.2691483472163032,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:88"
+ },
+ "cc.topic: company_update": {
+  "text": "main model with intervals clustered by company; row topic: company_update",
+  "value": 1.6082135684251424,
+  "lo": 1.5402512573690763,
+  "hi": 1.6791746601684396,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:89"
+ },
+ "cc.topic: product_update": {
+  "text": "main model with intervals clustered by company; row topic: product_update",
+  "value": 1.1491502137030276,
+  "lo": 1.1053151128422316,
+  "hi": 1.1947237473828007,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:90"
+ },
+ "cc.topic: customer_highlight": {
+  "text": "main model with intervals clustered by company; row topic: customer_highlight",
+  "value": 1.0786392924274235,
+  "lo": 1.0342598689182545,
+  "hi": 1.1249230083588309,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:91"
+ },
+ "cc.topic: meme": {
+  "text": "main model with intervals clustered by company; row topic: meme",
+  "value": 1.2853039613022088,
+  "lo": 1.2218993857573213,
+  "hi": 1.3519986115020857,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:92"
+ },
+ "cc.length: 300-799": {
+  "text": "main model with intervals clustered by company; row length: 300-799",
+  "value": 1.1680746521608139,
+  "lo": 1.1391973427109976,
+  "hi": 1.197683967356953,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:93"
+ },
+ "cc.length: 800-1499": {
+  "text": "main model with intervals clustered by company; row length: 800-1499",
+  "value": 1.2817783236749647,
+  "lo": 1.245635595253992,
+  "hi": 1.3189697511076623,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:94"
+ },
+ "cc.length: 1500+": {
+  "text": "main model with intervals clustered by company; row length: 1500+",
+  "value": 1.355049097231396,
+  "lo": 1.3026251984165806,
+  "hi": 1.4095827857004317,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:95"
+ },
+ "cc.ends with ?": {
+  "text": "main model with intervals clustered by company; row ends with ?",
+  "value": 0.8688856542509132,
+  "lo": 0.8352444989479133,
+  "hi": 0.9038817748743027,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:96"
+ },
+ "cc.hashtags": {
+  "text": "main model with intervals clustered by company; row hashtags",
+  "value": 0.9537006996390341,
+  "lo": 0.9249740601051442,
+  "hi": 0.9833194937256865,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:97"
+ },
+ "cc.link in text": {
+  "text": "main model with intervals clustered by company; row link in text",
+  "value": 0.8053005887404192,
+  "lo": 0.7748614973181096,
+  "hi": 0.8369354271314744,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:98"
+ },
+ "cc.tags a person": {
+  "text": "main model with intervals clustered by company; row tags a person",
+  "value": 1.1490486030053424,
+  "lo": 1.121462886510594,
+  "hi": 1.1773128722758281,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:99"
+ },
+ "cc.tags a company": {
+  "text": "main model with intervals clustered by company; row tags a company",
+  "value": 1.2595564797730232,
+  "lo": 1.2298154615270698,
+  "hi": 1.2900167345174411,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:100"
+ },
+ "cc.day: Mon": {
+  "text": "main model with intervals clustered by company; row day: Mon",
+  "value": 0.9806265567151702,
+  "lo": 0.964181796235305,
+  "hi": 0.9973517934997075,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:101"
+ },
+ "cc.day: Wed": {
+  "text": "main model with intervals clustered by company; row day: Wed",
+  "value": 0.991691958634343,
+  "lo": 0.9767412095909086,
+  "hi": 1.006871555293466,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:102"
+ },
+ "cc.day: Thu": {
+  "text": "main model with intervals clustered by company; row day: Thu",
+  "value": 0.9649146473276611,
+  "lo": 0.9509355581277082,
+  "hi": 0.9790992340854558,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:103"
+ },
+ "cc.day: Fri": {
+  "text": "main model with intervals clustered by company; row day: Fri",
+  "value": 0.9555262599918267,
+  "lo": 0.9390930449872051,
+  "hi": 0.9722470402774709,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": true,
+  "source": "out/06_break.txt:104"
+ },
+ "cc.day: Sat": {
+  "text": "main model with intervals clustered by company; row day: Sat",
+  "value": 0.9767903166714704,
+  "lo": 0.9417426299451175,
+  "hi": 1.0131423304037488,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:105"
+ },
+ "cc.day: Sun": {
+  "text": "main model with intervals clustered by company; row day: Sun",
+  "value": 1.009584399659503,
+  "lo": 0.9791273322231177,
+  "hi": 1.0409888749827854,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:106"
+ },
+ "cc.hour: 0-5": {
+  "text": "main model with intervals clustered by company; row hour: 0-5",
+  "value": 1.0145998751374619,
+  "lo": 0.9908833416393238,
+  "hi": 1.0388840576589833,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:107"
+ },
+ "cc.hour: 6-8": {
+  "text": "main model with intervals clustered by company; row hour: 6-8",
+  "value": 1.0085418081337747,
+  "lo": 0.9813566229262253,
+  "hi": 1.036480067481248,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:108"
+ },
+ "cc.hour: 12-14": {
+  "text": "main model with intervals clustered by company; row hour: 12-14",
+  "value": 1.004777094726742,
+  "lo": 0.9868806913571287,
+  "hi": 1.0229980370769765,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:109"
+ },
+ "cc.hour: 15-17": {
+  "text": "main model with intervals clustered by company; row hour: 15-17",
+  "value": 0.9927801966607709,
+  "lo": 0.9731175776202162,
+  "hi": 1.0128401146469261,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:110"
+ },
+ "cc.hour: 18-23": {
+  "text": "main model with intervals clustered by company; row hour: 18-23",
+  "value": 1.008216863357338,
+  "lo": 0.9818952063372148,
+  "hi": 1.035244124828744,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "pass": false,
+  "source": "out/06_break.txt:111"
+ },
+ "cc.npass": {
+  "text": "rows passing Holm when intervals are clustered by company; verdict changes vs person clusters: none",
+  "value": 22,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/06_break.txt:112"
+ },
+ "cc.nchanged": {
+  "text": "rows whose Holm verdict differs between company and person clustering: none",
+  "value": 0,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/06_break.txt:112"
+ },
+ "cc.maxwiden": {
+  "text": "largest ratio of company-clustered to person-clustered standard error (topic: personal_story)",
+  "value": 1.7,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/06_break.txt:112"
+ },
+ "cc.companies": {
+  "text": "companies used as clusters",
+  "value": 587,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/06_break.txt:112"
+ }
+}

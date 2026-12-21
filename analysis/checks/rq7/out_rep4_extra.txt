@@ -1,0 +1,25 @@
+== SAMPLE
+all own posts 229559 people 24978 companies 748
+originals (rep=false) 179407 people 21258 companies 744
+locked sample 90944 people 2303 companies 587
+rows whose pid maps to >1 cid: 159
+duplicate ids in file: 0
+== SANITY standard model (reference: img12 1.22 [1.19,1.25]; img3 1.74 [1.68,1.80]; link 0.69 [0.67,0.71]; q 0.87 [0.84,0.90]; linkText 0.81 [0.78,0.83])
+  fmt:img12 1.215 [1.185, 1.246] p=2.57e-53
+  fmt:img3 1.740 [1.679, 1.804] p=5.58e-200
+  fmt:video 1.159 [1.114, 1.207] p=4.11e-13
+  fmt:pdf 0.984 [0.923, 1.049] p=6.20e-1
+  fmt:link 0.689 [0.666, 0.712] p=5.59e-107
+  q 0.869 [0.837, 0.902] p=1.06e-13
+  hash 0.954 [0.931, 0.977] p=9.31e-5
+  linkText 0.805 [0.783, 0.829] p=4.86e-51
+  tagP 1.149 [1.124, 1.173] p=1.30e-37
+  tagC 1.259 [1.232, 1.287] p=7.42e-94
+== FOCAL: timing set 88868 people 2303 companies 586 | weekly set (first/last observed week dropped) 86143 people 2274 companies 585
+shares: own original <24h 36.0% | teammate original <24h 58.6% | own quote 7.4% | teammate quote 31.7% | posts with own original at exactly 24h+-0s..., i.e. <=24h but not <24h: 187
+matched cells N 26236 people 1782 own24 0.964957 [0.935636, 0.995197] p=2.346e-2 | tm24 1.008394 [0.970548, 1.047715] p=6.685e-1
+batch pairs (consecutive own originals <10 min apart): 6322 (paper 6,322) | people 1139 (paper 1,139 of 24,978) | top-20 share 42.5% (paper 42.5%)
+share of focal posts with nearest own original <10 min: 3.0% (paper 3.0%)
+dropping those: N 86181 (paper 86,181) own24 0.881528 [0.868143, 0.895120] p=1.144e-58 (paper 0.882 [0.868, 0.895]) | tm24 1.012458 [0.993199, 1.032090] p=2.064e-1 (paper 1.012 [0.993, 1.032])
+age 30+: N 79678 (paper 79,678) own24 0.880133 [0.866565, 0.893913] p=2.352e-58 (paper 0.880 [0.867, 0.894]) | tm24 1.009211 [0.989946, 1.028852] p=3.511e-1 (paper 1.009 [0.990, 1.029])
+comments outcome: own24 0.930778 [0.908598, 0.953500] p=5.573e-9 (paper 0.931 [0.909, 0.953]) | tm24 1.028028 [1.006598, 1.049915] p=1.012e-2 (paper 1.028 [1.007, 1.050])

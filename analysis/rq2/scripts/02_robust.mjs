@@ -1,0 +1,64 @@
+// RQ2 B. Robustness columns for the main table (same rows), flags for direction / significance changes.
+import {loadBench,fe,traits,L1,holm,pNorm} from '../../lib.mjs';
+import {mkOut,pfmt,people} from './_out.mjs';
+import {poissonFE} from './_poisson.mjs';
+const o=mkOut('02_robust');
+const min2=rows=>{const c=new Map();for(const r of rows)c.set(r.pid,(c.get(r.pid)||0)+1);return rows.filter(r=>c.get(r.pid)>=2)};
+const run=(rows,feats)=>{const m=fe(rows,feats,[['reactions',L1]]);return {N:m.N,G:m.G,c:m.res.reactions.coef}};
+
+// percentile rank of reactions within the person's own posts (mid-rank for ties), 0-100
+function withRank(rows){const by=new Map();for(const r of rows){let a=by.get(r.pid);if(!a){a=[];by.set(r.pid,a)}a.push(r)}const out=[];for(const a of by.values()){const s=[...a].sort((x,y)=>x.r-y.r);let i=0;while(i<s.length){let j=i;while(j+1<s.length&&s[j+1].r===s[i].r)j++;const pr=100*((i+j)/2+0.5)/s.length;for(let k=i;k<=j;k++)out.push({...s[k],prank:pr});i=j+1}}return out}
+
+const B=loadBench();const F=traits({time:true});const cols=[];const t0=Date.now();
+cols.push({key:'main',label:'main',desc:'locked sample, standard model with timing',...run(B,F)});
+cols.push({key:'notopic',label:'no topic',desc:'no topic controls',...run(B,traits({time:true,topic:false}))});
+cols.push({key:'half0',label:'half 0',desc:'company half 0',...run(B.filter(r=>r.half===0),F)});
+cols.push({key:'half1',label:'half 1',desc:'company half 1',...run(B.filter(r=>r.half===1),F)});
+cols.push({key:'y2025',label:'2025',desc:'posts from 2025 only (people with 2+ posts that year)',...run(min2(B.filter(r=>r.yr===2025)),F)});
+cols.push({key:'y2026',label:'2026',desc:'posts from 2026 only (people with 2+ posts that year)',...run(min2(B.filter(r=>r.yr===2026)),F)});
+cols.push({key:'p30',label:'30+ posts',desc:'people with 30+ posts, loadBench({minPosts:30})',...run(loadBench({minPosts:30}),F)});
+cols.push({key:'age30',label:'age 30+',desc:'reactions read 30+ days after posting, loadBench({minAge:30})',...run(loadBench({minAge:30}),F)});
+const Q=loadBench({quotes:true});const FQ=traits({time:true,quote:true});const mq=run(Q,FQ);cols.push({key:'quotes',label:'quotes kept',desc:'quote reposts kept as their own format, loadBench({quotes:true})',...mq});
+const P=poissonFE(B,F);cols.push({key:'poisson',label:'Poisson',desc:'Poisson with person fixed effects on raw reaction counts, calendar-month dummies',...P});
+const BR=withRank(B);const mr=fe(BR,F,[['prank',r=>r.prank]]);const cr={};for(const n of mr.names){const x=mr.res.prank.coef[n];cr[n]={...x,isRank:true,lo:x.b-1.96*x.se,hi:x.b+1.96*x.se}}cols.push({key:'rank',label:'rank',desc:'OLS on the percentile rank (0-100) of reactions within the person; entries are percentile points, not multipliers',N:mr.N,G:mr.G,c:cr,isRank:true});
+
+o.p('== B. ROBUSTNESS COLUMNS (same rows as the main table). Multiplier [95% interval], clustered by person. Rank column = percentile points [95% interval].');
+for(const c of cols){const ln=o.p(`column ${c.key.padEnd(8)} ${c.desc}: N ${c.N} posts, ${c.G} people`);o.num(`col.${c.key}.N`,{text:`posts in robustness column: ${c.desc}`,value:c.N,n_posts:c.N,n_people:c.G},ln);o.num(`col.${c.key}.G`,{text:`people in robustness column: ${c.desc}`,value:c.G,n_posts:c.N,n_people:c.G},ln)}
+o.p('');{const l=o.p(`Poisson: converged ${P.conv} after ${P.it} Newton steps; logL ${P.ll.toFixed(2)}; people dropped for zero total reactions: posts ${P.dropped}`);o.num('poisson.steps',{text:'Newton steps until the Poisson model converged (max coefficient change below 1e-8)',value:P.it,n_posts:P.N,n_people:P.G},l);o.num('poisson.dropped',{text:'posts dropped from the Poisson model because the person has zero reactions in total',value:P.dropped,n_posts:P.N,n_people:P.G},l)}for(const l of P.log)o.p(l);
+if(!P.conv)o.p('POISSON DID NOT CONVERGE: use the rank column as the fallback');
+const main=cols[0];const names=Object.keys(main.c);const items=names.map(n=>({name:n,log10p:main.c[n].log10p}));holm(items);const pass=Object.fromEntries(items.map(i=>[i.name,i.adjLog10p<Math.log10(0.05)]));
+const cell=(c,n)=>{const x=c.c[n];if(!x)return '-';return c.isRank?`${x.b>=0?'+':''}${x.b.toFixed(1)} [${x.lo.toFixed(1)},${x.hi.toFixed(1)}]`:`${x.mult.toFixed(2)} [${x.lo.toFixed(2)},${x.hi.toFixed(2)}]`};
+o.p('');o.p(`${'row'.padEnd(27)}${'Holm'.padEnd(5)}`+cols.map(c=>c.label.padEnd(19)).join(''));
+const flags=[];
+for(const n of names){const ln=o.p(`${n.padEnd(27)}${(pass[n]?'yes':'NO').padEnd(5)}`+cols.map(c=>cell(c,n).padEnd(19)).join(''));
+ for(const c of cols){const x=c.c[n];if(!x)continue;
+  o.num(`rob.${c.key}.${n}`,{text:`${c.desc}; row ${n}${c.isRank?' (percentile points)':' (multiplier)'}`,value:(c.isRank?x.b:x.mult),lo:x.lo,hi:x.hi,n_posts:c.N,n_people:c.G,sig:c.isRank?(x.lo>0||x.hi<0):(x.lo>1||x.hi<1)},ln);
+  if(c.key==='main')continue;const sig=c.isRank?(x.lo>0||x.hi<0):(x.lo>1||x.hi<1);const opp=Math.sign(x.b)!==Math.sign(main.c[n].b);
+  if(opp)flags.push({n,col:c.key,type:sig?'DIR*':'DIR',cell:cell(c,n)});else if(pass[n]&&!sig)flags.push({n,col:c.key,type:'LOST',cell:cell(c,n)});else if(!pass[n]&&sig)flags.push({n,col:c.key,type:'GAIN',cell:cell(c,n)})}}
+o.p('');o.p('== QUOTE REPOSTS as their own format (column "quotes kept")');
+{const x=mq.c['format: quote repost'];const nq=Q.filter(r=>r.fmt==='quote repost');const yes=new Set(nq.map(r=>r.pid)),no=new Set(Q.filter(r=>r.fmt!=='quote repost').map(r=>r.pid));let both=0;for(const p of yes)if(no.has(p))both++;
+ const ln=o.p(`format: quote repost   ${x.mult.toFixed(3)} [${x.lo.toFixed(3)}, ${x.hi.toFixed(3)}]  z ${x.z.toFixed(1)}  log10p ${x.log10p.toFixed(1)} | quote reposts ${nq.length} of ${Q.length} posts (${(100*nq.length/Q.length).toFixed(1)}%) | people with quote reposts and other posts ${both} | sample people ${mq.G}`);
+ o.num('quote.mult',{text:'quote repost vs text-only post, model with quote reposts kept as their own format (with timing, topic, tags)',value:x.mult,lo:x.lo,hi:x.hi,n_posts:mq.N,n_people:mq.G},ln);o.num('quote.n',{text:'quote reposts in loadBench({quotes:true})',value:nq.length,n_posts:mq.N,n_people:mq.G},ln);o.num('quote.share',{text:'quote reposts as a share of own posts when they are kept (percent)',value:+(100*nq.length/Q.length).toFixed(1),n_posts:mq.N,n_people:mq.G},ln);o.num('quote.people_both',{text:'people with both quote reposts and other posts',value:both,n_posts:mq.N,n_people:mq.G},ln);
+ const med=a=>{const s=[...a].sort((p,q)=>p-q);return s[Math.floor(s.length/2)]};const ln2=o.p(`median reactions: quote reposts ${med(nq.map(r=>r.r))} | text-only posts ${med(Q.filter(r=>r.fmt==='text only').map(r=>r.r))} | all other own posts ${med(Q.filter(r=>r.fmt!=='quote repost').map(r=>r.r))}`);
+ o.num('quote.median_r',{text:'median reactions on quote reposts',value:med(nq.map(r=>r.r)),n_posts:nq.length,n_people:yes.size},ln2);o.num('quote.text_median_r',{text:'median reactions on text-only posts',value:med(Q.filter(r=>r.fmt==='text only').map(r=>r.r)),n_posts:Q.filter(r=>r.fmt==='text only').length,n_people:mq.G},ln2);
+ // the earlier (contaminated) coding: quote reposts counted as text-only posts
+ const Qold=Q.map(r=>r.fmt==='quote repost'?{...r,fmt:'text only'}:r);const mo=run(Qold,F);o.p('DESCRIPTIVE, unplanned: the EARLIER coding (quote reposts counted as text-only posts), same model, for the before/after in the text:');
+ for(const n of ['format: 1-2 images','format: 3+ images','format: video','format: PDF document','format: link card','ends with ?','hashtags','link in text']){const a=mo.c[n],b_=main.c[n];const l3=o.p(`  ${n.padEnd(24)} earlier coding ${a.mult.toFixed(2)} [${a.lo.toFixed(2)},${a.hi.toFixed(2)}]  ->  locked ${b_.mult.toFixed(2)} [${b_.lo.toFixed(2)},${b_.hi.toFixed(2)}]`);o.num('old.'+n,{text:`EARLIER coding (quote reposts counted as text only), ${n}, same model with timing`,value:a.mult,lo:a.lo,hi:a.hi,n_posts:mo.N,n_people:mo.G},l3)}
+ const mo0=run(Qold,traits());const mainNT=run(B,traits());o.p('the EARLIER coding with the model as it was shared (no timing rows), next to the locked sample with the same no-timing model:');
+ for(const n of ['format: 1-2 images','format: 3+ images','format: video','format: PDF document','format: link card']){const a=mo0.c[n],b_=mainNT.c[n];const l3=o.p(`  ${n.padEnd(24)} earlier coding ${a.mult.toFixed(2)} [${a.lo.toFixed(2)},${a.hi.toFixed(2)}]  ->  locked ${b_.mult.toFixed(2)} [${b_.lo.toFixed(2)},${b_.hi.toFixed(2)}]`);o.num('old0.'+n,{text:`EARLIER coding as shared (quote reposts counted as text only, no timing rows), ${n}`,value:a.mult,lo:a.lo,hi:a.hi,n_posts:mo0.N,n_people:mo0.G},l3);o.num('nt.'+n,{text:`locked sample, standard model without timing rows, ${n}`,value:b_.mult,lo:b_.lo,hi:b_.hi,n_posts:mainNT.N,n_people:mainNT.G},l3)}}
+o.p('');o.p('== FLAGS vs the main column. DIR = other side of 1.00 (DIR* = and its own 95% interval excludes 1.00); LOST = passes Holm in main, interval includes 1.00 here; GAIN = fails Holm in main, interval excludes 1.00 here');
+const byRow={};for(const f of flags)(byRow[f.n]=byRow[f.n]||[]).push(f);
+for(const n of names){if(!byRow[n]){continue}const ln=o.p(`${n.padEnd(27)} ${byRow[n].map(f=>`${f.type}@${f.col} ${f.cell}`).join(' ; ')}`);o.num('flag.'+n,{text:`flags for ${n}: `+byRow[n].map(f=>`${f.type}@${f.col}`).join(', '),value:byRow[n].length,n_posts:main.N,n_people:main.G},ln)}
+const clean=names.filter(n=>!byRow[n]);o.p('');let ln=o.p(`rows with NO flag in any column (${clean.length} of ${names.length}): ${clean.join(' | ')}`);o.num('flag.nclean',{text:'rows with no flag in any robustness column',value:clean.length,n_posts:main.N,n_people:main.G},ln);
+const flagged=names.filter(n=>byRow[n]);ln=o.p(`rows WITH a flag (${flagged.length}): ${flagged.join(' | ')}`);o.num('flag.nflag',{text:'rows with at least one flag: '+flagged.join(', '),value:flagged.length,n_posts:main.N,n_people:main.G},ln);
+const dirStar=flags.filter(f=>f.type==='DIR*');ln=o.p(`DIR* flags (opposite direction AND own interval excludes 1.00): ${dirStar.length?dirStar.map(f=>f.n+'@'+f.col+' '+f.cell).join(' ; '):'none'}`);o.num('flag.ndirstar',{text:'cells that are significant in the opposite direction: '+(dirStar.map(f=>f.n+'@'+f.col).join(', ')||'none'),value:dirStar.length,n_posts:main.N,n_people:main.G},ln);
+const cont=n=>!/^(day|hour)/.test(n);for(const t of ['DIR','DIR*','LOST','GAIN']){const a=flags.filter(f=>f.type===t);o.p(`  ${t.padEnd(5)} ${a.length} cells; non-timing rows: ${a.filter(f=>cont(f.n)).map(f=>f.n+'@'+f.col).join(', ')||'none'}; timing rows: ${a.filter(f=>!cont(f.n)).map(f=>f.n+'@'+f.col).join(', ')||'none'}`)}
+const cflag=[...new Set(flags.filter(f=>cont(f.n)).map(f=>f.n))];ln=o.p(`non-timing rows with a flag (${cflag.length} of ${names.filter(cont).length}): ${cflag.join(' | ')||'none'}`);o.num('flag.ncontent',{text:'non-timing rows with at least one flag: '+cflag.join(', '),value:cflag.length,n_posts:main.N,n_people:main.G},ln);
+const multCols=cols.filter(c=>!c.isRank&&c.key!=='main');
+o.p('');o.p('== TIMING RANGE in every column (baseline 1.00 included): weekday rows, hour rows');
+for(const c of cols.filter(c=>!c.isRank)){const d=[1,...names.filter(n=>/^day/.test(n)).map(n=>c.c[n].mult)],h=[1,...names.filter(n=>/^hour/.test(n)).map(n=>c.c[n].mult)];const out=[...d,...h].some(v=>v<0.9||v>1.1);
+ const l=o.p(`${c.key.padEnd(9)} weekday ${Math.min(...d).toFixed(3)} to ${Math.max(...d).toFixed(3)} | hour ${Math.min(...h).toFixed(3)} to ${Math.max(...h).toFixed(3)} | any point estimate outside 0.90-1.10: ${out?'YES':'no'}`);
+ o.num(`trange.${c.key}.day.min`,{text:`lowest weekday multiplier, ${c.desc}`,value:Math.min(...d),n_posts:c.N,n_people:c.G},l);o.num(`trange.${c.key}.day.max`,{text:`highest weekday multiplier, ${c.desc}`,value:Math.max(...d),n_posts:c.N,n_people:c.G},l);o.num(`trange.${c.key}.hour.min`,{text:`lowest hour-band multiplier, ${c.desc}`,value:Math.min(...h),n_posts:c.N,n_people:c.G},l);o.num(`trange.${c.key}.hour.max`,{text:`highest hour-band multiplier, ${c.desc}`,value:Math.max(...h),n_posts:c.N,n_people:c.G},l)}
+o.p('');o.p('== SPREAD of each non-timing row across the multiplier columns (main + 9 robustness columns, rank excluded). A summary of the table above, not a new test.');
+for(const n of names.filter(cont)){const v=cols.filter(c=>!c.isRank&&c.c[n]).map(c=>[c.key,c.c[n].mult]);const lo=v.reduce((a,b)=>b[1]<a[1]?b:a),hi=v.reduce((a,b)=>b[1]>a[1]?b:a);const l=o.p(`${n.padEnd(27)} ${lo[1].toFixed(2)} (${lo[0]}) to ${hi[1].toFixed(2)} (${hi[0]})`);o.num('spread.'+n+'.min',{text:`lowest multiplier for ${n} across main and robustness columns (${lo[0]})`,value:lo[1],n_posts:main.N,n_people:main.G},l);o.num('spread.'+n+'.max',{text:`highest multiplier for ${n} across main and robustness columns (${hi[0]})`,value:hi[1],n_posts:main.N,n_people:main.G},l)}
+o.p('');o.p(`run time ${((Date.now()-t0)/1000).toFixed(1)} s`);o.done();

@@ -1,0 +1,96 @@
+RQ7 timing test. Run 2026-12-18T04:18:49.531Z. Locked sample from loadBench(): 90944 posts, 2303 people, 587 companies. Rebuilt here as focal rows: 90944 (must match).
+All own rows used as neighbours: 229559 (179407 originals, 50152 quote reposts) by 24978 people at 748 companies. The originals were written by 21258 people.
+Focal posts after dropping each person's first and last row: 88868 posts, 2303 people, 586 companies.
+Share of focal posts with an own original within 24h: 36.0%
+Share of focal posts with a teammate original within 24h: 58.6%
+Share with an own quote repost within 24h: 7.4% | with a teammate quote repost within 24h: 31.7%
+Focal posts at companies with 2+ tracked people: 84287 (491 companies); 5+ tracked people: 78482 (407 companies). Median tracked people per company: 9
+
+== 1. MAIN: person + calendar-month effects, standard traits with weekday and hour, intervals clustered by company. Multipliers on 1+reactions.
+MAIN own original within 24h: 0.876x [0.861, 0.890] | z=-16.06 | Holm-adjusted p (4 tests) = 2.07e-57 | N=88868, people=2303, companies=586
+MAIN teammate original within 24h: 1.013x [0.994, 1.033] | z=1.34 | Holm-adjusted p (4 tests) = 1.80e-1 | N=88868, people=2303, companies=586
+MAIN own quote repost within 24h: 0.956x [0.935, 0.978] | z=-3.97 | Holm-adjusted p (4 tests) = 1.43e-4 | N=88868, people=2303, companies=586
+MAIN teammate quote repost within 24h: 1.040x [1.024, 1.056] | z=4.94 | Holm-adjusted p (4 tests) = 2.36e-6 | N=88868, people=2303, companies=586
+main, clustered by person instead | own original within 24h 0.876x [0.862, 0.889] | teammate original within 24h 1.013x [0.997, 1.030] | own quote repost within 24h 0.956x [0.934, 0.979] | teammate quote repost within 24h 1.040x [1.025, 1.055] | N=88868 people=2303 clusters=2303
+
+== 4. STRICTER COMPARISONS AND SPLITS (same four flags)
+no trait controls | own original within 24h 0.855x [0.840, 0.870] | teammate original within 24h 1.017x [0.996, 1.039] | own quote repost within 24h 0.952x [0.928, 0.977] | teammate quote repost within 24h 1.046x [1.026, 1.066] | N=88868 people=2303 clusters=586
+person x month effects | own original within 24h 0.934x [0.921, 0.948] | teammate original within 24h 1.017x [0.999, 1.034] | own quote repost within 24h 0.963x [0.940, 0.986] | teammate quote repost within 24h 1.031x [1.017, 1.046] | N=88868 people=2303 clusters=586
+person x week effects | own original within 24h 0.958x [0.939, 0.976] | teammate original within 24h 1.013x [0.988, 1.039] | own quote repost within 24h 0.967x [0.934, 1.001] | teammate quote repost within 24h 1.042x [1.019, 1.066] | N=88868 people=2303 clusters=586
+person + company x week effects | own original within 24h 0.913x [0.898, 0.928] | teammate original within 24h 1.035x [1.011, 1.060] | own quote repost within 24h 0.957x [0.934, 0.981] | teammate quote repost within 24h 1.042x [1.024, 1.061] | N=88868 people=2303 clusters=586
+company half 0 | own original within 24h 0.878x [0.861, 0.894] | teammate original within 24h 1.006x [0.981, 1.032] | own quote repost within 24h 0.932x [0.904, 0.961] | teammate quote repost within 24h 1.055x [1.032, 1.078] | N=43078 people=1082 clusters=298
+company half 1 | own original within 24h 0.874x [0.852, 0.897] | teammate original within 24h 1.022x [0.993, 1.052] | own quote repost within 24h 0.980x [0.950, 1.011] | teammate quote repost within 24h 1.026x [1.004, 1.048] | N=45790 people=1223 clusters=288
+2025 posts | own original within 24h 0.877x [0.852, 0.902] | teammate original within 24h 1.021x [0.994, 1.048] | own quote repost within 24h 0.967x [0.929, 1.006] | teammate quote repost within 24h 1.046x [1.020, 1.073] | N=26349 people=1527 clusters=499
+2026 posts | own original within 24h 0.892x [0.877, 0.907] | teammate original within 24h 1.006x [0.984, 1.028] | own quote repost within 24h 0.947x [0.923, 0.972] | teammate quote repost within 24h 1.032x [1.015, 1.050] | N=62519 people=2282 clusters=585
+companies with 2+ tracked people | own original within 24h 0.875x [0.860, 0.890] | teammate original within 24h 1.013x [0.994, 1.033] | own quote repost within 24h 0.955x [0.934, 0.977] | teammate quote repost within 24h 1.041x [1.025, 1.057] | N=84287 people=2210 clusters=491
+companies with 5+ tracked people | own original within 24h 0.877x [0.862, 0.892] | teammate original within 24h 1.014x [0.994, 1.034] | own quote repost within 24h 0.957x [0.935, 0.981] | teammate quote repost within 24h 1.040x [1.024, 1.056] | N=78482 people=2077 clusters=407
+text-only focal posts | own original within 24h 0.869x [0.842, 0.896] | teammate original within 24h 1.017x [0.980, 1.055] | own quote repost within 24h 0.921x [0.870, 0.975] | teammate quote repost within 24h 1.035x [0.999, 1.073] | N=19515 people=1852 clusters=547
+focal posts outside the occasion topics | own original within 24h 0.878x [0.862, 0.894] | teammate original within 24h 1.002x [0.978, 1.025] | own quote repost within 24h 0.957x [0.932, 0.983] | teammate quote repost within 24h 1.028x [1.010, 1.047] | N=46582 people=2190 clusters=582
+focal posts labeled industry insight | own original within 24h 0.879x [0.860, 0.899] | teammate original within 24h 1.005x [0.979, 1.032] | own quote repost within 24h 0.938x [0.906, 0.970] | teammate quote repost within 24h 1.005x [0.981, 1.028] | N=31538 people=2057 clusters=574
+counts read 30+ days after posting | own original within 24h 0.880x [0.867, 0.894] | teammate original within 24h 1.009x [0.990, 1.029] | own quote repost within 24h 0.959x [0.938, 0.981] | teammate quote repost within 24h 1.038x [1.022, 1.055] | N=79678 people=2222 clusters=584
+COMMENTS as the outcome | own original within 24h 0.931x [0.909, 0.953] | teammate original within 24h 1.028x [1.007, 1.050] | own quote repost within 24h 0.973x [0.950, 0.997] | teammate quote repost within 24h 1.044x [1.028, 1.061] | N=88868 people=2303 clusters=586
+REPOSTS as the outcome | own original within 24h 0.949x [0.939, 0.960] | teammate original within 24h 0.994x [0.980, 1.007] | own quote repost within 24h 0.991x [0.971, 1.010] | teammate quote repost within 24h 1.041x [1.028, 1.054] | N=88868 people=2303 clusters=586
+QUOTE REPOSTS COUNTED AS POSTS (focal and neighbour) | own post of any kind within 24h 0.879x [0.867, 0.891] | teammate post of any kind within 24h 1.020x [1.004, 1.036] | N=120324 people=2740 clusters=631
+
+== 2. DISTANCE AND DOSE (main model)
+DIRECTION own NEXT original within 24h: 0.899x [0.885, 0.913]
+DIRECTION own PREVIOUS original within 24h: 0.896x [0.880, 0.912]
+DIRECTION teammate NEXT original within 24h: 1.010x [0.993, 1.028]
+DIRECTION teammate PREVIOUS original within 24h: 0.994x [0.977, 1.011]
+Gap to the nearest OWN original, either side (reference: none within 7 days):
+GAP own under 10 minutes: 0.671x [0.621, 0.726] | 3.0% of focal posts
+GAP own 10 minutes to 6h: 0.726x [0.701, 0.752] | 9.2% of focal posts
+GAP own 6-24h: 0.770x [0.750, 0.790] | 23.7% of focal posts
+GAP own 1-2 days: 0.813x [0.793, 0.834] | 20.6% of focal posts
+GAP own 2-4 days: 0.856x [0.836, 0.877] | 15.5% of focal posts
+GAP own 4-7 days: 0.901x [0.880, 0.922] | 11.9% of focal posts
+(reference group, no own original within 7 days: 16.1% of focal posts)
+Gap to the nearest TEAMMATE original, either side (reference: none within 4 days):
+GAP teammate under 6h: 1.015x [0.985, 1.045] | 40.1% of focal posts
+GAP teammate 6-24h: 1.011x [0.983, 1.040] | 18.5% of focal posts
+GAP teammate 1-2 days: 1.002x [0.975, 1.030] | 9.6% of focal posts
+GAP teammate 2-4 days: 0.984x [0.957, 1.012] | 7.0% of focal posts
+(reference group, no teammate original within 4 days: 24.8% of focal posts)
+DOSE 1 other own original within 24h: 0.894x [0.880, 0.908] | 22.9% of focal posts
+DOSE 2+ other own originals within 24h: 0.814x [0.788, 0.840] | 13.0% of focal posts
+DOSE 1 teammate with an original within 24h: 1.012x [0.994, 1.032] | 21.1% of focal posts
+DOSE 2-3 teammates: 1.015x [0.988, 1.042] | 18.8% of focal posts
+DOSE 4+ teammates: 1.019x [0.978, 1.062] | 18.7% of focal posts
+
+== 3. PLACEBO: fake teammates = the originals of another company of similar volume (next company in the list sorted by row count, shifted by k)
+PLACEBO shift 1: fake teammate original within 24h, replacing the real teammate flag 0.991x [0.975, 1.008] (flag on for 56.6% of focal posts) | own 0.876x [0.862, 0.890]
+   (same, with the fake flag ADDED next to the real one: fake 0.991x [0.975, 1.008] | real teammate 1.013x [0.994, 1.033])
+PLACEBO shift 3: fake teammate original within 24h, replacing the real teammate flag 0.995x [0.979, 1.010] (flag on for 56.7% of focal posts) | own 0.876x [0.862, 0.890]
+   (same, with the fake flag ADDED next to the real one: fake 0.994x [0.979, 1.010] | real teammate 1.013x [0.994, 1.033])
+PLACEBO shift 7: fake teammate original within 24h, replacing the real teammate flag 0.992x [0.978, 1.007] (flag on for 56.8% of focal posts) | own 0.876x [0.862, 0.890]
+   (same, with the fake flag ADDED next to the real one: fake 0.992x [0.977, 1.007] | real teammate 1.013x [0.994, 1.033])
+
+== 4b. EXPLORATORY, added after the initial analysis: compare only inside cells of the same person, week, format and topic label (cells with 2+ focal posts). Format and topic controls drop out.
+matched cells: 9963 cells, 26236 posts, 1782 people, 525 companies
+person x week x format x topic cells | own original within 24h 0.965x [0.936, 0.995] | teammate original within 24h 1.008x [0.971, 1.048] | own quote repost within 24h 0.965x [0.919, 1.014] | teammate quote repost within 24h 1.024x [0.994, 1.054] | N=26236 people=1782 clusters=525
+
+== 4c. Holm across the 12 rows of the appendix table, separately for each flag (added after the initial analysis)
+HOLM12 own _main: adjusted p = 5.16e-57
+HOLM12 own _pcl: adjusted p = 8.69e-64
+HOLM12 own _noctl: adjusted p = 4.96e-67
+HOLM12 own _pm: adjusted p = 4.89e-20
+HOLM12 own _pw: adjusted p = 2.00e-5
+HOLM12 own _cw: adjusted p = 2.32e-25
+HOLM12 own _h0: adjusted p = 6.27e-41
+HOLM12 own _h1: adjusted p = 5.60e-24
+HOLM12 own _y25: adjusted p = 8.74e-19
+HOLM12 own _y26: adjusted p = 8.07e-39
+HOLM12 own _nonocc: adjusted p = 5.00e-44
+HOLM12 own _match: adjusted p = 2.35e-2
+HOLM12 mate _main: adjusted p = 1.00e+0
+HOLM12 mate _pcl: adjusted p = 1.00e+0
+HOLM12 mate _noctl: adjusted p = 1.00e+0
+HOLM12 mate _pm: adjusted p = 6.51e-1
+HOLM12 mate _pw: adjusted p = 1.00e+0
+HOLM12 mate _cw: adjusted p = 4.27e-2
+HOLM12 mate _h0: adjusted p = 1.00e+0
+HOLM12 mate _h1: adjusted p = 1.00e+0
+HOLM12 mate _y25: adjusted p = 1.00e+0
+HOLM12 mate _y26: adjusted p = 1.00e+0
+HOLM12 mate _nonocc: adjusted p = 1.00e+0
+HOLM12 mate _match: adjusted p = 1.00e+0

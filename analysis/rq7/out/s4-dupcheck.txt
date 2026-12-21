@@ -1,0 +1,12 @@
+RQ7 duplicate check. Run 2026-12-18T04:19:33.846Z.
+consecutive own-original pairs under 6h apart: 19326 | identical character length: 1055 (5.46%) | identical length and identical reaction count: 735 (3.80%) | under 60 seconds apart: 2999 (15.52%) | under 10 minutes apart: 6322 (32.71%)
+BATCH pairs of own originals under 10 minutes apart: 6322, written by 1139 of 24978 tracked people; the 20 people with the most such pairs account for 42.5%
+gap quantiles among those pairs (minutes): 10% 1, 25% 4, 50% 59, 75% 180
+people with 10-24 focal posts: 847 people, 13322 posts, own original within 24h on 21.6%
+people with 25-49 focal posts: 797 people, 28213 posts, own original within 24h on 28.9%
+people with 50-99 focal posts: 535 people, 40173 posts, own original within 24h on 42.0%
+High-volume band withheld to protect small groups.
+High-volume band withheld to protect small groups.
+MAIN FLAGS without focal posts that have an own original under 10 minutes away | own original within 24h 0.882x [0.868, 0.895] | teammate original within 24h 1.012x [0.993, 1.032] | N=86181
+MAIN FLAGS, people with 10-49 focal posts | own original within 24h 0.858x [0.837, 0.880] | teammate original within 24h 1.013x [0.989, 1.038] | N=41535, people=1644
+MAIN FLAGS, people with 50+ focal posts | own original within 24h 0.887x [0.868, 0.905] | teammate original within 24h 1.015x [0.988, 1.043] | N=46591, people=575

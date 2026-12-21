@@ -1,0 +1,2 @@
+Validated source lines for 304 records plus three loader counts
+PASS: independently computed R2 point estimates agree.

@@ -1,0 +1,28 @@
+load stats {"raw":229559,"rep":50152,"young":74238,"fewPosts":14225}
+posts 90944 people 2303 companies 587
+formats {"link card":14499,"text only":20041,"1-2 images":39498,"video":10164,"3+ images":5579,"PDF document":1163}
+topics {"industry_insight":32222,"product_update":9474,"personal_story":13379,"celebratory":3836,"customer_highlight":2663,"meme":3173,"company_update":4306,"event":15540,"hiring":6350,"":1}
+years {"2025":27488,"2026":63456}
+standard model (person + month effects absorbed by alternating projection), N 90944 G 2303 K 21 iterations 32
+fmt:1-2 images             1.2151 [1.1853, 1.2457] b 0.194833 se 0.012673
+fmt:3+ images              1.7404 [1.6789, 1.8042] b 0.554135 se 0.018364
+fmt:video                  1.1593 [1.1139, 1.2066] b 0.147827 se 0.020382
+fmt:PDF document           0.9839 [0.9227, 1.0491] b -0.016243 se 0.032743
+fmt:link card              0.6889 [0.6664, 0.7122] b -0.372609 se 0.016957
+topic:personal_story       1.8738 [1.8147, 1.9348] b 0.627947 se 0.016348
+topic:celebratory          2.1132 [2.0263, 2.2038] b 0.748212 se 0.021418
+topic:hiring               1.8293 [1.7490, 1.9134] b 0.603943 se 0.022920
+topic:event                1.2236 [1.1888, 1.2593] b 0.201759 se 0.014700
+topic:company_update       1.6065 [1.5465, 1.6688] b 0.474060 se 0.019423
+topic:product_update       1.1492 [1.1123, 1.1873] b 0.139038 se 0.016636
+topic:customer_highlight   1.0782 [1.0380, 1.1199] b 0.075250 se 0.019374
+topic:meme                 1.2838 [1.2221, 1.3486] b 0.249815 se 0.025110
+len:300-799                1.1681 [1.1422, 1.1947] b 0.155414 se 0.011478
+len:800-1499               1.2820 [1.2481, 1.3168] b 0.248414 se 0.013664
+len:1500+                  1.3557 [1.3075, 1.4056] b 0.304291 se 0.018464
+q                          0.8687 [0.8371, 0.9016] b -0.140703 se 0.018926
+hash                       0.9537 [0.9313, 0.9766] b -0.047416 se 0.012133
+linkText                   0.8055 [0.7831, 0.8285] b -0.216321 se 0.014392
+tagP                       1.1485 [1.1245, 1.1731] b 0.138475 se 0.010801
+tagC                       1.2594 [1.2320, 1.2875] b 0.230671 se 0.011222
+max |b| difference between my two routes (absorbed vs explicit month dummies): 8.63e-14

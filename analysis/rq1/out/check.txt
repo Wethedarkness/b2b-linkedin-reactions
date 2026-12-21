@@ -1,0 +1,25 @@
+Locked posts people firms 90944 2303 587
+format: 1-2 images 1.22x [1.19, 1.25] expected 1.22
+format: 3+ images 1.74x [1.68, 1.80] expected 1.74
+format: video 1.16x [1.11, 1.21] expected 1.16
+format: PDF document 0.98x [0.92, 1.05] expected 0.98
+format: link card 0.69x [0.67, 0.71] expected 0.69
+topic: personal_story 1.87x [1.81, 1.93] expected 1.87
+topic: celebratory 2.11x [2.03, 2.20] expected 2.11
+topic: hiring 1.83x [1.75, 1.91] expected 1.83
+topic: event 1.22x [1.19, 1.26] expected 1.22
+topic: company_update 1.61x [1.55, 1.67] expected 1.61
+topic: product_update 1.15x [1.11, 1.19] expected 1.15
+topic: customer_highlight 1.08x [1.04, 1.12] expected 1.08
+topic: meme 1.28x [1.22, 1.35] expected 1.28
+length: 300-799 1.17x [1.14, 1.19] expected 1.17
+length: 800-1499 1.28x [1.25, 1.32] expected 1.28
+length: 1500+ 1.36x [1.31, 1.41] expected 1.35
+ends with ? 0.87x [0.84, 0.90] expected 0.87
+hashtags 0.95x [0.93, 0.98] expected 0.95
+link in text 0.81x [0.78, 0.83] expected 0.81
+tags a person 1.15x [1.12, 1.17] expected 1.15
+tags a company 1.26x [1.23, 1.29] expected 1.26
+One discrepancy: 1500+ unrounded 1.3556641623167458 95% 1.3074797571638206 1.4056243019598003 rounds to 1.36; truncating would give 1.35 as in the reference values.
+Author-company pairs 2307 unique IDs 90944 observed months 23
+PASS

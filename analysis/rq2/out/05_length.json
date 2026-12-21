@@ -1,0 +1,609 @@
+{
+ "len.step.300-799": {
+  "text": "main model: length band 300-799 vs the band just below it",
+  "value": 1.1680746521608139,
+  "lo": 1.1420749405764585,
+  "hi": 1.1946662557291823,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:3"
+ },
+ "len.step.800-1499": {
+  "text": "main model: length band 800-1499 vs the band just below it",
+  "value": 1.0973428122113695,
+  "lo": 1.0789123448879352,
+  "hi": 1.1160881170907644,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:4"
+ },
+ "len.step.1500+": {
+  "text": "main model: length band 1500+ vs the band just below it",
+  "value": 1.0571633738869588,
+  "lo": 1.0285738084932599,
+  "hi": 1.0865475961566653,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:5"
+ },
+ "len.monotone": {
+  "text": "main model: number of the 3 length steps whose interval is above 1.00",
+  "value": 3,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:6"
+ },
+ "len.fine.150-299": {
+  "text": "finer length grid: 150-299 characters vs under 150",
+  "value": 1.1244404317209398,
+  "lo": 1.087176408565081,
+  "hi": 1.162981715320293,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:10"
+ },
+ "len.finestep.150-299": {
+  "text": "finer length grid: 150-299 characters vs the band just below",
+  "value": 1.1244404317209398,
+  "lo": 1.087176408565081,
+  "hi": 1.162981715320293,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:10"
+ },
+ "len.fine.300-499": {
+  "text": "finer length grid: 300-499 characters vs under 150",
+  "value": 1.2113754537589778,
+  "lo": 1.1677914855426939,
+  "hi": 1.2565860499383827,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:11"
+ },
+ "len.finestep.300-499": {
+  "text": "finer length grid: 300-499 characters vs the band just below",
+  "value": 1.077314030681897,
+  "lo": 1.0540995499431531,
+  "hi": 1.1010397649507255,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:11"
+ },
+ "len.fine.500-799": {
+  "text": "finer length grid: 500-799 characters vs under 150",
+  "value": 1.3102938108863045,
+  "lo": 1.26249552917779,
+  "hi": 1.3599017431492049,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:12"
+ },
+ "len.finestep.500-799": {
+  "text": "finer length grid: 500-799 characters vs the band just below",
+  "value": 1.0816578846965872,
+  "lo": 1.0623938819981997,
+  "hi": 1.1012711945646143,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:12"
+ },
+ "len.fine.800-1149": {
+  "text": "finer length grid: 800-1149 characters vs under 150",
+  "value": 1.3865962695991552,
+  "lo": 1.3338350006131812,
+  "hi": 1.4414445669684979,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:13"
+ },
+ "len.finestep.800-1149": {
+  "text": "finer length grid: 800-1149 characters vs the band just below",
+  "value": 1.0582330909899043,
+  "lo": 1.0397665661932378,
+  "hi": 1.07702758607255,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:13"
+ },
+ "len.fine.1150-1499": {
+  "text": "finer length grid: 1150-1499 characters vs under 150",
+  "value": 1.4058387041676002,
+  "lo": 1.3496746445679384,
+  "hi": 1.464339920802411,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:14"
+ },
+ "len.finestep.1150-1499": {
+  "text": "finer length grid: 1150-1499 characters vs the band just below",
+  "value": 1.0138774602170304,
+  "lo": 0.9942299507617581,
+  "hi": 1.0339132346078934,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:14"
+ },
+ "len.fine.1500-1999": {
+  "text": "finer length grid: 1500-1999 characters vs under 150",
+  "value": 1.4585858607219664,
+  "lo": 1.3950599492186555,
+  "hi": 1.5250045091535982,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:15"
+ },
+ "len.finestep.1500-1999": {
+  "text": "finer length grid: 1500-1999 characters vs the band just below",
+  "value": 1.0375200628621175,
+  "lo": 1.0114804939746422,
+  "hi": 1.064229994798495,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:15"
+ },
+ "len.fine.2000-2499": {
+  "text": "finer length grid: 2000-2499 characters vs under 150",
+  "value": 1.4678228356307854,
+  "lo": 1.3832054649475043,
+  "hi": 1.5576166602847885,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:16"
+ },
+ "len.finestep.2000-2499": {
+  "text": "finer length grid: 2000-2499 characters vs the band just below",
+  "value": 1.0063328290487108,
+  "lo": 0.9640122186334062,
+  "hi": 1.0505113350708397,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:16"
+ },
+ "len.fine.2500+": {
+  "text": "finer length grid: 2500+ characters vs under 150",
+  "value": 1.562428173376829,
+  "lo": 1.4704872041096535,
+  "hi": 1.660117674019295,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:17"
+ },
+ "len.finestep.2500+": {
+  "text": "finer length grid: 2500+ characters vs the band just below",
+  "value": 1.0644528313973176,
+  "lo": 1.0148270653080615,
+  "hi": 1.116505332783782,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:17"
+ },
+ "len.fine.nup": {
+  "text": "finer grid: steps (of 8) whose interval is above 1.00",
+  "value": 6,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:18"
+ },
+ "len.fine.nsteps": {
+  "text": "finer grid: number of steps",
+  "value": 8,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:18"
+ },
+ "len.fine.monopt": {
+  "text": "finer grid: 1 if the point estimates rise at every step",
+  "value": 1,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/05_length.txt:18"
+ },
+ "len.within.text_only.N": {
+  "text": "posts of format text only by people with 2+ such posts (the within-format length model)",
+  "value": 19721,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:21"
+ },
+ "len.within.text_only.300-799": {
+  "text": "within text only posts only: length 300-799 vs under 300 characters",
+  "value": 1.3220031123913893,
+  "lo": 1.252469129662981,
+  "hi": 1.3953974495505497,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:22"
+ },
+ "len.withinstep.text_only.300-799": {
+  "text": "within text only posts only: length 300-799 vs the band just below",
+  "value": 1.3220031123913893,
+  "lo": 1.252469129662981,
+  "hi": 1.3953974495505497,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:22"
+ },
+ "len.within.text_only.800-1499": {
+  "text": "within text only posts only: length 800-1499 vs under 300 characters",
+  "value": 1.4201628813810179,
+  "lo": 1.3410372370123207,
+  "hi": 1.5039572011779307,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:23"
+ },
+ "len.withinstep.text_only.800-1499": {
+  "text": "within text only posts only: length 800-1499 vs the band just below",
+  "value": 1.0742507850923786,
+  "lo": 1.0377226012363736,
+  "hi": 1.112064773280127,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:23"
+ },
+ "len.within.text_only.1500+": {
+  "text": "within text only posts only: length 1500+ vs under 300 characters",
+  "value": 1.4509616117785467,
+  "lo": 1.3604416984549648,
+  "hi": 1.5475044621507466,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:24"
+ },
+ "len.withinstep.text_only.1500+": {
+  "text": "within text only posts only: length 1500+ vs the band just below",
+  "value": 1.0216867591748202,
+  "lo": 0.982257694408208,
+  "hi": 1.0626985564129823,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:24"
+ },
+ "len.within.text_only.nup": {
+  "text": "within text only posts: length steps (of 3) whose interval is above 1.00",
+  "value": 2,
+  "n_posts": 19721,
+  "n_people": 1572,
+  "source": "out/05_length.txt:25"
+ },
+ "len.within.1_2_images.N": {
+  "text": "posts of format 1-2 images by people with 2+ such posts (the within-format length model)",
+  "value": 39421,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:26"
+ },
+ "len.within.1_2_images.300-799": {
+  "text": "within 1-2 images posts only: length 300-799 vs under 300 characters",
+  "value": 1.1258609806871367,
+  "lo": 1.0937097692785922,
+  "hi": 1.1589573243639235,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:27"
+ },
+ "len.withinstep.1_2_images.300-799": {
+  "text": "within 1-2 images posts only: length 300-799 vs the band just below",
+  "value": 1.1258609806871367,
+  "lo": 1.0937097692785922,
+  "hi": 1.1589573243639235,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:27"
+ },
+ "len.within.1_2_images.800-1499": {
+  "text": "within 1-2 images posts only: length 800-1499 vs under 300 characters",
+  "value": 1.2016926437457638,
+  "lo": 1.1618298582171098,
+  "hi": 1.2429231352761743,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:28"
+ },
+ "len.withinstep.1_2_images.800-1499": {
+  "text": "within 1-2 images posts only: length 800-1499 vs the band just below",
+  "value": 1.0673543753264683,
+  "lo": 1.0435013767002526,
+  "hi": 1.0917526205198342,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:28"
+ },
+ "len.within.1_2_images.1500+": {
+  "text": "within 1-2 images posts only: length 1500+ vs under 300 characters",
+  "value": 1.2717428599805167,
+  "lo": 1.2167094404462693,
+  "hi": 1.3292655157818236,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:29"
+ },
+ "len.withinstep.1_2_images.1500+": {
+  "text": "within 1-2 images posts only: length 1500+ vs the band just below",
+  "value": 1.0582929558563339,
+  "lo": 1.0250746355727418,
+  "hi": 1.0925877409788463,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:29"
+ },
+ "len.within.1_2_images.nup": {
+  "text": "within 1-2 images posts: length steps (of 3) whose interval is above 1.00",
+  "value": 3,
+  "n_posts": 39421,
+  "n_people": 2118,
+  "source": "out/05_length.txt:30"
+ },
+ "len.within.3_images.N": {
+  "text": "posts of format 3+ images by people with 2+ such posts (the within-format length model)",
+  "value": 5180,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:31"
+ },
+ "len.within.3_images.300-799": {
+  "text": "within 3+ images posts only: length 300-799 vs under 300 characters",
+  "value": 1.0407732341319222,
+  "lo": 0.9764645982485227,
+  "hi": 1.1093171496727732,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:32"
+ },
+ "len.withinstep.3_images.300-799": {
+  "text": "within 3+ images posts only: length 300-799 vs the band just below",
+  "value": 1.0407732341319222,
+  "lo": 0.9764645982485227,
+  "hi": 1.1093171496727732,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:32"
+ },
+ "len.within.3_images.800-1499": {
+  "text": "within 3+ images posts only: length 800-1499 vs under 300 characters",
+  "value": 1.1319725512546364,
+  "lo": 1.0570473689774946,
+  "hi": 1.2122085484526772,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:33"
+ },
+ "len.withinstep.3_images.800-1499": {
+  "text": "within 3+ images posts only: length 800-1499 vs the band just below",
+  "value": 1.0876265012702606,
+  "lo": 1.0350158715752646,
+  "hi": 1.1429113685619143,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:33"
+ },
+ "len.within.3_images.1500+": {
+  "text": "within 3+ images posts only: length 1500+ vs under 300 characters",
+  "value": 1.227316105958806,
+  "lo": 1.1224027052602845,
+  "hi": 1.3420359884080784,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:34"
+ },
+ "len.withinstep.3_images.1500+": {
+  "text": "within 3+ images posts only: length 1500+ vs the band just below",
+  "value": 1.0842277973953471,
+  "lo": 1.0150555591422485,
+  "hi": 1.1581138648589242,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:34"
+ },
+ "len.within.3_images.nup": {
+  "text": "within 3+ images posts: length steps (of 3) whose interval is above 1.00",
+  "value": 2,
+  "n_posts": 5180,
+  "n_people": 864,
+  "source": "out/05_length.txt:35"
+ },
+ "len.within.video.N": {
+  "text": "posts of format video by people with 2+ such posts (the within-format length model)",
+  "value": 9817,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:36"
+ },
+ "len.within.video.300-799": {
+  "text": "within video posts only: length 300-799 vs under 300 characters",
+  "value": 1.1474043205440938,
+  "lo": 1.0855603660990212,
+  "hi": 1.2127715011687918,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:37"
+ },
+ "len.withinstep.video.300-799": {
+  "text": "within video posts only: length 300-799 vs the band just below",
+  "value": 1.1474043205440938,
+  "lo": 1.0855603660990212,
+  "hi": 1.2127715011687918,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:37"
+ },
+ "len.within.video.800-1499": {
+  "text": "within video posts only: length 800-1499 vs under 300 characters",
+  "value": 1.3091870603482703,
+  "lo": 1.208603484630764,
+  "hi": 1.4181415003175952,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:38"
+ },
+ "len.withinstep.video.800-1499": {
+  "text": "within video posts only: length 800-1499 vs the band just below",
+  "value": 1.1409988936833182,
+  "lo": 1.0841266397284481,
+  "hi": 1.2008546120706434,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:38"
+ },
+ "len.within.video.1500+": {
+  "text": "within video posts only: length 1500+ vs under 300 characters",
+  "value": 1.6091803233559814,
+  "lo": 1.4156065669480093,
+  "hi": 1.8292238631379303,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:39"
+ },
+ "len.withinstep.video.1500+": {
+  "text": "within video posts only: length 1500+ vs the band just below",
+  "value": 1.2291446899329321,
+  "lo": 1.0972459521686737,
+  "hi": 1.376898830936017,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:39"
+ },
+ "len.within.video.nup": {
+  "text": "within video posts: length steps (of 3) whose interval is above 1.00",
+  "value": 3,
+  "n_posts": 9817,
+  "n_people": 1069,
+  "source": "out/05_length.txt:40"
+ },
+ "len.within.PDF_document.N": {
+  "text": "posts of format PDF document by people with 2+ such posts (the within-format length model)",
+  "value": 955,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:41"
+ },
+ "len.within.PDF_document.300-799": {
+  "text": "within PDF document posts only: length 300-799 vs under 300 characters",
+  "value": 1.0376766602955136,
+  "lo": 0.8977838633530347,
+  "hi": 1.1993675708321707,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:42"
+ },
+ "len.withinstep.PDF_document.300-799": {
+  "text": "within PDF document posts only: length 300-799 vs the band just below",
+  "value": 1.0376766602955136,
+  "lo": 0.8977838633530347,
+  "hi": 1.1993675708321707,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:42"
+ },
+ "len.within.PDF_document.800-1499": {
+  "text": "within PDF document posts only: length 800-1499 vs under 300 characters",
+  "value": 1.03474478311935,
+  "lo": 0.8720564298761486,
+  "hi": 1.2277838102114256,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:43"
+ },
+ "len.withinstep.PDF_document.800-1499": {
+  "text": "within PDF document posts only: length 800-1499 vs the band just below",
+  "value": 0.9971745753871648,
+  "lo": 0.888851195611497,
+  "hi": 1.1186992138931549,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:43"
+ },
+ "len.within.PDF_document.1500+": {
+  "text": "within PDF document posts only: length 1500+ vs under 300 characters",
+  "value": 1.1215198477728128,
+  "lo": 0.9315383193589896,
+  "hi": 1.3502469440160825,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:44"
+ },
+ "len.withinstep.PDF_document.1500+": {
+  "text": "within PDF document posts only: length 1500+ vs the band just below",
+  "value": 1.083861321235049,
+  "lo": 0.9658502976917299,
+  "hi": 1.216291351234156,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:44"
+ },
+ "len.within.PDF_document.nup": {
+  "text": "within PDF document posts: length steps (of 3) whose interval is above 1.00",
+  "value": 0,
+  "n_posts": 955,
+  "n_people": 209,
+  "source": "out/05_length.txt:45"
+ },
+ "len.within.link_card.N": {
+  "text": "posts of format link card by people with 2+ such posts (the within-format length model)",
+  "value": 14173,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:46"
+ },
+ "len.within.link_card.300-799": {
+  "text": "within link card posts only: length 300-799 vs under 300 characters",
+  "value": 1.1845506145191682,
+  "lo": 1.1391143160315884,
+  "hi": 1.2317992484248865,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:47"
+ },
+ "len.withinstep.link_card.300-799": {
+  "text": "within link card posts only: length 300-799 vs the band just below",
+  "value": 1.1845506145191682,
+  "lo": 1.1391143160315884,
+  "hi": 1.2317992484248865,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:47"
+ },
+ "len.within.link_card.800-1499": {
+  "text": "within link card posts only: length 800-1499 vs under 300 characters",
+  "value": 1.3195497529399585,
+  "lo": 1.2567890244904998,
+  "hi": 1.3854445866041756,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:48"
+ },
+ "len.withinstep.link_card.800-1499": {
+  "text": "within link card posts only: length 800-1499 vs the band just below",
+  "value": 1.1139665428949095,
+  "lo": 1.0724952047195715,
+  "hi": 1.1570414983941153,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:48"
+ },
+ "len.within.link_card.1500+": {
+  "text": "within link card posts only: length 1500+ vs under 300 characters",
+  "value": 1.3656961542236228,
+  "lo": 1.2758090733419554,
+  "hi": 1.4619162260506067,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:49"
+ },
+ "len.withinstep.link_card.1500+": {
+  "text": "within link card posts only: length 1500+ vs the band just below",
+  "value": 1.034971323499436,
+  "lo": 0.9714291992314334,
+  "hi": 1.1026697996247687,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:49"
+ },
+ "len.within.link_card.nup": {
+  "text": "within link card posts: length steps (of 3) whose interval is above 1.00",
+  "value": 2,
+  "n_posts": 14173,
+  "n_people": 1457,
+  "source": "out/05_length.txt:50"
+ }
+}

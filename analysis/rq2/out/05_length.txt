@@ -1,0 +1,50 @@
+== E1. LENGTH in the main model (baseline under 300 characters) and each step up from the band below
+N 90944 posts, 2303 people | posts per band: <300 20397 | 300-799 32487 | 800-1499 25943 | 1500+ 12117
+  length: 300-799    vs under 300: 1.168 [1.142, 1.195]   step up from the band below: 1.168 [1.142, 1.195]  rises
+  length: 800-1499   vs under 300: 1.282 [1.248, 1.317]   step up from the band below: 1.097 [1.079, 1.116]  rises
+  length: 1500+      vs under 300: 1.355 [1.307, 1.405]   step up from the band below: 1.057 [1.029, 1.087]  rises
+  monotone in the main model (every step interval above 1.00): YES
+
+== E2. FINER GRID (baseline under 150 characters), main model with the three length rows replaced
+  0-149        1.000 (baseline)  posts 8562
+  150-299      1.124 [1.087, 1.163]  step from the band below 1.124 [1.087, 1.163]  posts 11835  up
+  300-499      1.211 [1.168, 1.257]  step from the band below 1.077 [1.054, 1.101]  posts 14566  up
+  500-799      1.310 [1.262, 1.360]  step from the band below 1.082 [1.062, 1.101]  posts 17921  up
+  800-1149     1.387 [1.334, 1.441]  step from the band below 1.058 [1.040, 1.077]  posts 15645  up
+  1150-1499    1.406 [1.350, 1.464]  step from the band below 1.014 [0.994, 1.034]  posts 10298  flat (interval includes 1.00)
+  1500-1999    1.459 [1.395, 1.525]  step from the band below 1.038 [1.011, 1.064]  posts 7214  up
+  2000-2499    1.468 [1.383, 1.558]  step from the band below 1.006 [0.964, 1.051]  posts 2895  flat (interval includes 1.00)
+  2500+        1.562 [1.470, 1.660]  step from the band below 1.064 [1.015, 1.117]  posts 2008  up
+  point estimates rise at every one of the 8 steps: YES | steps whose interval is above 1.00: 6 of 8
+
+== E3. WITHIN ONE FORMAT AT A TIME (same model, posts of that format only, people with 2+ such posts)
+-- text only: N 19721 posts, 1572 people | per band <300 3745 | 300-799 5991 | 800-1499 6553 | 1500+ 3432
+  length: 300-799    vs under 300: 1.322 [1.252, 1.395]   step up from the band below: 1.322 [1.252, 1.395]
+  length: 800-1499   vs under 300: 1.420 [1.341, 1.504]   step up from the band below: 1.074 [1.038, 1.112]
+  length: 1500+      vs under 300: 1.451 [1.360, 1.548]   step up from the band below: 1.022 [0.982, 1.063]
+  steps with interval above 1.00: 2 of 3 | point estimates rise at every step: yes
+-- 1-2 images: N 39421 posts, 2118 people | per band <300 7944 | 300-799 14124 | 800-1499 11857 | 1500+ 5496
+  length: 300-799    vs under 300: 1.126 [1.094, 1.159]   step up from the band below: 1.126 [1.094, 1.159]
+  length: 800-1499   vs under 300: 1.202 [1.162, 1.243]   step up from the band below: 1.067 [1.044, 1.092]
+  length: 1500+      vs under 300: 1.272 [1.217, 1.329]   step up from the band below: 1.058 [1.025, 1.093]
+  steps with interval above 1.00: 3 of 3 | point estimates rise at every step: yes
+-- 3+ images: N 5180 posts, 864 people | per band <300 836 | 300-799 1926 | 800-1499 1600 | 1500+ 818
+  length: 300-799    vs under 300: 1.041 [0.976, 1.109]   step up from the band below: 1.041 [0.976, 1.109]
+  length: 800-1499   vs under 300: 1.132 [1.057, 1.212]   step up from the band below: 1.088 [1.035, 1.143]
+  length: 1500+      vs under 300: 1.227 [1.122, 1.342]   step up from the band below: 1.084 [1.015, 1.158]
+  steps with interval above 1.00: 2 of 3 | point estimates rise at every step: yes
+-- video: N 9817 posts, 1069 people | per band <300 2515 | 300-799 3983 | 800-1499 2581 | 1500+ 738
+  length: 300-799    vs under 300: 1.147 [1.086, 1.213]   step up from the band below: 1.147 [1.086, 1.213]
+  length: 800-1499   vs under 300: 1.309 [1.209, 1.418]   step up from the band below: 1.141 [1.084, 1.201]
+  length: 1500+      vs under 300: 1.609 [1.416, 1.829]   step up from the band below: 1.229 [1.097, 1.377]
+  steps with interval above 1.00: 3 of 3 | point estimates rise at every step: yes
+-- PDF document: N 955 posts, 209 people | per band <300 147 | 300-799 261 | 800-1499 251 | 1500+ 296
+  length: 300-799    vs under 300: 1.038 [0.898, 1.199]   step up from the band below: 1.038 [0.898, 1.199]
+  length: 800-1499   vs under 300: 1.035 [0.872, 1.228]   step up from the band below: 0.997 [0.889, 1.119]
+  length: 1500+      vs under 300: 1.122 [0.932, 1.350]   step up from the band below: 1.084 [0.966, 1.216]
+  steps with interval above 1.00: 0 of 3 | point estimates rise at every step: NO
+-- link card: N 14173 posts, 1457 people | per band <300 4832 | 300-799 5577 | 800-1499 2635 | 1500+ 1129
+  length: 300-799    vs under 300: 1.185 [1.139, 1.232]   step up from the band below: 1.185 [1.139, 1.232]
+  length: 800-1499   vs under 300: 1.320 [1.257, 1.385]   step up from the band below: 1.114 [1.072, 1.157]
+  length: 1500+      vs under 300: 1.366 [1.276, 1.462]   step up from the band below: 1.035 [0.971, 1.103]
+  steps with interval above 1.00: 2 of 3 | point estimates rise at every step: yes

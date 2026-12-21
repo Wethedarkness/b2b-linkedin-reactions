@@ -1,0 +1,882 @@
+[
+  {
+    "id": "rq4.per",
+    "text": "Per-post rate denominator",
+    "value": 100,
+    "lo": null,
+    "hi": null,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.threshold",
+    "text": "Minimum reactions for level regressions",
+    "value": 10,
+    "lo": null,
+    "hi": null,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.confidence",
+    "text": "Pointwise confidence level (%)",
+    "value": 95,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.alpha",
+    "text": "Holm family error target (%)",
+    "value": 5,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.traits",
+    "text": "Standard model terms",
+    "value": 21,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.tests",
+    "text": "Holm tests in each comparison family",
+    "value": 42,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:529"
+  },
+  {
+    "id": "rq4.design.short",
+    "text": "Length reference: fewer than this many characters",
+    "value": 300,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.design.long",
+    "text": "Long post cutoff in characters",
+    "value": 1500,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.design.one",
+    "text": "Offset added before taking logs",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.design.imgLow",
+    "text": "Lower end of first image band",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.design.imgHigh",
+    "text": "Upper end of first image band",
+    "value": 2,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.design.imgMany",
+    "text": "Multi-image cutoff",
+    "value": 3,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.A.5.r",
+    "text": "topic: personal_story, Reactions: multiplier on geometric mean of count plus one",
+    "value": 1.8737597672815116,
+    "lo": 1.8146713455788144,
+    "hi": 1.9347721966497413,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:9"
+  },
+  {
+    "id": "rq4.A.5.c",
+    "text": "topic: personal_story, Comments: multiplier on geometric mean of count plus one",
+    "value": 1.7086494920945303,
+    "lo": 1.6493699872262535,
+    "hi": 1.7700595436107047,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:30"
+  },
+  {
+    "id": "rq4.A.5.s",
+    "text": "topic: personal_story, Reposts: multiplier on geometric mean of count plus one",
+    "value": 0.8952992752391421,
+    "lo": 0.8788790420468612,
+    "hi": 0.9120262901899924,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:51"
+  },
+  {
+    "id": "rq4.B.5.c",
+    "text": "topic: personal_story, Comments: change per 100 reactions (percentage points for types)",
+    "value": -0.049589344855440955,
+    "lo": -0.6761049396044997,
+    "hi": 0.5769262498936177,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:198"
+  },
+  {
+    "id": "rq4.B.5.s",
+    "text": "topic: personal_story, Reposts: change per 100 reactions (percentage points for types)",
+    "value": -1.3712806778437148,
+    "lo": -1.493758210178133,
+    "hi": -1.2488031455092965,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:219"
+  },
+  {
+    "id": "rq4.B.5.insightful",
+    "text": "topic: personal_story, Insightful: change per 100 reactions (percentage points for types)",
+    "value": -3.0241352656218026,
+    "lo": -3.193551079303769,
+    "hi": -2.854719451939836,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:324"
+  },
+  {
+    "id": "rq4.A.6.r",
+    "text": "topic: celebratory, Reactions: multiplier on geometric mean of count plus one",
+    "value": 2.113218481931649,
+    "lo": 2.0263453049216946,
+    "hi": 2.203816072971864,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:10"
+  },
+  {
+    "id": "rq4.A.6.c",
+    "text": "topic: celebratory, Comments: multiplier on geometric mean of count plus one",
+    "value": 1.74232459454613,
+    "lo": 1.6540198241614164,
+    "hi": 1.8353437778772852,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:31"
+  },
+  {
+    "id": "rq4.A.6.s",
+    "text": "topic: celebratory, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.513968617143434,
+    "lo": 1.4496040271813768,
+    "hi": 1.581191091302349,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:52"
+  },
+  {
+    "id": "rq4.B.6.c",
+    "text": "topic: celebratory, Comments: change per 100 reactions (percentage points for types)",
+    "value": -0.9086558148441162,
+    "lo": -1.4429574201164526,
+    "hi": -0.3743542095717797,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:199"
+  },
+  {
+    "id": "rq4.B.6.s",
+    "text": "topic: celebratory, Reposts: change per 100 reactions (percentage points for types)",
+    "value": -0.0859009327025243,
+    "lo": -0.2651228031503945,
+    "hi": 0.09332093774534589,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:220"
+  },
+  {
+    "id": "rq4.B.6.insightful",
+    "text": "topic: celebratory, Insightful: change per 100 reactions (percentage points for types)",
+    "value": -3.647727053777835,
+    "lo": -3.8220062337357694,
+    "hi": -3.4734478738199,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:325"
+  },
+  {
+    "id": "rq4.A.7.r",
+    "text": "topic: hiring, Reactions: multiplier on geometric mean of count plus one",
+    "value": 1.8293177940478726,
+    "lo": 1.7489565296991354,
+    "hi": 1.9133715074072428,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:11"
+  },
+  {
+    "id": "rq4.A.7.c",
+    "text": "topic: hiring, Comments: multiplier on geometric mean of count plus one",
+    "value": 1.3989727539275505,
+    "lo": 1.3282075118154384,
+    "hi": 1.4735082800100798,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:32"
+  },
+  {
+    "id": "rq4.A.7.s",
+    "text": "topic: hiring, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.7297830983206945,
+    "lo": 1.6538783988473833,
+    "hi": 1.8091714416980254,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:53"
+  },
+  {
+    "id": "rq4.B.7.c",
+    "text": "topic: hiring, Comments: change per 100 reactions (percentage points for types)",
+    "value": -1.8718908428264784,
+    "lo": -2.6093958533249517,
+    "hi": -1.1343858323280052,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:200"
+  },
+  {
+    "id": "rq4.B.7.s",
+    "text": "topic: hiring, Reposts: change per 100 reactions (percentage points for types)",
+    "value": 2.4617477545159647,
+    "lo": 2.1324630079055247,
+    "hi": 2.7910325011264048,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:221"
+  },
+  {
+    "id": "rq4.B.7.insightful",
+    "text": "topic: hiring, Insightful: change per 100 reactions (percentage points for types)",
+    "value": -3.675295188243437,
+    "lo": -3.84876233721021,
+    "hi": -3.501828039276664,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:326"
+  },
+  {
+    "id": "rq4.A.15.r",
+    "text": "length: 1500+, Reactions: multiplier on geometric mean of count plus one",
+    "value": 1.3556641623167458,
+    "lo": 1.3074797571638206,
+    "hi": 1.4056243019598003,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:19"
+  },
+  {
+    "id": "rq4.A.15.c",
+    "text": "length: 1500+, Comments: multiplier on geometric mean of count plus one",
+    "value": 1.4788346447394538,
+    "lo": 1.4251525299212968,
+    "hi": 1.5345388374691653,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:40"
+  },
+  {
+    "id": "rq4.A.15.s",
+    "text": "length: 1500+, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.3565978386494013,
+    "lo": 1.315993924240086,
+    "hi": 1.3984545535732107,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:61"
+  },
+  {
+    "id": "rq4.B.15.c",
+    "text": "length: 1500+, Comments: change per 100 reactions (percentage points for types)",
+    "value": 1.938571921334478,
+    "lo": 1.3031692115550824,
+    "hi": 2.573974631113874,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:208"
+  },
+  {
+    "id": "rq4.B.15.s",
+    "text": "length: 1500+, Reposts: change per 100 reactions (percentage points for types)",
+    "value": 0.8928018547703708,
+    "lo": 0.717165025241803,
+    "hi": 1.0684386842989384,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:229"
+  },
+  {
+    "id": "rq4.B.15.insightful",
+    "text": "length: 1500+, Insightful: change per 100 reactions (percentage points for types)",
+    "value": 1.6886046976522626,
+    "lo": 1.5208302053476872,
+    "hi": 1.856379189956838,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:334"
+  },
+  {
+    "id": "rq4.A.16.r",
+    "text": "ends with ?, Reactions: multiplier on geometric mean of count plus one",
+    "value": 0.86874764705104,
+    "lo": 0.8371117080695702,
+    "hi": 0.9015791643831548,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:20"
+  },
+  {
+    "id": "rq4.A.16.c",
+    "text": "ends with ?, Comments: multiplier on geometric mean of count plus one",
+    "value": 1.0439606202580423,
+    "lo": 1.0059283686549496,
+    "hi": 1.083430799458241,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:41"
+  },
+  {
+    "id": "rq4.A.16.s",
+    "text": "ends with ?, Reposts: multiplier on geometric mean of count plus one",
+    "value": 0.9541135850772239,
+    "lo": 0.9286524965536572,
+    "hi": 0.9802727463795864,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:62"
+  },
+  {
+    "id": "rq4.B.16.c",
+    "text": "ends with ?, Comments: change per 100 reactions (percentage points for types)",
+    "value": 3.502478614318689,
+    "lo": 2.479840627977536,
+    "hi": 4.525116600659842,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:209"
+  },
+  {
+    "id": "rq4.B.16.s",
+    "text": "ends with ?, Reposts: change per 100 reactions (percentage points for types)",
+    "value": -0.026549512889780854,
+    "lo": -0.23322365117548474,
+    "hi": 0.18012462539592303,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:230"
+  },
+  {
+    "id": "rq4.B.16.insightful",
+    "text": "ends with ?, Insightful: change per 100 reactions (percentage points for types)",
+    "value": 0.4473477912407195,
+    "lo": 0.22834329079501467,
+    "hi": 0.6663522916864243,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:335"
+  },
+  {
+    "id": "rq4.A.18.r",
+    "text": "link in text, Reactions: multiplier on geometric mean of count plus one",
+    "value": 0.8054770498502732,
+    "lo": 0.7830733547180452,
+    "hi": 0.8285217137404776,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:22"
+  },
+  {
+    "id": "rq4.A.18.c",
+    "text": "link in text, Comments: multiplier on geometric mean of count plus one",
+    "value": 0.776172675760283,
+    "lo": 0.7567126451925854,
+    "hi": 0.7961331509711377,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:43"
+  },
+  {
+    "id": "rq4.A.18.s",
+    "text": "link in text, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.09017755672268,
+    "lo": 1.0658052215340525,
+    "hi": 1.1151072270702511,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:64"
+  },
+  {
+    "id": "rq4.B.18.c",
+    "text": "link in text, Comments: change per 100 reactions (percentage points for types)",
+    "value": -1.7408681551647323,
+    "lo": -2.0997619955942963,
+    "hi": -1.381974314735168,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:211"
+  },
+  {
+    "id": "rq4.B.18.s",
+    "text": "link in text, Reposts: change per 100 reactions (percentage points for types)",
+    "value": 1.0509232121451297,
+    "lo": 0.885374358119177,
+    "hi": 1.2164720661710824,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:232"
+  },
+  {
+    "id": "rq4.B.18.insightful",
+    "text": "link in text, Insightful: change per 100 reactions (percentage points for types)",
+    "value": -0.05297983605943643,
+    "lo": -0.1480391991569014,
+    "hi": 0.042079527038028516,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:337"
+  },
+  {
+    "id": "rq4.A.4.r",
+    "text": "format: link card, Reactions: multiplier on geometric mean of count plus one",
+    "value": 0.688934836350726,
+    "lo": 0.6664140026077665,
+    "hi": 0.7122167404650963,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:8"
+  },
+  {
+    "id": "rq4.A.4.c",
+    "text": "format: link card, Comments: multiplier on geometric mean of count plus one",
+    "value": 0.6591276213139284,
+    "lo": 0.6392072489090512,
+    "hi": 0.6796687958724518,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:29"
+  },
+  {
+    "id": "rq4.A.4.s",
+    "text": "format: link card, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.0960279838609088,
+    "lo": 1.0695199730393297,
+    "hi": 1.123192994696915,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:50"
+  },
+  {
+    "id": "rq4.B.4.c",
+    "text": "format: link card, Comments: change per 100 reactions (percentage points for types)",
+    "value": -4.250023658004267,
+    "lo": -4.786492470868083,
+    "hi": -3.7135548451404503,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:197"
+  },
+  {
+    "id": "rq4.B.4.s",
+    "text": "format: link card, Reposts: change per 100 reactions (percentage points for types)",
+    "value": 1.6718235797619116,
+    "lo": 1.4636725787621123,
+    "hi": 1.879974580761711,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:218"
+  },
+  {
+    "id": "rq4.B.4.insightful",
+    "text": "format: link card, Insightful: change per 100 reactions (percentage points for types)",
+    "value": 0.0764933163276048,
+    "lo": -0.0920617900470606,
+    "hi": 0.24504842270227017,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:323"
+  },
+  {
+    "id": "rq4.A.1.r",
+    "text": "format: 3+ images, Reactions: multiplier on geometric mean of count plus one",
+    "value": 1.7404357164789954,
+    "lo": 1.6789067073944124,
+    "hi": 1.8042196566697901,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:5"
+  },
+  {
+    "id": "rq4.A.1.c",
+    "text": "format: 3+ images, Comments: multiplier on geometric mean of count plus one",
+    "value": 1.2268495821324468,
+    "lo": 1.1750041061151322,
+    "hi": 1.2809826700563691,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:26"
+  },
+  {
+    "id": "rq4.A.1.s",
+    "text": "format: 3+ images, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.0721306428568103,
+    "lo": 1.0439763457549298,
+    "hi": 1.1010442142933285,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:47"
+  },
+  {
+    "id": "rq4.B.1.c",
+    "text": "format: 3+ images, Comments: change per 100 reactions (percentage points for types)",
+    "value": -3.4558422421290205,
+    "lo": -4.092115107206087,
+    "hi": -2.8195693770519537,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:194"
+  },
+  {
+    "id": "rq4.B.1.s",
+    "text": "format: 3+ images, Reposts: change per 100 reactions (percentage points for types)",
+    "value": -0.7265812620904244,
+    "lo": -0.9056483349955525,
+    "hi": -0.5475141891852963,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:215"
+  },
+  {
+    "id": "rq4.B.1.insightful",
+    "text": "format: 3+ images, Insightful: change per 100 reactions (percentage points for types)",
+    "value": -0.7761518339606165,
+    "lo": -0.9207359785136505,
+    "hi": -0.6315676894075825,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:320"
+  },
+  {
+    "id": "rq4.A.0.r",
+    "text": "format: 1-2 images, Reactions: multiplier on geometric mean of count plus one",
+    "value": 1.2151076127808793,
+    "lo": 1.185297659034476,
+    "hi": 1.2456672797622577,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:4"
+  },
+  {
+    "id": "rq4.A.0.c",
+    "text": "format: 1-2 images, Comments: multiplier on geometric mean of count plus one",
+    "value": 0.9696058548761874,
+    "lo": 0.9443832879245416,
+    "hi": 0.9955020655610133,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:25"
+  },
+  {
+    "id": "rq4.A.0.s",
+    "text": "format: 1-2 images, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.0699751234930717,
+    "lo": 1.0499463665573063,
+    "hi": 1.090385948615527,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:46"
+  },
+  {
+    "id": "rq4.B.0.c",
+    "text": "format: 1-2 images, Comments: change per 100 reactions (percentage points for types)",
+    "value": -3.0383145624504526,
+    "lo": -3.524544927694242,
+    "hi": -2.5520841972066632,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:193"
+  },
+  {
+    "id": "rq4.B.0.s",
+    "text": "format: 1-2 images, Reposts: change per 100 reactions (percentage points for types)",
+    "value": 0.042764706625041525,
+    "lo": -0.08495912843241124,
+    "hi": 0.1704885416824943,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:214"
+  },
+  {
+    "id": "rq4.B.0.insightful",
+    "text": "format: 1-2 images, Insightful: change per 100 reactions (percentage points for types)",
+    "value": -0.36770726605847814,
+    "lo": -0.4849323243960542,
+    "hi": -0.2504822077209021,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:319"
+  },
+  {
+    "id": "rq4.A.2.r",
+    "text": "format: video, Reactions: multiplier on geometric mean of count plus one",
+    "value": 1.1593128132299593,
+    "lo": 1.1139125437165882,
+    "hi": 1.2065634833726377,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:6"
+  },
+  {
+    "id": "rq4.A.2.c",
+    "text": "format: video, Comments: multiplier on geometric mean of count plus one",
+    "value": 1.0087896516706145,
+    "lo": 0.9682524530906128,
+    "hi": 1.0510239948986564,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:27"
+  },
+  {
+    "id": "rq4.A.2.s",
+    "text": "format: video, Reposts: multiplier on geometric mean of count plus one",
+    "value": 1.3205056009506477,
+    "lo": 1.2718687109240703,
+    "hi": 1.3710023897632708,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:48"
+  },
+  {
+    "id": "rq4.B.2.c",
+    "text": "format: video, Comments: change per 100 reactions (percentage points for types)",
+    "value": -2.4613118600687045,
+    "lo": -3.121958408301718,
+    "hi": -1.800665311835691,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:195"
+  },
+  {
+    "id": "rq4.B.2.s",
+    "text": "format: video, Reposts: change per 100 reactions (percentage points for types)",
+    "value": 1.175109407799213,
+    "lo": 0.9593788222571633,
+    "hi": 1.3908399933412627,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:216"
+  },
+  {
+    "id": "rq4.B.2.insightful",
+    "text": "format: video, Insightful: change per 100 reactions (percentage points for types)",
+    "value": -0.715209472881434,
+    "lo": -0.8737287023100273,
+    "hi": -0.5566902434528407,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:321"
+  },
+  {
+    "id": "rq4.all.n",
+    "text": "all: posts",
+    "value": 90944,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:3"
+  },
+  {
+    "id": "rq4.all.g",
+    "text": "all: people",
+    "value": 2303,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:3"
+  },
+  {
+    "id": "rq4.zero.s",
+    "text": "Posts with zero reposts",
+    "value": 49762,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:3"
+  },
+  {
+    "id": "rq4.C.passed",
+    "text": "Rejected log-scale contrasts",
+    "value": 34,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:529"
+  },
+  {
+    "id": "rq4.DC.passed",
+    "text": "Rejected raw count contrasts",
+    "value": 22,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:771"
+  },
+  {
+    "id": "rq4.DC.any",
+    "text": "Traits with a rejected Poisson comparison",
+    "value": 18,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:771"
+  },
+  {
+    "id": "rq4.big.n",
+    "text": "big: posts",
+    "value": 70058,
+    "lo": null,
+    "hi": null,
+    "n_posts": 70058,
+    "n_people": 2212,
+    "source": "out/analysis.txt:3"
+  },
+  {
+    "id": "rq4.bt.n",
+    "text": "bt: posts",
+    "value": 70047,
+    "lo": null,
+    "hi": null,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:3"
+  },
+  {
+    "id": "rq4.DC.5.s",
+    "text": "topic: personal_story, Reposts: Poisson multiplier divided by reaction multiplier",
+    "value": 0.3814799551883512,
+    "lo": 0.30399606893768394,
+    "hi": 0.47871328309951916,
+    "n_posts": 90907,
+    "n_people": 2300,
+    "source": "out/analysis.txt:755"
+  },
+  {
+    "id": "rq4.D.16.c",
+    "text": "ends with ?, Comments: Poisson raw count multiplier",
+    "value": 0.954207625434336,
+    "lo": 0.8677029350104106,
+    "hi": 1.0493363058938021,
+    "n_posts": 89894,
+    "n_people": 2261,
+    "source": "out/analysis.txt:577"
+  },
+  {
+    "id": "rq4.D.16.r",
+    "text": "ends with ?, Reactions: Poisson raw count multiplier",
+    "value": 0.8141116103880236,
+    "lo": 0.747091168187705,
+    "hi": 0.8871443571958538,
+    "n_posts": 90882,
+    "n_people": 2298,
+    "source": "out/analysis.txt:556"
+  },
+  {
+    "id": "rq4.DC.16.c",
+    "text": "ends with ?, Comments: Poisson multiplier divided by reaction multiplier",
+    "value": 1.1720845314803205,
+    "lo": 1.067546309752377,
+    "hi": 1.286859536102091,
+    "n_posts": 90897,
+    "n_people": 2299,
+    "source": "out/analysis.txt:745"
+  },
+  {
+    "id": "rq4.B.6.celebrate",
+    "text": "topic: celebratory, Celebrate: change per 100 reactions (percentage points for types)",
+    "value": 8.99072011519598,
+    "lo": 8.625097478743394,
+    "hi": 9.356342751648567,
+    "n_posts": 70047,
+    "n_people": 2212,
+    "source": "out/analysis.txt:262"
+  },
+  {
+    "id": "rq4.year1",
+    "text": "First calendar year",
+    "value": 2025,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.year2",
+    "text": "Second calendar year",
+    "value": 2026,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  },
+  {
+    "id": "rq4.age",
+    "text": "Minimum days from publication to count in age check",
+    "value": 30,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/analysis.txt:1"
+  }
+]

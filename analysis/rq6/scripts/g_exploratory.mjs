@@ -1,0 +1,39 @@
+// G. EXPLORATORY (everything here was added after seeing B, C and F).
+// G1 adjacent-year placebo: how much do the multipliers wobble from one year to the next? (same interaction model, person-by-year fixed effects)
+// G2 baseline check: text only hides PDFs, so re-run the change test with 1-2 images as the format baseline.
+// G3 scale-free outcome: percentile rank of the post's reactions among the same person's posts that year.
+import {load,YEARS,pyMin,nP,logger,T,TN,f2,pf,fe,L1,LC,holm,changeTest,omnibus,period,balancedSet} from './common.mjs';
+const L=logger('g_exploratory');const {log,num,done}=L;const R=load();const P=pyMin(R,10);const bal=balancedSet(R,5);
+log('G. EXPLORATORY checks (added after seeing B, C, F).');
+log('\nG1. adjacent-year placebo, reactions, people with 10+ posts in each year, person-by-year + month fixed effects. cell = ratio of multipliers, later year over earlier year');
+const pairs=[[2021,2022],[2022,2023],[2023,2024],[2024,2025],[2025,2026]];const res=pairs.map(([a,b])=>{const rows=P.filter(r=>r.yr===a||r.yr===b);for(const r of rows)r.late=r.yr===b?1:0;const ct=changeTest(rows,T,r=>r.py);const om=omnibus(rows,T,r=>r.py);return {ct,om}});
+{const rows=P.filter(r=>period(r)>=0);for(const r of rows)r.late=period(r);var long=changeTest(rows,T,r=>r.py),longOm=omnibus(rows,T,r=>r.py)}
+log('trait'.padEnd(22)+pairs.map(p=>(p[0]+'->'+p[1]).padStart(20)).join('')+'  2021-22 -> 2025-26'.padStart(22)+'  |ln ratio|: long vs largest adjacent');
+let nsig=0;for(const n of TN){const cells=res.map(x=>x.ct.res.reactions[n].ratio);const lg=long.res.reactions[n].ratio;const mx=Math.max(...cells.map(c=>Math.abs(c.b)));nsig+=cells.filter(c=>c.p<0.05).length;
+ log(n.padEnd(22)+cells.map(c=>f2(c).padStart(20)).join('')+f2(lg).padStart(22)+`  ${Math.abs(lg.b).toFixed(3)} vs ${mx.toFixed(3)}`);
+ pairs.forEach((p,i)=>num(`G1.${n}.${p[0]}-${p[1]}`,cells[i].mult,cells[i].lo,cells[i].hi,res[i].ct.N,res[i].ct.G,`EXPLORATORY adjacent-year ratio of multipliers ${p[1]} over ${p[0]}, ${n}`));num(`G1.${n}.maxadj`,Math.exp(mx),null,null,null,null,`EXPLORATORY largest adjacent-year ratio (as exp|ln ratio|), ${n}`)}
+log('omnibus chi2(10)'.padEnd(22)+res.map(x=>(x.om.chi2.toFixed(1)+' p='+pf(x.om.p)).padStart(20)).join('')+(longOm.chi2.toFixed(1)+' p='+pf(longOm.p)).padStart(22));
+log('posts / people'.padEnd(22)+res.map(x=>(x.ct.N+' / '+x.ct.G).padStart(20)).join('')+(long.N+' / '+long.G).padStart(22));
+log(`adjacent-year cells with unadjusted p < 0.05: ${nsig} of 50 (2.5 expected by chance)`);num('G1.nsig',nsig,null,null,null,null,'EXPLORATORY adjacent-year trait cells (of 50) with unadjusted p < 0.05');
+pairs.forEach((p,i)=>{num(`G1.omnibus.${p[0]}-${p[1]}.chi2`,res[i].om.chi2,null,null,res[i].om.N,res[i].om.G,`EXPLORATORY omnibus chi2(10), ${p[0]} vs ${p[1]}`);num(`G1.omnibus.${p[0]}-${p[1]}.p`,res[i].om.p,null,null,res[i].om.N,res[i].om.G,`EXPLORATORY omnibus p, ${p[0]} vs ${p[1]}`)});
+num('G1.omnibus.long.chi2',longOm.chi2,null,null,longOm.N,longOm.G,'EXPLORATORY omnibus chi2(10), 2021-22 vs 2025-26, person-by-year fixed effects');num('G1.omnibus.long.p',longOm.p,null,null,longOm.N,longOm.G,'EXPLORATORY omnibus p, 2021-22 vs 2025-26, person-by-year fixed effects');
+// same placebo on the balanced panel
+log('\nG1b. adjacent-year placebo on the BALANCED panel (same 266 people)');const resB=pairs.map(([a,b])=>{const rows=R.filter(r=>bal.has(r.pid)&&(r.yr===a||r.yr===b));for(const r of rows)r.late=r.yr===b?1:0;return {ct:changeTest(rows,T,r=>r.py),om:omnibus(rows,T,r=>r.py)}});
+log('trait'.padEnd(22)+pairs.map(p=>(p[0]+'->'+p[1]).padStart(20)).join(''));let nsB=0;for(const n of TN){const cells=resB.map(x=>x.ct.res.reactions[n].ratio);nsB+=cells.filter(c=>c.p<0.05).length;log(n.padEnd(22)+cells.map(c=>f2(c).padStart(20)).join(''))}
+log('omnibus chi2(10)'.padEnd(22)+resB.map(x=>(x.om.chi2.toFixed(1)+' p='+pf(x.om.p)).padStart(20)).join(''));log(`adjacent-year cells with unadjusted p < 0.05: ${nsB} of 50`);num('G1b.nsig',nsB,null,null,null,bal.size,'EXPLORATORY balanced panel adjacent-year cells (of 50) with unadjusted p < 0.05');
+// G2 baseline = 1-2 images
+log('\nG2. format baseline = 1-2 images instead of text only (text only hides PDFs). change test as B2 (main sample) and C2 (balanced)');
+const T2=[['format: text only',r=>r.fmt==='text only'],['format: 3+ images',r=>r.fmt==='3+ images'],['format: video',r=>r.fmt==='video'],['format: link card',r=>r.fmt==='link card'],...T.filter(([n])=>!n.startsWith('format:'))];
+for(const [tag,title,rows0] of [['G2.main','main sample (10+ posts)',P],['G2.bal','balanced panel',R.filter(r=>bal.has(r.pid))]]){const rows=rows0.filter(r=>period(r)>=0);for(const r of rows)r.late=period(r);const ct=changeTest(rows,T2);
+ log(`  ${title}: posts ${ct.N}, people ${ct.G}. trait (vs 1-2 images) | 2021-22 | 2025-26 | ratio | p | Holm p (m=10)`);for(const [n,v] of Object.entries(ct.res.reactions)){if(!n.startsWith('format:'))continue;log('  '+n.padEnd(22)+f2(v.early).padStart(20)+f2(v.late).padStart(20)+f2(v.ratio).padStart(20)+pf(v.ratio.p).padStart(10)+pf(v.ratio.adjP).padStart(10));
+  num(`${tag}.${n}.early`,v.early.mult,v.early.lo,v.early.hi,ct.N,ct.G,`EXPLORATORY reactions multiplier vs 1-2 images, 2021-22, ${n} (${title})`);num(`${tag}.${n}.late`,v.late.mult,v.late.lo,v.late.hi,ct.N,ct.G,`EXPLORATORY reactions multiplier vs 1-2 images, 2025-26, ${n} (${title})`);num(`${tag}.${n}.ratio`,v.ratio.mult,v.ratio.lo,v.ratio.hi,ct.N,ct.G,`EXPLORATORY ratio of multipliers vs 1-2 images, ${n} (${title})`);num(`${tag}.${n}.holm`,v.ratio.adjP,null,null,ct.N,ct.G,`EXPLORATORY Holm p, baseline 1-2 images, ${n} (${title})`)}}
+// G3 rank outcome
+log('\nG3. scale-free outcome: percentile rank (0-100, ties = mid-rank) of the post among the same person\'s posts that year. person-by-year + month fixed effects. cells = percentile points');
+function addRank(rows){const g=new Map();for(const r of rows){let a=g.get(r.py);if(!a){a=[];g.set(r.py,a)}a.push(r)}for(const a of g.values()){const s=[...a].sort((x,y)=>x.r-y.r);let i=0;while(i<s.length){let j=i;while(j+1<s.length&&s[j+1].r===s[i].r)j++;const rk=100*((i+j)/2+0.5)/s.length;for(let k=i;k<=j;k++)s[k].rk=rk;i=j+1}}}
+for(const [tag,title,rows0] of [['G3.main','main sample (10+ posts)',P],['G3.bal','balanced panel',R.filter(r=>bal.has(r.pid))]]){addRank(rows0);const rows=rows0.filter(r=>period(r)>=0);for(const r of rows)r.late=period(r);
+ const feats=[];for(const [n,f] of T){feats.push([n,f]);feats.push([n+' x late',r=>f(r)&&r.late===1])}const m=fe(rows,feats,[['rank',r=>r.rk]],{fe:[r=>r.py,r=>r.mo],cov:true});const c=m.res.rank.coef;const items=TN.map(n=>({name:n,log10p:c[n+' x late'].log10p}));holm(items);
+ log(`  ${title}: posts ${m.N}, people ${m.G}. trait | 2021-22 points | 2025-26 points | change [95% interval] | p | Holm p (m=10)`);
+ for(const it of items){const n=it.name;const a=c[n],d=c[n+' x late'];const i=m.names.indexOf(n),j=m.names.indexOf(n+' x late');const V=m.res.rank.cov;const bl=a.b+d.b,sl=Math.sqrt(V[i][i]+V[j][j]+2*V[i][j]);
+  log('  '+n.padEnd(22)+`${a.b.toFixed(1)} [${(a.b-1.96*a.se).toFixed(1)}, ${(a.b+1.96*a.se).toFixed(1)}]`.padStart(22)+`${bl.toFixed(1)} [${(bl-1.96*sl).toFixed(1)}, ${(bl+1.96*sl).toFixed(1)}]`.padStart(22)+`${d.b.toFixed(1)} [${(d.b-1.96*d.se).toFixed(1)}, ${(d.b+1.96*d.se).toFixed(1)}]`.padStart(22)+pf(d.p).padStart(10)+pf(it.adjP).padStart(10)+(it.adjP<0.05?'  MOVED':''));
+  num(`${tag}.${n}.early`,a.b,a.b-1.96*a.se,a.b+1.96*a.se,m.N,m.G,`EXPLORATORY percentile-rank points 2021-22, ${n} (${title})`);num(`${tag}.${n}.late`,bl,bl-1.96*sl,bl+1.96*sl,m.N,m.G,`EXPLORATORY percentile-rank points 2025-26, ${n} (${title})`);num(`${tag}.${n}.change`,d.b,d.b-1.96*d.se,d.b+1.96*d.se,m.N,m.G,`EXPLORATORY change in percentile-rank points, ${n} (${title})`);num(`${tag}.${n}.holm`,it.adjP,null,null,m.N,m.G,`EXPLORATORY Holm p, rank outcome, ${n} (${title})`)}}
+done();

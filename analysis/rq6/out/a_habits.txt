@@ -1,0 +1,474 @@
+A. HABITS BY YEAR. backfill posts 125052 people 1223 | balanced panel (5+ posts every year 2021-2026): 266 people
+
+A1. panel by year (all posts)
+year  posts  people  ppl10+  posts_by_10+  med_posts/person  med_reactions  zero_react%  ppl_also_2021  new_entrants  %posts_by_2021_cohort  balanced_posts
+2021  11390    819    269     9479        5         17        5.6        819        819        100.0         7433
+@A.posts.2021	11390			11390	819	posts in 2021
+@A.people.2021	819			11390	819	people with a post in 2021
+@A.people10.2021	269			9479	269	people with 10+ posts in 2021
+@A.posts10.2021	9479			9479	269	posts by people with 10+ posts in 2021
+@A.zero.2021	5.59263			11390	819	% of 2021 posts with zero reactions
+@A.medreact.2021	17			11390	819	median reactions per post, 2021
+@A.also2021.2021	819			11390	819	people posting in 2021 who also posted in 2021
+@A.new.2021	819			11390	819	people whose first post in the data is in 2021
+@A.postsBy2021cohort.2021	100			11390	819	% of 2021 posts written by people who posted in 2021
+2022  12159    910    313    10115        5         30        3.8        737        173         95.3         8090
+@A.posts.2022	12159			12159	910	posts in 2022
+@A.people.2022	910			12159	910	people with a post in 2022
+@A.people10.2022	313			10115	313	people with 10+ posts in 2022
+@A.posts10.2022	10115			10115	313	posts by people with 10+ posts in 2022
+@A.zero.2022	3.79965			12159	910	% of 2022 posts with zero reactions
+@A.medreact.2022	30			12159	910	median reactions per post, 2022
+@A.also2021.2022	737			12159	910	people posting in 2022 who also posted in 2021
+@A.new.2022	173			12159	910	people whose first post in the data is in 2022
+@A.postsBy2021cohort.2022	95.3450			12159	910	% of 2022 posts written by people who posted in 2021
+2023  16388   1007    407    14007        7         32        1.8        746        116         84.3         8859
+@A.posts.2023	16388			16388	1007	posts in 2023
+@A.people.2023	1007			16388	1007	people with a post in 2023
+@A.people10.2023	407			14007	407	people with 10+ posts in 2023
+@A.posts10.2023	14007			14007	407	posts by people with 10+ posts in 2023
+@A.zero.2023	1.80620			16388	1007	% of 2023 posts with zero reactions
+@A.medreact.2023	32			16388	1007	median reactions per post, 2023
+@A.also2021.2023	746			16388	1007	people posting in 2023 who also posted in 2021
+@A.new.2023	116			16388	1007	people whose first post in the data is in 2023
+@A.postsBy2021cohort.2023	84.2568			16388	1007	% of 2023 posts written by people who posted in 2021
+2024  20898   1117    551    18514        9         39        1.4        785         74         71.7         8340
+@A.posts.2024	20898			20898	1117	posts in 2024
+@A.people.2024	1117			20898	1117	people with a post in 2024
+@A.people10.2024	551			18514	551	people with 10+ posts in 2024
+@A.posts10.2024	18514			18514	551	posts by people with 10+ posts in 2024
+@A.zero.2024	1.42597			20898	1117	% of 2024 posts with zero reactions
+@A.medreact.2024	39			20898	1117	median reactions per post, 2024
+@A.also2021.2024	785			20898	1117	people posting in 2024 who also posted in 2021
+@A.new.2024	74			20898	1117	people whose first post in the data is in 2024
+@A.postsBy2021cohort.2024	71.6959			20898	1117	% of 2024 posts written by people who posted in 2021
+2025  30662   1207    851    28749       15         43        1.1        816         38         62.6         8097
+@A.posts.2025	30662			30662	1207	posts in 2025
+@A.people.2025	1207			30662	1207	people with a post in 2025
+@A.people10.2025	851			28749	851	people with 10+ posts in 2025
+@A.posts10.2025	28749			28749	851	posts by people with 10+ posts in 2025
+@A.zero.2025	1.12843			30662	1207	% of 2025 posts with zero reactions
+@A.medreact.2025	43			30662	1207	median reactions per post, 2025
+@A.also2021.2025	816			30662	1207	people posting in 2025 who also posted in 2021
+@A.new.2025	38			30662	1207	people whose first post in the data is in 2025
+@A.postsBy2021cohort.2025	62.5595			30662	1207	% of 2025 posts written by people who posted in 2021
+2026  33555   1209    877    31714       17         44        1.2        813          3         60.9         7807
+@A.posts.2026	33555			33555	1209	posts in 2026
+@A.people.2026	1209			33555	1209	people with a post in 2026
+@A.people10.2026	877			31714	877	people with 10+ posts in 2026
+@A.posts10.2026	31714			31714	877	posts by people with 10+ posts in 2026
+@A.zero.2026	1.18611			33555	1209	% of 2026 posts with zero reactions
+@A.medreact.2026	44			33555	1209	median reactions per post, 2026
+@A.also2021.2026	813			33555	1209	people posting in 2026 who also posted in 2021
+@A.new.2026	3			33555	1209	people whose first post in the data is in 2026
+@A.postsBy2021cohort.2026	60.9328			33555	1209	% of 2026 posts written by people who posted in 2021
+@A.balanced.people	266			48626	266	people with 5+ posts in every year 2021-2026
+@A.in2021.people	819			91402	819	people with 1+ post in 2021
+@A.later.people	404			33650	404	people whose first post is 2022 or later
+
+A2. share of posts (%) by year, ALL posts
+feature               2021    2022    2023    2024    2025    2026
+fmt: text only        25.0    30.2    25.2    23.0    24.4    20.7
+@A2.fmt: text only.2021	25.0307			11390	819	% of 2021 posts: fmt: text only (A2)
+@A2.fmt: text only.2022	30.1670			12159	910	% of 2022 posts: fmt: text only (A2)
+@A2.fmt: text only.2023	25.2136			16388	1007	% of 2023 posts: fmt: text only (A2)
+@A2.fmt: text only.2024	22.9974			20898	1117	% of 2024 posts: fmt: text only (A2)
+@A2.fmt: text only.2025	24.4276			30662	1207	% of 2025 posts: fmt: text only (A2)
+@A2.fmt: text only.2026	20.7480			33555	1209	% of 2026 posts: fmt: text only (A2)
+fmt: 1-2 images       25.2    29.3    32.1    39.3    42.6    48.2
+@A2.fmt: 1-2 images.2021	25.1800			11390	819	% of 2021 posts: fmt: 1-2 images (A2)
+@A2.fmt: 1-2 images.2022	29.2541			12159	910	% of 2022 posts: fmt: 1-2 images (A2)
+@A2.fmt: 1-2 images.2023	32.1211			16388	1007	% of 2023 posts: fmt: 1-2 images (A2)
+@A2.fmt: 1-2 images.2024	39.2621			20898	1117	% of 2024 posts: fmt: 1-2 images (A2)
+@A2.fmt: 1-2 images.2025	42.5869			30662	1207	% of 2025 posts: fmt: 1-2 images (A2)
+@A2.fmt: 1-2 images.2026	48.1955			33555	1209	% of 2026 posts: fmt: 1-2 images (A2)
+fmt: 3+ images         1.2     2.7     4.3     4.9     5.9     6.3
+@A2.fmt: 3+ images.2021	1.15013			11390	819	% of 2021 posts: fmt: 3+ images (A2)
+@A2.fmt: 3+ images.2022	2.73871			12159	910	% of 2022 posts: fmt: 3+ images (A2)
+@A2.fmt: 3+ images.2023	4.30193			16388	1007	% of 2023 posts: fmt: 3+ images (A2)
+@A2.fmt: 3+ images.2024	4.94306			20898	1117	% of 2024 posts: fmt: 3+ images (A2)
+@A2.fmt: 3+ images.2025	5.90307			30662	1207	% of 2025 posts: fmt: 3+ images (A2)
+@A2.fmt: 3+ images.2026	6.31203			33555	1209	% of 2026 posts: fmt: 3+ images (A2)
+fmt: video             4.3     4.5     6.7     8.9    11.6    12.1
+@A2.fmt: video.2021	4.28446			11390	819	% of 2021 posts: fmt: video (A2)
+@A2.fmt: video.2022	4.50695			12159	910	% of 2022 posts: fmt: video (A2)
+@A2.fmt: video.2023	6.73053			16388	1007	% of 2023 posts: fmt: video (A2)
+@A2.fmt: video.2024	8.85731			20898	1117	% of 2024 posts: fmt: video (A2)
+@A2.fmt: video.2025	11.6398			30662	1207	% of 2025 posts: fmt: video (A2)
+@A2.fmt: video.2026	12.0519			33555	1209	% of 2026 posts: fmt: video (A2)
+fmt: link card        44.4    33.3    31.6    23.9    15.4    12.7
+@A2.fmt: link card.2021	44.3547			11390	819	% of 2021 posts: fmt: link card (A2)
+@A2.fmt: link card.2022	33.3333			12159	910	% of 2022 posts: fmt: link card (A2)
+@A2.fmt: link card.2023	31.6329			16388	1007	% of 2023 posts: fmt: link card (A2)
+@A2.fmt: link card.2024	23.9401			20898	1117	% of 2024 posts: fmt: link card (A2)
+@A2.fmt: link card.2025	15.4426			30662	1207	% of 2025 posts: fmt: link card (A2)
+@A2.fmt: link card.2026	12.6926			33555	1209	% of 2026 posts: fmt: link card (A2)
+hashtags              55.5    53.3    47.8    36.7    25.9    17.7
+@A2.hashtags.2021	55.4697			11390	819	% of 2021 posts: hashtags (A2)
+@A2.hashtags.2022	53.2774			12159	910	% of 2022 posts: hashtags (A2)
+@A2.hashtags.2023	47.8338			16388	1007	% of 2023 posts: hashtags (A2)
+@A2.hashtags.2024	36.6829			20898	1117	% of 2024 posts: hashtags (A2)
+@A2.hashtags.2025	25.9083			30662	1207	% of 2025 posts: hashtags (A2)
+@A2.hashtags.2026	17.6606			33555	1209	% of 2026 posts: hashtags (A2)
+link in text           9.9     9.1    12.6    15.4    13.4    12.9
+@A2.link in text.2021	9.91220			11390	819	% of 2021 posts: link in text (A2)
+@A2.link in text.2022	9.11259			12159	910	% of 2022 posts: link in text (A2)
+@A2.link in text.2023	12.5824			16388	1007	% of 2023 posts: link in text (A2)
+@A2.link in text.2024	15.4321			20898	1117	% of 2024 posts: link in text (A2)
+@A2.link in text.2025	13.4368			30662	1207	% of 2025 posts: link in text (A2)
+@A2.link in text.2026	12.8535			33555	1209	% of 2026 posts: link in text (A2)
+any URL in text       30.8    25.3    30.7    29.2    24.5    22.2
+@A2.any URL in text.2021	30.8077			11390	819	% of 2021 posts: any URL in text (A2)
+@A2.any URL in text.2022	25.3475			12159	910	% of 2022 posts: any URL in text (A2)
+@A2.any URL in text.2023	30.6688			16388	1007	% of 2023 posts: any URL in text (A2)
+@A2.any URL in text.2024	29.1559			20898	1117	% of 2024 posts: any URL in text (A2)
+@A2.any URL in text.2025	24.4505			30662	1207	% of 2025 posts: any URL in text (A2)
+@A2.any URL in text.2026	22.2441			33555	1209	% of 2026 posts: any URL in text (A2)
+ends with ?            2.0     2.9     2.5     2.7     3.8     4.1
+@A2.ends with ?.2021	1.97542			11390	819	% of 2021 posts: ends with ? (A2)
+@A2.ends with ?.2022	2.88675			12159	910	% of 2022 posts: ends with ? (A2)
+@A2.ends with ?.2023	2.48352			16388	1007	% of 2023 posts: ends with ? (A2)
+@A2.ends with ?.2024	2.71318			20898	1117	% of 2024 posts: ends with ? (A2)
+@A2.ends with ?.2025	3.78318			30662	1207	% of 2025 posts: ends with ? (A2)
+@A2.ends with ?.2026	4.14245			33555	1209	% of 2026 posts: ends with ? (A2)
+len: <300             50.3    45.4    35.4    29.5    22.4    18.4
+@A2.len: <300.2021	50.3161			11390	819	% of 2021 posts: len: <300 (A2)
+@A2.len: <300.2022	45.3820			12159	910	% of 2022 posts: len: <300 (A2)
+@A2.len: <300.2023	35.3734			16388	1007	% of 2023 posts: len: <300 (A2)
+@A2.len: <300.2024	29.5100			20898	1117	% of 2024 posts: len: <300 (A2)
+@A2.len: <300.2025	22.3762			30662	1207	% of 2025 posts: len: <300 (A2)
+@A2.len: <300.2026	18.4026			33555	1209	% of 2026 posts: len: <300 (A2)
+len: 300-799          35.5    36.2    37.4    40.4    36.7    33.1
+@A2.len: 300-799.2021	35.4873			11390	819	% of 2021 posts: len: 300-799 (A2)
+@A2.len: 300-799.2022	36.1543			12159	910	% of 2022 posts: len: 300-799 (A2)
+@A2.len: 300-799.2023	37.4054			16388	1007	% of 2023 posts: len: 300-799 (A2)
+@A2.len: 300-799.2024	40.3531			20898	1117	% of 2024 posts: len: 300-799 (A2)
+@A2.len: 300-799.2025	36.7393			30662	1207	% of 2025 posts: len: 300-799 (A2)
+@A2.len: 300-799.2026	33.1247			33555	1209	% of 2026 posts: len: 300-799 (A2)
+len: 800-1499         12.5    13.4    18.1    21.1    29.3    33.3
+@A2.len: 800-1499.2021	12.5022			11390	819	% of 2021 posts: len: 800-1499 (A2)
+@A2.len: 800-1499.2022	13.4386			12159	910	% of 2022 posts: len: 800-1499 (A2)
+@A2.len: 800-1499.2023	18.1413			16388	1007	% of 2023 posts: len: 800-1499 (A2)
+@A2.len: 800-1499.2024	21.1025			20898	1117	% of 2024 posts: len: 800-1499 (A2)
+@A2.len: 800-1499.2025	29.2675			30662	1207	% of 2025 posts: len: 800-1499 (A2)
+@A2.len: 800-1499.2026	33.3095			33555	1209	% of 2026 posts: len: 800-1499 (A2)
+len: 1500+             1.7     5.0     9.1     9.0    11.6    15.2
+@A2.len: 1500+.2021	1.69447			11390	819	% of 2021 posts: len: 1500+ (A2)
+@A2.len: 1500+.2022	5.02508			12159	910	% of 2022 posts: len: 1500+ (A2)
+@A2.len: 1500+.2023	9.07981			16388	1007	% of 2023 posts: len: 1500+ (A2)
+@A2.len: 1500+.2024	9.03436			20898	1117	% of 2024 posts: len: 1500+ (A2)
+@A2.len: 1500+.2025	11.6170			30662	1207	% of 2025 posts: len: 1500+ (A2)
+@A2.len: 1500+.2026	15.1632			33555	1209	% of 2026 posts: len: 1500+ (A2)
+median length          298     335     434     511     662     776
+@A2.medlen.2021	298			11390	819	median characters per post, 2021
+@A2.medlen.2022	335			12159	910	median characters per post, 2022
+@A2.medlen.2023	434			16388	1007	median characters per post, 2023
+@A2.medlen.2024	511			20898	1117	median characters per post, 2024
+@A2.medlen.2025	662			30662	1207	median characters per post, 2025
+@A2.medlen.2026	776			33555	1209	median characters per post, 2026
+posts                11390   12159   16388   20898   30662   33555
+people                 819     910    1007    1117    1207    1209
+
+A3. share of posts (%) by year, BALANCED panel (same people every year)
+feature               2021    2022    2023    2024    2025    2026
+fmt: text only        28.9    31.6    26.4    23.5    24.2    21.3
+@A3.fmt: text only.2021	28.9385			7433	266	% of 2021 posts: fmt: text only (A3)
+@A3.fmt: text only.2022	31.5575			8090	266	% of 2022 posts: fmt: text only (A3)
+@A3.fmt: text only.2023	26.3687			8859	266	% of 2023 posts: fmt: text only (A3)
+@A3.fmt: text only.2024	23.4532			8340	266	% of 2024 posts: fmt: text only (A3)
+@A3.fmt: text only.2025	24.2188			8097	266	% of 2025 posts: fmt: text only (A3)
+@A3.fmt: text only.2026	21.2758			7807	266	% of 2026 posts: fmt: text only (A3)
+fmt: 1-2 images       26.3    30.5    31.4    38.2    37.9    43.5
+@A3.fmt: 1-2 images.2021	26.3285			7433	266	% of 2021 posts: fmt: 1-2 images (A3)
+@A3.fmt: 1-2 images.2022	30.4697			8090	266	% of 2022 posts: fmt: 1-2 images (A3)
+@A3.fmt: 1-2 images.2023	31.4370			8859	266	% of 2023 posts: fmt: 1-2 images (A3)
+@A3.fmt: 1-2 images.2024	38.1535			8340	266	% of 2024 posts: fmt: 1-2 images (A3)
+@A3.fmt: 1-2 images.2025	37.9400			8097	266	% of 2025 posts: fmt: 1-2 images (A3)
+@A3.fmt: 1-2 images.2026	43.4610			7807	266	% of 2026 posts: fmt: 1-2 images (A3)
+fmt: 3+ images         1.4     2.9     4.2     5.3     7.3     7.6
+@A3.fmt: 3+ images.2021	1.38571			7433	266	% of 2021 posts: fmt: 3+ images (A3)
+@A3.fmt: 3+ images.2022	2.94190			8090	266	% of 2022 posts: fmt: 3+ images (A3)
+@A3.fmt: 3+ images.2023	4.18783			8859	266	% of 2023 posts: fmt: 3+ images (A3)
+@A3.fmt: 3+ images.2024	5.26379			8340	266	% of 2024 posts: fmt: 3+ images (A3)
+@A3.fmt: 3+ images.2025	7.26195			8097	266	% of 2025 posts: fmt: 3+ images (A3)
+@A3.fmt: 3+ images.2026	7.62137			7807	266	% of 2026 posts: fmt: 3+ images (A3)
+fmt: video             5.1     5.4     6.3     7.6    11.1    10.6
+@A3.fmt: video.2021	5.09888			7433	266	% of 2021 posts: fmt: video (A3)
+@A3.fmt: video.2022	5.41409			8090	266	% of 2022 posts: fmt: video (A3)
+@A3.fmt: video.2023	6.30997			8859	266	% of 2023 posts: fmt: video (A3)
+@A3.fmt: video.2024	7.58993			8340	266	% of 2024 posts: fmt: video (A3)
+@A3.fmt: video.2025	11.1399			8097	266	% of 2025 posts: fmt: video (A3)
+@A3.fmt: video.2026	10.6443			7807	266	% of 2026 posts: fmt: video (A3)
+fmt: link card        38.2    29.6    31.7    25.5    19.4    17.0
+@A3.fmt: link card.2021	38.2484			7433	266	% of 2021 posts: fmt: link card (A3)
+@A3.fmt: link card.2022	29.6168			8090	266	% of 2022 posts: fmt: link card (A3)
+@A3.fmt: link card.2023	31.6966			8859	266	% of 2023 posts: fmt: link card (A3)
+@A3.fmt: link card.2024	25.5396			8340	266	% of 2024 posts: fmt: link card (A3)
+@A3.fmt: link card.2025	19.4393			8097	266	% of 2025 posts: fmt: link card (A3)
+@A3.fmt: link card.2026	16.9976			7807	266	% of 2026 posts: fmt: link card (A3)
+hashtags              55.6    52.7    47.3    39.4    31.6    25.7
+@A3.hashtags.2021	55.6034			7433	266	% of 2021 posts: hashtags (A3)
+@A3.hashtags.2022	52.6823			8090	266	% of 2022 posts: hashtags (A3)
+@A3.hashtags.2023	47.2965			8859	266	% of 2023 posts: hashtags (A3)
+@A3.hashtags.2024	39.4005			8340	266	% of 2024 posts: hashtags (A3)
+@A3.hashtags.2025	31.6413			8097	266	% of 2025 posts: hashtags (A3)
+@A3.hashtags.2026	25.6693			7807	266	% of 2026 posts: hashtags (A3)
+link in text           9.1     8.4    10.7    13.9    13.9    15.5
+@A3.link in text.2021	9.08112			7433	266	% of 2021 posts: link in text (A3)
+@A3.link in text.2022	8.35600			8090	266	% of 2022 posts: link in text (A3)
+@A3.link in text.2023	10.6558			8859	266	% of 2023 posts: link in text (A3)
+@A3.link in text.2024	13.9329			8340	266	% of 2024 posts: link in text (A3)
+@A3.link in text.2025	13.9187			8097	266	% of 2025 posts: link in text (A3)
+@A3.link in text.2026	15.5245			7807	266	% of 2026 posts: link in text (A3)
+any URL in text       25.9    21.6    27.9    27.7    27.4    28.1
+@A3.any URL in text.2021	25.9384			7433	266	% of 2021 posts: any URL in text (A3)
+@A3.any URL in text.2022	21.6440			8090	266	% of 2022 posts: any URL in text (A3)
+@A3.any URL in text.2023	27.8700			8859	266	% of 2023 posts: any URL in text (A3)
+@A3.any URL in text.2024	27.6739			8340	266	% of 2024 posts: any URL in text (A3)
+@A3.any URL in text.2025	27.4052			8097	266	% of 2025 posts: any URL in text (A3)
+@A3.any URL in text.2026	28.0517			7807	266	% of 2026 posts: any URL in text (A3)
+ends with ?            2.2     3.0     2.9     2.6     3.0     2.7
+@A3.ends with ?.2021	2.23328			7433	266	% of 2021 posts: ends with ? (A3)
+@A3.ends with ?.2022	3.00371			8090	266	% of 2022 posts: ends with ? (A3)
+@A3.ends with ?.2023	2.91229			8859	266	% of 2023 posts: ends with ? (A3)
+@A3.ends with ?.2024	2.62590			8340	266	% of 2024 posts: ends with ? (A3)
+@A3.ends with ?.2025	2.97641			8097	266	% of 2025 posts: ends with ? (A3)
+@A3.ends with ?.2026	2.72832			7807	266	% of 2026 posts: ends with ? (A3)
+len: <300             47.0    42.7    35.3    28.7    22.5    18.9
+@A3.len: <300.2021	46.9797			7433	266	% of 2021 posts: len: <300 (A3)
+@A3.len: <300.2022	42.7318			8090	266	% of 2022 posts: len: <300 (A3)
+@A3.len: <300.2023	35.2636			8859	266	% of 2023 posts: len: <300 (A3)
+@A3.len: <300.2024	28.6930			8340	266	% of 2024 posts: len: <300 (A3)
+@A3.len: <300.2025	22.4898			8097	266	% of 2025 posts: len: <300 (A3)
+@A3.len: <300.2026	18.8805			7807	266	% of 2026 posts: len: <300 (A3)
+len: 300-799          35.6    35.8    35.8    39.3    36.2    34.1
+@A3.len: 300-799.2021	35.5711			7433	266	% of 2021 posts: len: 300-799 (A3)
+@A3.len: 300-799.2022	35.8096			8090	266	% of 2022 posts: len: 300-799 (A3)
+@A3.len: 300-799.2023	35.7828			8859	266	% of 2023 posts: len: 300-799 (A3)
+@A3.len: 300-799.2024	39.3165			8340	266	% of 2024 posts: len: 300-799 (A3)
+@A3.len: 300-799.2025	36.1986			8097	266	% of 2025 posts: len: 300-799 (A3)
+@A3.len: 300-799.2026	34.1488			7807	266	% of 2026 posts: len: 300-799 (A3)
+len: 800-1499         15.4    15.4    19.2    23.0    28.5    31.4
+@A3.len: 800-1499.2021	15.3639			7433	266	% of 2021 posts: len: 800-1499 (A3)
+@A3.len: 800-1499.2022	15.3894			8090	266	% of 2022 posts: len: 800-1499 (A3)
+@A3.len: 800-1499.2023	19.1669			8859	266	% of 2023 posts: len: 800-1499 (A3)
+@A3.len: 800-1499.2024	22.9976			8340	266	% of 2024 posts: len: 800-1499 (A3)
+@A3.len: 800-1499.2025	28.5167			8097	266	% of 2025 posts: len: 800-1499 (A3)
+@A3.len: 800-1499.2026	31.3565			7807	266	% of 2026 posts: len: 800-1499 (A3)
+len: 1500+             2.1     6.1     9.8     9.0    12.8    15.6
+@A3.len: 1500+.2021	2.08530			7433	266	% of 2021 posts: len: 1500+ (A3)
+@A3.len: 1500+.2022	6.06922			8090	266	% of 2022 posts: len: 1500+ (A3)
+@A3.len: 1500+.2023	9.78666			8859	266	% of 2023 posts: len: 1500+ (A3)
+@A3.len: 1500+.2024	8.99281			8340	266	% of 2024 posts: len: 1500+ (A3)
+@A3.len: 1500+.2025	12.7949			8097	266	% of 2025 posts: len: 1500+ (A3)
+@A3.len: 1500+.2026	15.6142			7807	266	% of 2026 posts: len: 1500+ (A3)
+median length          323     362     449     520     657     752
+@A3.medlen.2021	323			7433	266	median characters per post, 2021
+@A3.medlen.2022	362			8090	266	median characters per post, 2022
+@A3.medlen.2023	449			8859	266	median characters per post, 2023
+@A3.medlen.2024	520			8340	266	median characters per post, 2024
+@A3.medlen.2025	657			8097	266	median characters per post, 2025
+@A3.medlen.2026	752			7807	266	median characters per post, 2026
+posts                 7433    8090    8859    8340    8097    7807
+people                 266     266     266     266     266     266
+
+A4. share of posts (%) by year, people who posted in 2021
+feature               2021    2022    2023    2024    2025    2026
+fmt: text only        25.0    30.0    25.7    22.8    24.9    21.4
+@A4.fmt: text only.2021	25.0307			11390	819	% of 2021 posts: fmt: text only (A4)
+@A4.fmt: text only.2022	30.0095			11593	737	% of 2022 posts: fmt: text only (A4)
+@A4.fmt: text only.2023	25.6590			13808	746	% of 2023 posts: fmt: text only (A4)
+@A4.fmt: text only.2024	22.7725			14983	785	% of 2024 posts: fmt: text only (A4)
+@A4.fmt: text only.2025	24.9453			19182	816	% of 2025 posts: fmt: text only (A4)
+@A4.fmt: text only.2026	21.3832			20446	813	% of 2026 posts: fmt: text only (A4)
+fmt: 1-2 images       25.2    29.3    31.7    37.4    39.7    45.8
+@A4.fmt: 1-2 images.2021	25.1800			11390	819	% of 2021 posts: fmt: 1-2 images (A4)
+@A4.fmt: 1-2 images.2022	29.3280			11593	737	% of 2022 posts: fmt: 1-2 images (A4)
+@A4.fmt: 1-2 images.2023	31.6773			13808	746	% of 2023 posts: fmt: 1-2 images (A4)
+@A4.fmt: 1-2 images.2024	37.3957			14983	785	% of 2024 posts: fmt: 1-2 images (A4)
+@A4.fmt: 1-2 images.2025	39.6987			19182	816	% of 2025 posts: fmt: 1-2 images (A4)
+@A4.fmt: 1-2 images.2026	45.8329			20446	813	% of 2026 posts: fmt: 1-2 images (A4)
+fmt: 3+ images         1.2     2.7     4.4     5.1     6.3     7.1
+@A4.fmt: 3+ images.2021	1.15013			11390	819	% of 2021 posts: fmt: 3+ images (A4)
+@A4.fmt: 3+ images.2022	2.69128			11593	737	% of 2022 posts: fmt: 3+ images (A4)
+@A4.fmt: 3+ images.2023	4.40324			13808	746	% of 2023 posts: fmt: 3+ images (A4)
+@A4.fmt: 3+ images.2024	5.13248			14983	785	% of 2024 posts: fmt: 3+ images (A4)
+@A4.fmt: 3+ images.2025	6.28193			19182	816	% of 2025 posts: fmt: 3+ images (A4)
+@A4.fmt: 3+ images.2026	7.08207			20446	813	% of 2026 posts: fmt: 3+ images (A4)
+fmt: video             4.3     4.5     5.6     8.2    11.2    10.7
+@A4.fmt: video.2021	4.28446			11390	819	% of 2021 posts: fmt: video (A4)
+@A4.fmt: video.2022	4.51134			11593	737	% of 2022 posts: fmt: video (A4)
+@A4.fmt: video.2023	5.56199			13808	746	% of 2023 posts: fmt: video (A4)
+@A4.fmt: video.2024	8.21598			14983	785	% of 2024 posts: fmt: video (A4)
+@A4.fmt: video.2025	11.1980			19182	816	% of 2025 posts: fmt: video (A4)
+@A4.fmt: video.2026	10.6671			20446	813	% of 2026 posts: fmt: video (A4)
+fmt: link card        44.4    33.5    32.7    26.5    17.9    15.0
+@A4.fmt: link card.2021	44.3547			11390	819	% of 2021 posts: fmt: link card (A4)
+@A4.fmt: link card.2022	33.4598			11593	737	% of 2022 posts: fmt: link card (A4)
+@A4.fmt: link card.2023	32.6984			13808	746	% of 2023 posts: fmt: link card (A4)
+@A4.fmt: link card.2024	26.4833			14983	785	% of 2024 posts: fmt: link card (A4)
+@A4.fmt: link card.2025	17.8761			19182	816	% of 2025 posts: fmt: link card (A4)
+@A4.fmt: link card.2026	15.0347			20446	813	% of 2026 posts: fmt: link card (A4)
+hashtags              55.5    53.5    48.8    38.5    28.2    20.6
+@A4.hashtags.2021	55.4697			11390	819	% of 2021 posts: hashtags (A4)
+@A4.hashtags.2022	53.5496			11593	737	% of 2022 posts: hashtags (A4)
+@A4.hashtags.2023	48.8195			13808	746	% of 2023 posts: hashtags (A4)
+@A4.hashtags.2024	38.4903			14983	785	% of 2024 posts: hashtags (A4)
+@A4.hashtags.2025	28.1618			19182	816	% of 2025 posts: hashtags (A4)
+@A4.hashtags.2026	20.6300			20446	813	% of 2026 posts: hashtags (A4)
+link in text           9.9     9.0    11.8    14.6    12.8    13.2
+@A4.link in text.2021	9.91220			11390	819	% of 2021 posts: link in text (A4)
+@A4.link in text.2022	9.01406			11593	737	% of 2022 posts: link in text (A4)
+@A4.link in text.2023	11.7685			13808	746	% of 2023 posts: link in text (A4)
+@A4.link in text.2024	14.5899			14983	785	% of 2024 posts: link in text (A4)
+@A4.link in text.2025	12.7932			19182	816	% of 2025 posts: link in text (A4)
+@A4.link in text.2026	13.1811			20446	813	% of 2026 posts: link in text (A4)
+any URL in text       30.8    25.3    30.4    29.7    25.7    24.5
+@A4.any URL in text.2021	30.8077			11390	819	% of 2021 posts: any URL in text (A4)
+@A4.any URL in text.2022	25.2566			11593	737	% of 2022 posts: any URL in text (A4)
+@A4.any URL in text.2023	30.4099			13808	746	% of 2023 posts: any URL in text (A4)
+@A4.any URL in text.2024	29.6670			14983	785	% of 2024 posts: any URL in text (A4)
+@A4.any URL in text.2025	25.6855			19182	816	% of 2025 posts: any URL in text (A4)
+@A4.any URL in text.2026	24.4938			20446	813	% of 2026 posts: any URL in text (A4)
+ends with ?            2.0     2.8     2.4     2.6     3.5     3.4
+@A4.ends with ?.2021	1.97542			11390	819	% of 2021 posts: ends with ? (A4)
+@A4.ends with ?.2022	2.78616			11593	737	% of 2022 posts: ends with ? (A4)
+@A4.ends with ?.2023	2.43337			13808	746	% of 2023 posts: ends with ? (A4)
+@A4.ends with ?.2024	2.64300			14983	785	% of 2024 posts: ends with ? (A4)
+@A4.ends with ?.2025	3.51371			19182	816	% of 2025 posts: ends with ? (A4)
+@A4.ends with ?.2026	3.41876			20446	813	% of 2026 posts: ends with ? (A4)
+len: <300             50.3    44.6    36.1    29.7    23.2    18.6
+@A4.len: <300.2021	50.3161			11390	819	% of 2021 posts: len: <300 (A4)
+@A4.len: <300.2022	44.6390			11593	737	% of 2022 posts: len: <300 (A4)
+@A4.len: <300.2023	36.1312			13808	746	% of 2023 posts: len: <300 (A4)
+@A4.len: <300.2024	29.7404			14983	785	% of 2024 posts: len: <300 (A4)
+@A4.len: <300.2025	23.1936			19182	816	% of 2025 posts: len: <300 (A4)
+@A4.len: <300.2026	18.6393			20446	813	% of 2026 posts: len: <300 (A4)
+len: 300-799          35.5    36.4    36.9    40.4    37.1    33.6
+@A4.len: 300-799.2021	35.4873			11390	819	% of 2021 posts: len: 300-799 (A4)
+@A4.len: 300-799.2022	36.4185			11593	737	% of 2022 posts: len: 300-799 (A4)
+@A4.len: 300-799.2023	36.8989			13808	746	% of 2023 posts: len: 300-799 (A4)
+@A4.len: 300-799.2024	40.3657			14983	785	% of 2024 posts: len: 300-799 (A4)
+@A4.len: 300-799.2025	37.0712			19182	816	% of 2025 posts: len: 300-799 (A4)
+@A4.len: 300-799.2026	33.6203			20446	813	% of 2026 posts: len: 300-799 (A4)
+len: 800-1499         12.5    13.7    18.2    21.2    28.2    32.6
+@A4.len: 800-1499.2021	12.5022			11390	819	% of 2021 posts: len: 800-1499 (A4)
+@A4.len: 800-1499.2022	13.7324			11593	737	% of 2022 posts: len: 800-1499 (A4)
+@A4.len: 800-1499.2023	18.2430			13808	746	% of 2023 posts: len: 800-1499 (A4)
+@A4.len: 800-1499.2024	21.2040			14983	785	% of 2024 posts: len: 800-1499 (A4)
+@A4.len: 800-1499.2025	28.1827			19182	816	% of 2025 posts: len: 800-1499 (A4)
+@A4.len: 800-1499.2026	32.5883			20446	813	% of 2026 posts: len: 800-1499 (A4)
+len: 1500+             1.7     5.2     8.7     8.7    11.6    15.2
+@A4.len: 1500+.2021	1.69447			11390	819	% of 2021 posts: len: 1500+ (A4)
+@A4.len: 1500+.2022	5.21004			11593	737	% of 2022 posts: len: 1500+ (A4)
+@A4.len: 1500+.2023	8.72683			13808	746	% of 2023 posts: len: 1500+ (A4)
+@A4.len: 1500+.2024	8.68985			14983	785	% of 2024 posts: len: 1500+ (A4)
+@A4.len: 1500+.2025	11.5525			19182	816	% of 2025 posts: len: 1500+ (A4)
+@A4.len: 1500+.2026	15.1521			20446	813	% of 2026 posts: len: 1500+ (A4)
+median length          298     341     430     501     642     765
+@A4.medlen.2021	298			11390	819	median characters per post, 2021
+@A4.medlen.2022	341			11593	737	median characters per post, 2022
+@A4.medlen.2023	430			13808	746	median characters per post, 2023
+@A4.medlen.2024	501			14983	785	median characters per post, 2024
+@A4.medlen.2025	642			19182	816	median characters per post, 2025
+@A4.medlen.2026	765			20446	813	median characters per post, 2026
+posts                11390   11593   13808   14983   19182   20446
+people                 819     737     746     785     816     813
+
+A5. PERSON-WEIGHTED: mean across people (10+ posts that year) of each person's share (%)
+feature               2021    2022    2023    2024    2025    2026
+fmt: text only        22.0    25.0    21.4    20.4    22.2    19.8
+@A5.fmt: text only.2021	21.9962			9479	269	mean person share (%) of fmt: text only, 2021, people with 10+ posts
+@A5.fmt: text only.2022	24.9791			10115	313	mean person share (%) of fmt: text only, 2022, people with 10+ posts
+@A5.fmt: text only.2023	21.4067			14007	407	mean person share (%) of fmt: text only, 2023, people with 10+ posts
+@A5.fmt: text only.2024	20.4166			18514	551	mean person share (%) of fmt: text only, 2024, people with 10+ posts
+@A5.fmt: text only.2025	22.1937			28749	851	mean person share (%) of fmt: text only, 2025, people with 10+ posts
+@A5.fmt: text only.2026	19.7922			31714	877	mean person share (%) of fmt: text only, 2026, people with 10+ posts
+fmt: 1-2 images       26.1    30.2    32.5    38.3    40.8    45.0
+@A5.fmt: 1-2 images.2021	26.0758			9479	269	mean person share (%) of fmt: 1-2 images, 2021, people with 10+ posts
+@A5.fmt: 1-2 images.2022	30.2004			10115	313	mean person share (%) of fmt: 1-2 images, 2022, people with 10+ posts
+@A5.fmt: 1-2 images.2023	32.5025			14007	407	mean person share (%) of fmt: 1-2 images, 2023, people with 10+ posts
+@A5.fmt: 1-2 images.2024	38.2666			18514	551	mean person share (%) of fmt: 1-2 images, 2024, people with 10+ posts
+@A5.fmt: 1-2 images.2025	40.7619			28749	851	mean person share (%) of fmt: 1-2 images, 2025, people with 10+ posts
+@A5.fmt: 1-2 images.2026	44.9812			31714	877	mean person share (%) of fmt: 1-2 images, 2026, people with 10+ posts
+fmt: 3+ images         1.6     3.6     5.2     5.8     7.6     7.9
+@A5.fmt: 3+ images.2021	1.59284			9479	269	mean person share (%) of fmt: 3+ images, 2021, people with 10+ posts
+@A5.fmt: 3+ images.2022	3.58000			10115	313	mean person share (%) of fmt: 3+ images, 2022, people with 10+ posts
+@A5.fmt: 3+ images.2023	5.19740			14007	407	mean person share (%) of fmt: 3+ images, 2023, people with 10+ posts
+@A5.fmt: 3+ images.2024	5.76491			18514	551	mean person share (%) of fmt: 3+ images, 2024, people with 10+ posts
+@A5.fmt: 3+ images.2025	7.56517			28749	851	mean person share (%) of fmt: 3+ images, 2025, people with 10+ posts
+@A5.fmt: 3+ images.2026	7.87579			31714	877	mean person share (%) of fmt: 3+ images, 2026, people with 10+ posts
+fmt: video             4.1     4.6     4.6     8.5    10.2    10.9
+@A5.fmt: video.2021	4.07922			9479	269	mean person share (%) of fmt: video, 2021, people with 10+ posts
+@A5.fmt: video.2022	4.56002			10115	313	mean person share (%) of fmt: video, 2022, people with 10+ posts
+@A5.fmt: video.2023	4.55626			14007	407	mean person share (%) of fmt: video, 2023, people with 10+ posts
+@A5.fmt: video.2024	8.47604			18514	551	mean person share (%) of fmt: video, 2024, people with 10+ posts
+@A5.fmt: video.2025	10.2225			28749	851	mean person share (%) of fmt: video, 2025, people with 10+ posts
+@A5.fmt: video.2026	10.9398			31714	877	mean person share (%) of fmt: video, 2026, people with 10+ posts
+fmt: link card        46.3    36.7    36.3    27.1    19.3    16.4
+@A5.fmt: link card.2021	46.2560			9479	269	mean person share (%) of fmt: link card, 2021, people with 10+ posts
+@A5.fmt: link card.2022	36.6805			10115	313	mean person share (%) of fmt: link card, 2022, people with 10+ posts
+@A5.fmt: link card.2023	36.3372			14007	407	mean person share (%) of fmt: link card, 2023, people with 10+ posts
+@A5.fmt: link card.2024	27.0758			18514	551	mean person share (%) of fmt: link card, 2024, people with 10+ posts
+@A5.fmt: link card.2025	19.2568			28749	851	mean person share (%) of fmt: link card, 2025, people with 10+ posts
+@A5.fmt: link card.2026	16.4111			31714	877	mean person share (%) of fmt: link card, 2026, people with 10+ posts
+hashtags              57.6    58.7    49.1    38.8    31.1    22.3
+@A5.hashtags.2021	57.6351			9479	269	mean person share (%) of hashtags, 2021, people with 10+ posts
+@A5.hashtags.2022	58.6992			10115	313	mean person share (%) of hashtags, 2022, people with 10+ posts
+@A5.hashtags.2023	49.1046			14007	407	mean person share (%) of hashtags, 2023, people with 10+ posts
+@A5.hashtags.2024	38.7647			18514	551	mean person share (%) of hashtags, 2024, people with 10+ posts
+@A5.hashtags.2025	31.1141			28749	851	mean person share (%) of hashtags, 2025, people with 10+ posts
+@A5.hashtags.2026	22.3086			31714	877	mean person share (%) of hashtags, 2026, people with 10+ posts
+link in text          11.3    10.7    11.6    15.6    14.2    13.7
+@A5.link in text.2021	11.3425			9479	269	mean person share (%) of link in text, 2021, people with 10+ posts
+@A5.link in text.2022	10.6686			10115	313	mean person share (%) of link in text, 2022, people with 10+ posts
+@A5.link in text.2023	11.6317			14007	407	mean person share (%) of link in text, 2023, people with 10+ posts
+@A5.link in text.2024	15.5909			18514	551	mean person share (%) of link in text, 2024, people with 10+ posts
+@A5.link in text.2025	14.2139			28749	851	mean person share (%) of link in text, 2025, people with 10+ posts
+@A5.link in text.2026	13.6565			31714	877	mean person share (%) of link in text, 2026, people with 10+ posts
+any URL in text       33.0    30.2    32.3    31.2    28.0    26.5
+@A5.any URL in text.2021	33.0045			9479	269	mean person share (%) of any URL in text, 2021, people with 10+ posts
+@A5.any URL in text.2022	30.2155			10115	313	mean person share (%) of any URL in text, 2022, people with 10+ posts
+@A5.any URL in text.2023	32.3300			14007	407	mean person share (%) of any URL in text, 2023, people with 10+ posts
+@A5.any URL in text.2024	31.2441			18514	551	mean person share (%) of any URL in text, 2024, people with 10+ posts
+@A5.any URL in text.2025	27.9932			28749	851	mean person share (%) of any URL in text, 2025, people with 10+ posts
+@A5.any URL in text.2026	26.4547			31714	877	mean person share (%) of any URL in text, 2026, people with 10+ posts
+ends with ?            1.9     2.9     2.0     2.2     2.8     3.4
+@A5.ends with ?.2021	1.92622			9479	269	mean person share (%) of ends with ?, 2021, people with 10+ posts
+@A5.ends with ?.2022	2.91770			10115	313	mean person share (%) of ends with ?, 2022, people with 10+ posts
+@A5.ends with ?.2023	2.00800			14007	407	mean person share (%) of ends with ?, 2023, people with 10+ posts
+@A5.ends with ?.2024	2.20022			18514	551	mean person share (%) of ends with ?, 2024, people with 10+ posts
+@A5.ends with ?.2025	2.82363			28749	851	mean person share (%) of ends with ?, 2025, people with 10+ posts
+@A5.ends with ?.2026	3.39592			31714	877	mean person share (%) of ends with ?, 2026, people with 10+ posts
+len: <300             48.2    44.1    35.1    29.1    22.4    18.4
+@A5.len: <300.2021	48.1994			9479	269	mean person share (%) of len: <300, 2021, people with 10+ posts
+@A5.len: <300.2022	44.0797			10115	313	mean person share (%) of len: <300, 2022, people with 10+ posts
+@A5.len: <300.2023	35.1078			14007	407	mean person share (%) of len: <300, 2023, people with 10+ posts
+@A5.len: <300.2024	29.1374			18514	551	mean person share (%) of len: <300, 2024, people with 10+ posts
+@A5.len: <300.2025	22.3963			28749	851	mean person share (%) of len: <300, 2025, people with 10+ posts
+@A5.len: <300.2026	18.3881			31714	877	mean person share (%) of len: <300, 2026, people with 10+ posts
+len: 300-799          38.0    38.1    39.7    41.0    39.1    36.0
+@A5.len: 300-799.2021	38.0422			9479	269	mean person share (%) of len: 300-799, 2021, people with 10+ posts
+@A5.len: 300-799.2022	38.0614			10115	313	mean person share (%) of len: 300-799, 2022, people with 10+ posts
+@A5.len: 300-799.2023	39.7227			14007	407	mean person share (%) of len: 300-799, 2023, people with 10+ posts
+@A5.len: 300-799.2024	40.9805			18514	551	mean person share (%) of len: 300-799, 2024, people with 10+ posts
+@A5.len: 300-799.2025	39.0645			28749	851	mean person share (%) of len: 300-799, 2025, people with 10+ posts
+@A5.len: 300-799.2026	35.9540			31714	877	mean person share (%) of len: 300-799, 2026, people with 10+ posts
+len: 800-1499         12.1    13.1    17.0    20.8    27.9    31.4
+@A5.len: 800-1499.2021	12.0920			9479	269	mean person share (%) of len: 800-1499, 2021, people with 10+ posts
+@A5.len: 800-1499.2022	13.1171			10115	313	mean person share (%) of len: 800-1499, 2022, people with 10+ posts
+@A5.len: 800-1499.2023	17.0303			14007	407	mean person share (%) of len: 800-1499, 2023, people with 10+ posts
+@A5.len: 800-1499.2024	20.7857			18514	551	mean person share (%) of len: 800-1499, 2024, people with 10+ posts
+@A5.len: 800-1499.2025	27.9430			28749	851	mean person share (%) of len: 800-1499, 2025, people with 10+ posts
+@A5.len: 800-1499.2026	31.3987			31714	877	mean person share (%) of len: 800-1499, 2026, people with 10+ posts
+len: 1500+             1.7     4.7     8.1     9.1    10.6    14.3
+@A5.len: 1500+.2021	1.66651			9479	269	mean person share (%) of len: 1500+, 2021, people with 10+ posts
+@A5.len: 1500+.2022	4.74181			10115	313	mean person share (%) of len: 1500+, 2022, people with 10+ posts
+@A5.len: 1500+.2023	8.13924			14007	407	mean person share (%) of len: 1500+, 2023, people with 10+ posts
+@A5.len: 1500+.2024	9.09640			18514	551	mean person share (%) of len: 1500+, 2024, people with 10+ posts
+@A5.len: 1500+.2025	10.5962			28749	851	mean person share (%) of len: 1500+, 2025, people with 10+ posts
+@A5.len: 1500+.2026	14.2592			31714	877	mean person share (%) of len: 1500+, 2026, people with 10+ posts
+
+A6 (EXPLORATORY). data-quality probe: among TEXT-ONLY posts, % with a URL in the text; among link-card posts, % with a URL in the text
+text only w/ URL       7.3     4.7     9.1     7.7     6.0     5.9
+link card w/ URL      47.1    48.7    57.2    57.3    71.3    74.0

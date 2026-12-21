@@ -1,0 +1,986 @@
+[
+ {
+  "id": "n_all_rows",
+  "text": "own rows used as neighbours (originals + quote reposts, any read age)",
+  "value": 229559,
+  "lo": null,
+  "hi": null,
+  "n_posts": 229559,
+  "n_people": 24978,
+  "companies": 748,
+  "originals": 179407,
+  "quote_reposts": 50152,
+  "source": "out/s1-timing.txt:2"
+ },
+ {
+  "id": "n_all_people",
+  "text": "tracked people with any own row",
+  "value": 24978,
+  "lo": null,
+  "hi": null,
+  "n_posts": 229559,
+  "n_people": 24978,
+  "source": "out/s1-timing.txt:2"
+ },
+ {
+  "id": "n_orig",
+  "text": "original posts among all own rows, used as neighbours",
+  "value": 179407,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:2"
+ },
+ {
+  "id": "n_orig_people",
+  "text": "tracked people with at least one original post",
+  "value": 21258,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:2"
+ },
+ {
+  "id": "n_focal",
+  "text": "focal posts in the timing test",
+  "value": 88868,
+  "lo": null,
+  "hi": null,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "companies": 586,
+  "source": "out/s1-timing.txt:3"
+ },
+ {
+  "id": "n_focal_people",
+  "text": "people in the timing test",
+  "value": 2303,
+  "lo": null,
+  "hi": null,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:3"
+ },
+ {
+  "id": "n_focal_companies",
+  "text": "companies in the timing test",
+  "value": 586,
+  "lo": null,
+  "hi": null,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:3"
+ },
+ {
+  "id": "share_own24",
+  "text": "share of focal posts with an own original within 24h (percent)",
+  "value": 35.952198766710175,
+  "lo": null,
+  "hi": null,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:4"
+ },
+ {
+  "id": "share_mate24",
+  "text": "share of focal posts with a teammate original within 24h (percent)",
+  "value": 58.61614979520187,
+  "lo": null,
+  "hi": null,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:5"
+ },
+ {
+  "id": "own24",
+  "text": "own original within 24h (main model)",
+  "value": 0.8755341317715634,
+  "lo": 0.8614425644491469,
+  "hi": 0.8898562104220673,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "holm_p": 2.065931552628581e-57,
+  "source": "out/s1-timing.txt:10"
+ },
+ {
+  "id": "mate24",
+  "text": "teammate original within 24h (main model)",
+  "value": 1.0132973948437003,
+  "lo": 0.9938959536035072,
+  "hi": 1.0330775637775034,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "holm_p": 0.18048824144174205,
+  "source": "out/s1-timing.txt:11"
+ },
+ {
+  "id": "ownq24",
+  "text": "own quote repost within 24h (main model)",
+  "value": 0.956231816151154,
+  "lo": 0.935342287617147,
+  "hi": 0.9775878823453849,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "holm_p": 0.00014290191093341973,
+  "source": "out/s1-timing.txt:12"
+ },
+ {
+  "id": "mateq24",
+  "text": "teammate quote repost within 24h (main model)",
+  "value": 1.039721382909341,
+  "lo": 1.0237718808197842,
+  "hi": 1.0559193647839658,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "holm_p": 0.0000023594735059919535,
+  "source": "out/s1-timing.txt:13"
+ },
+ {
+  "id": "own24_pcl",
+  "text": "own original within 24h, clustered by person",
+  "value": 0.8755341317715634,
+  "lo": 0.8622205957810154,
+  "hi": 0.8890532418825151,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:14"
+ },
+ {
+  "id": "mate24_pcl",
+  "text": "teammate original within 24h, clustered by person",
+  "value": 1.0132973948437003,
+  "lo": 0.9970340587594017,
+  "hi": 1.0298260138421251,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:14"
+ },
+ {
+  "id": "own24_noctl",
+  "text": "own original within 24h, no trait controls",
+  "value": 0.8553231355477695,
+  "lo": 0.8404317668838418,
+  "hi": 0.8704783600884297,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:17"
+ },
+ {
+  "id": "mate24_noctl",
+  "text": "teammate original within 24h, no trait controls",
+  "value": 1.0172466950713195,
+  "lo": 0.9960795880921176,
+  "hi": 1.0388636119083132,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:17"
+ },
+ {
+  "id": "own24_pm",
+  "text": "own original within 24h, person x month effects",
+  "value": 0.9341290094532742,
+  "lo": 0.920830863976615,
+  "hi": 0.9476191996148332,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:18"
+ },
+ {
+  "id": "mate24_pm",
+  "text": "teammate original within 24h, person x month effects",
+  "value": 1.0166114297448687,
+  "lo": 0.9993584442884729,
+  "hi": 1.0341622718000252,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:18"
+ },
+ {
+  "id": "own24_pw",
+  "text": "own original within 24h, person x week effects",
+  "value": 0.9575521397081672,
+  "lo": 0.9392976958163436,
+  "hi": 0.976161343037051,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:19"
+ },
+ {
+  "id": "mate24_pw",
+  "text": "teammate original within 24h, person x week effects",
+  "value": 1.012750240859389,
+  "lo": 0.98754969522417,
+  "hi": 1.0385938604618057,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:19"
+ },
+ {
+  "id": "own24_cw",
+  "text": "own original within 24h, person + company x week effects",
+  "value": 0.9128637296168547,
+  "lo": 0.89756924356345,
+  "hi": 0.9284188321132975,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:20"
+ },
+ {
+  "id": "mate24_cw",
+  "text": "teammate original within 24h, person + company x week effects",
+  "value": 1.0353504722086075,
+  "lo": 1.0114430584300134,
+  "hi": 1.059822983971529,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:20"
+ },
+ {
+  "id": "own24_h0",
+  "text": "own original within 24h, company half 0",
+  "value": 0.8775601663419541,
+  "lo": 0.8611373834391102,
+  "hi": 0.8942961487452038,
+  "n_posts": 43078,
+  "n_people": 1082,
+  "source": "out/s1-timing.txt:21"
+ },
+ {
+  "id": "mate24_h0",
+  "text": "teammate original within 24h, company half 0",
+  "value": 1.0061473480586882,
+  "lo": 0.9809771868617494,
+  "hi": 1.0319633316286292,
+  "n_posts": 43078,
+  "n_people": 1082,
+  "source": "out/s1-timing.txt:21"
+ },
+ {
+  "id": "own24_h1",
+  "text": "own original within 24h, company half 1",
+  "value": 0.8739447297712788,
+  "lo": 0.8517267654391811,
+  "hi": 0.8967422672236456,
+  "n_posts": 45790,
+  "n_people": 1223,
+  "source": "out/s1-timing.txt:22"
+ },
+ {
+  "id": "mate24_h1",
+  "text": "teammate original within 24h, company half 1",
+  "value": 1.0221426806602798,
+  "lo": 0.9932009735324537,
+  "hi": 1.0519277442021595,
+  "n_posts": 45790,
+  "n_people": 1223,
+  "source": "out/s1-timing.txt:22"
+ },
+ {
+  "id": "own24_y25",
+  "text": "own original within 24h, 2025 posts",
+  "value": 0.8766559314618945,
+  "lo": 0.8518039757201881,
+  "hi": 0.9022329597810862,
+  "n_posts": 26349,
+  "n_people": 1527,
+  "source": "out/s1-timing.txt:23"
+ },
+ {
+  "id": "mate24_y25",
+  "text": "teammate original within 24h, 2025 posts",
+  "value": 1.0205389690669462,
+  "lo": 0.9936725446472486,
+  "hi": 1.0481317945178361,
+  "n_posts": 26349,
+  "n_people": 1527,
+  "source": "out/s1-timing.txt:23"
+ },
+ {
+  "id": "own24_y26",
+  "text": "own original within 24h, 2026 posts",
+  "value": 0.8916366530110851,
+  "lo": 0.8765566861077547,
+  "hi": 0.9069760502574951,
+  "n_posts": 62519,
+  "n_people": 2282,
+  "source": "out/s1-timing.txt:24"
+ },
+ {
+  "id": "mate24_y26",
+  "text": "teammate original within 24h, 2026 posts",
+  "value": 1.0058801253668777,
+  "lo": 0.9839416185802644,
+  "hi": 1.0283077852403586,
+  "n_posts": 62519,
+  "n_people": 2282,
+  "source": "out/s1-timing.txt:24"
+ },
+ {
+  "id": "own24_team2",
+  "text": "own original within 24h, companies with 2+ tracked people",
+  "value": 0.8749032296597793,
+  "lo": 0.8603442269775112,
+  "hi": 0.8897086041458623,
+  "n_posts": 84287,
+  "n_people": 2210,
+  "source": "out/s1-timing.txt:25"
+ },
+ {
+  "id": "mate24_team2",
+  "text": "teammate original within 24h, companies with 2+ tracked people",
+  "value": 1.013293069394535,
+  "lo": 0.9938575299310969,
+  "hi": 1.0331086836502432,
+  "n_posts": 84287,
+  "n_people": 2210,
+  "source": "out/s1-timing.txt:25"
+ },
+ {
+  "id": "own24_team5",
+  "text": "own original within 24h, companies with 5+ tracked people",
+  "value": 0.8768317525171475,
+  "lo": 0.8617279738258162,
+  "hi": 0.8922002599136918,
+  "n_posts": 78482,
+  "n_people": 2077,
+  "source": "out/s1-timing.txt:26"
+ },
+ {
+  "id": "mate24_team5",
+  "text": "teammate original within 24h, companies with 5+ tracked people",
+  "value": 1.0139994009652105,
+  "lo": 0.9942299417357062,
+  "hi": 1.0341619599212675,
+  "n_posts": 78482,
+  "n_people": 2077,
+  "source": "out/s1-timing.txt:26"
+ },
+ {
+  "id": "own24_text",
+  "text": "own original within 24h, text-only focal posts",
+  "value": 0.8689393947860167,
+  "lo": 0.8424149616949115,
+  "hi": 0.8962989810769046,
+  "n_posts": 19515,
+  "n_people": 1852,
+  "source": "out/s1-timing.txt:27"
+ },
+ {
+  "id": "mate24_text",
+  "text": "teammate original within 24h, text-only focal posts",
+  "value": 1.017104491093931,
+  "lo": 0.9803507210977132,
+  "hi": 1.0552361757281088,
+  "n_posts": 19515,
+  "n_people": 1852,
+  "source": "out/s1-timing.txt:27"
+ },
+ {
+  "id": "own24_nonocc",
+  "text": "own original within 24h, focal posts outside the occasion topics",
+  "value": 0.8780125288978178,
+  "lo": 0.8622474225534049,
+  "hi": 0.8940658803231085,
+  "n_posts": 46582,
+  "n_people": 2190,
+  "source": "out/s1-timing.txt:28"
+ },
+ {
+  "id": "mate24_nonocc",
+  "text": "teammate original within 24h, focal posts outside the occasion topics",
+  "value": 1.0015748496244619,
+  "lo": 0.9783272826264338,
+  "hi": 1.0253748384765315,
+  "n_posts": 46582,
+  "n_people": 2190,
+  "source": "out/s1-timing.txt:28"
+ },
+ {
+  "id": "own24_insight",
+  "text": "own original within 24h, focal posts labeled industry insight",
+  "value": 0.8789649669819674,
+  "lo": 0.8595879203631641,
+  "hi": 0.8987788158484206,
+  "n_posts": 31538,
+  "n_people": 2057,
+  "source": "out/s1-timing.txt:29"
+ },
+ {
+  "id": "mate24_insight",
+  "text": "teammate original within 24h, focal posts labeled industry insight",
+  "value": 1.0049800942195508,
+  "lo": 0.9786760990653525,
+  "hi": 1.0319910650133226,
+  "n_posts": 31538,
+  "n_people": 2057,
+  "source": "out/s1-timing.txt:29"
+ },
+ {
+  "id": "own24_age30",
+  "text": "own original within 24h, counts read 30+ days after posting",
+  "value": 0.8801326132282146,
+  "lo": 0.8665646535459723,
+  "hi": 0.8939130089118397,
+  "n_posts": 79678,
+  "n_people": 2222,
+  "source": "out/s1-timing.txt:30"
+ },
+ {
+  "id": "mate24_age30",
+  "text": "teammate original within 24h, counts read 30+ days after posting",
+  "value": 1.0092114266667225,
+  "lo": 0.9899461810882513,
+  "hi": 1.0288515913006828,
+  "n_posts": 79678,
+  "n_people": 2222,
+  "source": "out/s1-timing.txt:30"
+ },
+ {
+  "id": "own24_comments",
+  "text": "own original within 24h, COMMENTS as the outcome",
+  "value": 0.93077804722491,
+  "lo": 0.9085979456993417,
+  "hi": 0.953499594949001,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:31"
+ },
+ {
+  "id": "mate24_comments",
+  "text": "teammate original within 24h, COMMENTS as the outcome",
+  "value": 1.0280281064945087,
+  "lo": 1.0065979158190166,
+  "hi": 1.049914539990665,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:31"
+ },
+ {
+  "id": "own24_reposts",
+  "text": "own original within 24h, REPOSTS as the outcome",
+  "value": 0.9490485071989898,
+  "lo": 0.9385884574159937,
+  "hi": 0.9596251284575866,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:32"
+ },
+ {
+  "id": "mate24_reposts",
+  "text": "teammate original within 24h, REPOSTS as the outcome",
+  "value": 0.9936369546129326,
+  "lo": 0.980264590680288,
+  "hi": 1.0071917388011358,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:32"
+ },
+ {
+  "id": "own24_withquotes",
+  "text": "own post of any kind within 24h, quote reposts counted as posts",
+  "value": 0.8789911836115082,
+  "lo": 0.8673540310257293,
+  "hi": 0.8907844700428227,
+  "n_posts": 120324,
+  "n_people": 2740,
+  "source": "out/s1-timing.txt:33"
+ },
+ {
+  "id": "mate24_withquotes",
+  "text": "teammate post of any kind within 24h, quote reposts counted as posts",
+  "value": 1.0198627697580633,
+  "lo": 1.0036059903732242,
+  "hi": 1.0363828824415298,
+  "n_posts": 120324,
+  "n_people": 2740,
+  "source": "out/s1-timing.txt:33"
+ },
+ {
+  "id": "own_next",
+  "text": "own NEXT original within 24h",
+  "value": 0.8991231099629934,
+  "lo": 0.8851095808059133,
+  "hi": 0.9133585088226448,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:36"
+ },
+ {
+  "id": "own_prev",
+  "text": "own PREVIOUS original within 24h",
+  "value": 0.8961002999487511,
+  "lo": 0.8800724332636441,
+  "hi": 0.9124200659148329,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:37"
+ },
+ {
+  "id": "mate_next",
+  "text": "teammate NEXT original within 24h",
+  "value": 1.010412098400219,
+  "lo": 0.9929019302763818,
+  "hi": 1.0282310643804966,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:38"
+ },
+ {
+  "id": "mate_prev",
+  "text": "teammate PREVIOUS original within 24h",
+  "value": 0.9938102906551386,
+  "lo": 0.9773840040522995,
+  "hi": 1.0105126436663083,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:39"
+ },
+ {
+  "id": "gap_own_u10",
+  "text": "nearest own original under 10 minutes",
+  "value": 0.6712607019819785,
+  "lo": 0.6205093310476933,
+  "hi": 0.7261630204086413,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "share_pct": 3.0235855426025116,
+  "source": "out/s1-timing.txt:41"
+ },
+ {
+  "id": "gap_own_0",
+  "text": "nearest own original 10 minutes to 6h",
+  "value": 0.7261083494789952,
+  "lo": 0.7009682799404787,
+  "hi": 0.7521500619512761,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "share_pct": 9.19228518701895,
+  "source": "out/s1-timing.txt:42"
+ },
+ {
+  "id": "gap_own_1",
+  "text": "nearest own original 6-24h",
+  "value": 0.7701609174488102,
+  "lo": 0.7504283652038803,
+  "hi": 0.7904123381642745,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "share_pct": 23.736328037088715,
+  "source": "out/s1-timing.txt:43"
+ },
+ {
+  "id": "gap_own_2",
+  "text": "nearest own original 1-2 days",
+  "value": 0.8131624072571979,
+  "lo": 0.7930543371783066,
+  "hi": 0.8337803219499352,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "share_pct": 20.60359184408336,
+  "source": "out/s1-timing.txt:44"
+ },
+ {
+  "id": "gap_own_3",
+  "text": "nearest own original 2-4 days",
+  "value": 0.8559951515550338,
+  "lo": 0.8358181582966859,
+  "hi": 0.8766592257087968,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "share_pct": 15.45663230859252,
+  "source": "out/s1-timing.txt:45"
+ },
+ {
+  "id": "gap_own_4",
+  "text": "nearest own original 4-7 days",
+  "value": 0.9006677278672438,
+  "lo": 0.87984471641187,
+  "hi": 0.9219835510631242,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "share_pct": 11.8771661340415,
+  "source": "out/s1-timing.txt:46"
+ },
+ {
+  "id": "gap_mate_0",
+  "text": "nearest teammate original under 6h",
+  "value": 1.0146123326421876,
+  "lo": 0.9846894390783124,
+  "hi": 1.0454445276809252,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:49"
+ },
+ {
+  "id": "gap_mate_1",
+  "text": "nearest teammate original 6-24h",
+  "value": 1.0107477891472567,
+  "lo": 0.9826517510490113,
+  "hi": 1.039647150860379,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:50"
+ },
+ {
+  "id": "gap_mate_2",
+  "text": "nearest teammate original 1-2 days",
+  "value": 1.0020966967604008,
+  "lo": 0.9745668640782156,
+  "hi": 1.0304041997240665,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:51"
+ },
+ {
+  "id": "gap_mate_3",
+  "text": "nearest teammate original 2-4 days",
+  "value": 0.9838041780610103,
+  "lo": 0.9565297340602381,
+  "hi": 1.0118563242795624,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:52"
+ },
+ {
+  "id": "dose_own1",
+  "text": "1 other own original within 24h",
+  "value": 0.8936158301471078,
+  "lo": 0.8798370821335368,
+  "hi": 0.9076103611740078,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:54"
+ },
+ {
+  "id": "dose_own2",
+  "text": "2+ other own originals within 24h",
+  "value": 0.8135436186692673,
+  "lo": 0.788102702794345,
+  "hi": 0.8398057983188981,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:55"
+ },
+ {
+  "id": "dose_mate1",
+  "text": "1 teammate with an original within 24h",
+  "value": 1.012460865206966,
+  "lo": 0.9937072253197479,
+  "hi": 1.03156843128095,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:56"
+ },
+ {
+  "id": "dose_mate23",
+  "text": "2-3 teammates",
+  "value": 1.0148732958988615,
+  "lo": 0.9882936201216116,
+  "hi": 1.0421678191162242,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:57"
+ },
+ {
+  "id": "dose_mate4",
+  "text": "4+ teammates",
+  "value": 1.0191824569972954,
+  "lo": 0.9777170062130071,
+  "hi": 1.0624064775904531,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:58"
+ },
+ {
+  "id": "placebo_1",
+  "text": "fake teammate original within 24h, replacing the real flag (shift 1)",
+  "value": 0.9913381501898912,
+  "lo": 0.9748490732257178,
+  "hi": 1.008106131516389,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:61"
+ },
+ {
+  "id": "placebo_3",
+  "text": "fake teammate original within 24h, replacing the real flag (shift 3)",
+  "value": 0.9946411353875025,
+  "lo": 0.9791466365019837,
+  "hi": 1.0103808268588539,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:63"
+ },
+ {
+  "id": "placebo_7",
+  "text": "fake teammate original within 24h, replacing the real flag (shift 7)",
+  "value": 0.9923421617460427,
+  "lo": 0.9776437942742884,
+  "hi": 1.0072615115506263,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s1-timing.txt:65"
+ },
+ {
+  "id": "own24_match",
+  "text": "own original within 24h, person x week x format x topic cells",
+  "value": 0.964957412349831,
+  "lo": 0.9356363053884442,
+  "hi": 0.9951973884364214,
+  "n_posts": 26236,
+  "n_people": 1782,
+  "source": "out/s1-timing.txt:70"
+ },
+ {
+  "id": "mate24_match",
+  "text": "teammate original within 24h, person x week x format x topic cells",
+  "value": 1.0083935236282109,
+  "lo": 0.9705478202394638,
+  "hi": 1.0477149886797223,
+  "n_posts": 26236,
+  "n_people": 1782,
+  "source": "out/s1-timing.txt:70"
+ },
+ {
+  "id": "holm12_own_main",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _main",
+  "value": 5.164828881571451e-57,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:73"
+ },
+ {
+  "id": "holm12_own_pcl",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _pcl",
+  "value": 8.690934065350794e-64,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:74"
+ },
+ {
+  "id": "holm12_own_noctl",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _noctl",
+  "value": 4.958800310446673e-67,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:75"
+ },
+ {
+  "id": "holm12_own_pm",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _pm",
+  "value": 4.8900893854573486e-20,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:76"
+ },
+ {
+  "id": "holm12_own_pw",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _pw",
+  "value": 0.000020025315361819702,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:77"
+ },
+ {
+  "id": "holm12_own_cw",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _cw",
+  "value": 2.3172874168571285e-25,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:78"
+ },
+ {
+  "id": "holm12_own_h0",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _h0",
+  "value": 6.266103145847335e-41,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:79"
+ },
+ {
+  "id": "holm12_own_h1",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _h1",
+  "value": 5.602478270770143e-24,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:80"
+ },
+ {
+  "id": "holm12_own_y25",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _y25",
+  "value": 8.738435971542383e-19,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:81"
+ },
+ {
+  "id": "holm12_own_y26",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _y26",
+  "value": 8.071496342625725e-39,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:82"
+ },
+ {
+  "id": "holm12_own_nonocc",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _nonocc",
+  "value": 5.001021414876451e-44,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:83"
+ },
+ {
+  "id": "holm12_own_match",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, own original within 24h, row _match",
+  "value": 0.02346425710433127,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:84"
+ },
+ {
+  "id": "holm12_mate_main",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _main",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:85"
+ },
+ {
+  "id": "holm12_mate_pcl",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _pcl",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:86"
+ },
+ {
+  "id": "holm12_mate_noctl",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _noctl",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:87"
+ },
+ {
+  "id": "holm12_mate_pm",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _pm",
+  "value": 0.6514840550850236,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:88"
+ },
+ {
+  "id": "holm12_mate_pw",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _pw",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:89"
+ },
+ {
+  "id": "holm12_mate_cw",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _cw",
+  "value": 0.04273875162042836,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:90"
+ },
+ {
+  "id": "holm12_mate_h0",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _h0",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:91"
+ },
+ {
+  "id": "holm12_mate_h1",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _h1",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:92"
+ },
+ {
+  "id": "holm12_mate_y25",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _y25",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:93"
+ },
+ {
+  "id": "holm12_mate_y26",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _y26",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:94"
+ },
+ {
+  "id": "holm12_mate_nonocc",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _nonocc",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:95"
+ },
+ {
+  "id": "holm12_mate_match",
+  "text": "Holm-adjusted p across the 12 appendix-table rows, teammate original within 24h, row _match",
+  "value": 1,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "source": "out/s1-timing.txt:96"
+ }
+]

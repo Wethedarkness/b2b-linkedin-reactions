@@ -1,0 +1,16 @@
+my 200 random splits (new seeds) vs the paper's random-fifth column
+  r2_month   paper 0.031 [0.018, 0.042] | mine mean 0.0311 sd 0.0018 min 0.0260 max 0.0362 | my splits inside the paper interval: 200/200 | paper value is at percentile 49.0 of my splits
+  r2_author  paper 0.712 [0.693, 0.731] | mine mean 0.7083 sd 0.0030 min 0.6980 max 0.7191 | my splits inside the paper interval: 200/200 | paper value is at percentile 88.5 of my splits
+  r2_alone   paper 0.276 [0.25, 0.3] | mine mean 0.2835 sd 0.0041 min 0.2715 max 0.2946 | my splits inside the paper interval: 200/200 | paper value is at percentile 4.0 of my splits
+  r2_feat    paper 0.297 [0.269, 0.322] | mine mean 0.3044 sd 0.0040 min 0.2933 max 0.3169 | my splits inside the paper interval: 200/200 | paper value is at percentile 3.5 of my splits
+  r2_full    paper 0.765 [0.749, 0.781] | mine mean 0.7653 sd 0.0028 min 0.7561 max 0.7742 | my splits inside the paper interval: 200/200 | paper value is at percentile 45.0 of my splits
+  author     paper 70.3 [68.3, 72.3] | mine mean 69.8993 sd 0.3065 min 68.9413 max 71.0227 | my splits inside the paper interval: 200/200 | paper value is at percentile 90.0 of my splits
+  feat       paper 5.5 [4.9, 6.1] | mine mean 5.8766 sd 0.1550 min 5.4233 max 6.2786 | my splits inside the paper interval: 188/200 | paper value is at percentile 1.5 of my splits
+  left       paper 24.2 [22.6, 25.9] | mine mean 24.2241 sd 0.2902 min 23.2910 max 25.0903 | my splits inside the paper interval: 200/200 | paper value is at percentile 47.5 of my splits
+Original rule, seed 171201: r2_month 0.0307 | r2_author 0.7121 | r2_alone 0.2765 | r2_feat 0.2973 | r2_full 0.7654 | author 70.2941 | feat 5.5023 | left 24.2036
+  same rule, 40 other seeds: author     mean 69.9219 min 68.9346 max 70.5435
+  same rule, 40 other seeds: feat       mean 5.9130 min 5.5609 max 6.2736
+  same rule, 40 other seeds: left       mean 24.1652 min 23.5908 max 24.9182
+  same rule, 40 other seeds: r2_author  mean 0.7085 min 0.6991 max 0.7150
+  same rule, 40 other seeds: r2_feat    mean 0.3046 min 0.2959 max 0.3130
+  same rule, 40 other seeds: r2_alone   mean 0.2838 min 0.2735 max 0.2923

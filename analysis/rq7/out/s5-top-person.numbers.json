@@ -1,0 +1,72 @@
+[
+ {
+  "id": "others_topnear",
+  "text": "a colleague's post when the company's top person posted an original within 24h",
+  "value": 1.0250263390908498,
+  "lo": 1.0039519108818509,
+  "hi": 1.0465431505649454,
+  "n_posts": 59979,
+  "n_people": 1618,
+  "source": "out/s5-top-person.txt:2"
+ },
+ {
+  "id": "others_othernear",
+  "text": "a colleague's post when another non-top teammate posted an original within 24h",
+  "value": 1.0178894590676746,
+  "lo": 0.9966725762679901,
+  "hi": 1.0395580008438918,
+  "n_posts": 59979,
+  "n_people": 1618,
+  "source": "out/s5-top-person.txt:3"
+ },
+ {
+  "id": "others_own",
+  "text": "a colleague's post when they posted another original within 24h",
+  "value": 0.8748146895101986,
+  "lo": 0.8576170950465557,
+  "hi": 0.892357143302141,
+  "n_posts": 59979,
+  "n_people": 1618,
+  "source": "out/s5-top-person.txt:4"
+ },
+ {
+  "id": "top_matenear",
+  "text": "the top person's post when any teammate posted an original within 24h",
+  "value": 1.0006389603433479,
+  "lo": 0.9629049034470791,
+  "hi": 1.0398517292544311,
+  "n_posts": 11101,
+  "n_people": 259,
+  "source": "out/s5-top-person.txt:5"
+ },
+ {
+  "id": "top_own",
+  "text": "the top person's post when they posted another original within 24h",
+  "value": 0.8941672540544241,
+  "lo": 0.862174467747921,
+  "hi": 0.9273471995890673,
+  "n_posts": 11101,
+  "n_people": 259,
+  "source": "out/s5-top-person.txt:6"
+ },
+ {
+  "id": "mate_locked",
+  "text": "teammate with 10+ sample posts posted an original within 24h",
+  "value": 1.0106145026099638,
+  "lo": 0.991304899624192,
+  "hi": 1.0303002368623213,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s5-top-person.txt:7"
+ },
+ {
+  "id": "mate_thin",
+  "text": "teammate with fewer than 10 sample posts posted an original within 24h",
+  "value": 1.016165003757344,
+  "lo": 0.9907109008026821,
+  "hi": 1.0422730930128548,
+  "n_posts": 88868,
+  "n_people": 2303,
+  "source": "out/s5-top-person.txt:8"
+ }
+]

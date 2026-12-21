@@ -1,0 +1,12 @@
+== OPTIONAL 1. NUMBER OF PEOPLE TAGGED (baseline: tags no person). Main model with "tags a person" replaced by three rows.
+N 90944 posts, 2303 people | posts: none 69225 | 1: 10430 | 2-4: 7103 | 5+: 4186
+  people tagged: 1     1.063 [1.037, 1.091]
+  people tagged: 2-4   1.171 [1.140, 1.202]   vs the row above: 1.101 [1.069, 1.133]
+  people tagged: 5+    1.468 [1.414, 1.523]   vs the row above: 1.254 [1.209, 1.300]
+
+== OPTIONAL 2. NUMBER OF IMAGES (baseline: text only). Main model with the two image-format rows replaced by image-count rows.
+N 90944 posts, 2303 people | image posts by count: 1: 36901 | 2: 2597 | 3-4: 3162 | 5+: 2417 | count not recorded: 0
+  images: 1            1.210 [1.180, 1.240]
+  images: 2            1.311 [1.262, 1.361]   vs the row above: 1.083 [1.049, 1.119]
+  images: 3-4          1.668 [1.607, 1.730]   vs the row above: 1.272 [1.226, 1.321]
+  images: 5+           1.888 [1.800, 1.980]   vs the row above: 1.132 [1.085, 1.181]

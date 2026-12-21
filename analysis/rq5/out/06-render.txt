@@ -1,0 +1,1 @@
+{"n_posts":90944,"n_people":2303,"tests":12,"models":5,"unanimous":2,"alpha":0.05,"level":95,"draws":5000,"thirds":3,"unit":1000,"one":1,"doubling":2,"threshold":1500,"yr":2025,"otherYear":2026,"selected":4,"pLimit":0.001,"zero":0}

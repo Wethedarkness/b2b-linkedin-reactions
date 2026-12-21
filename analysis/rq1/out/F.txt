@@ -1,0 +1,26 @@
+{"id":"followers_random_n","text":"Test posts","value":6046,"lo":null,"hi":null,"n_posts":30244,"n_people":637}
+BOOT followers_random B 2000 seed 171208 posts 6046 people 637
+{"id":"followers_random_fraction","text":"Fraction of author gain captured by log current followers","value":0.5068919178258725,"lo":0.4183241601681891,"hi":0.5823504243414949,"n_posts":6046,"n_people":637,"se":0.041617347517960944}
+{"id":"followers_random_author","text":"Share removed by author on follower subset","value":0.6808929693313166,"lo":0.6400369632950369,"hi":0.7177328426688895,"n_posts":6046,"n_people":637,"se":0.020319400981627767}
+{"id":"followers_random_followers","text":"Share removed by log followers","value":0.345139143058504,"lo":0.27429741484275827,"hi":0.40767952340863034,"n_posts":6046,"n_people":637,"se":0.03390198249752396}
+{"id":"followers_last_n","text":"Test posts","value":6046,"lo":null,"hi":null,"n_posts":30244,"n_people":637}
+BOOT followers_last B 2000 seed 171208 posts 6046 people 637
+{"id":"followers_last_fraction","text":"Fraction of author gain captured by log current followers","value":0.5213505821566571,"lo":0.43404186860896576,"hi":0.5940170140593872,"n_posts":6046,"n_people":637,"se":0.04016892179367557}
+{"id":"followers_last_author","text":"Share removed by author on follower subset","value":0.6123005841565702,"lo":0.551663839932723,"hi":0.6634854015093679,"n_posts":6046,"n_people":637,"se":0.028807649947080592}
+{"id":"followers_last_followers","text":"Share removed by log followers","value":0.31922326600488904,"lo":0.2507378361226695,"hi":0.38001215709705766,"n_posts":6046,"n_people":637,"se":0.03331116609436262}
+{"id":"exploratory_random_n","text":"Test posts","value":18147,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+BOOT exploratory_random B 2000 seed 171208 posts 18147 people 2303
+{"id":"exploratory_random_who","text":"EXPLORATORY author gain vs training mean","value":0.7112331437575777,"lo":0.6911240642287211,"hi":0.7286734507445679,"n_posts":18147,"n_people":2303,"se":0.009684988072139767}
+{"id":"exploratory_random_what","text":"EXPLORATORY feature gain vs training mean","value":0.05338425316627137,"lo":0.04804105048685565,"hi":0.059326324841279865,"n_posts":18147,"n_people":2303,"se":0.002859963498227913}
+{"id":"exploratory_random_left","text":"EXPLORATORY remainder vs training mean","value":0.23538260307615091,"lo":0.22114374835242748,"hi":0.25190817405117266,"n_posts":18147,"n_people":2303,"se":0.00798369902753482}
+{"id":"exploratory_random_baseline","text":"EXPLORATORY training mean test R2","value":-0.000008653385660473134,"lo":-0.002617466702896809,"hi":-5.118400405845871e-7,"n_posts":18147,"n_people":2303,"se":0.0007435322878287215}
+{"id":"exploratory_random_author","text":"EXPLORATORY author only test R2","value":0.7112306449466046,"lo":0.6911189814774045,"hi":0.7284653346078962,"n_posts":18147,"n_people":2303,"se":0.009687283695864017}
+{"id":"exploratory_random_full","text":"EXPLORATORY author and traits test R2 without month","value":0.7646153600674068,"lo":0.7480222200759877,"hi":0.7787449614316129,"n_posts":18147,"n_people":2303,"se":0.007985293584991202}
+{"id":"exploratory_last_n","text":"Test posts","value":18147,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+BOOT exploratory_last B 2000 seed 171208 posts 18147 people 2303
+{"id":"exploratory_last_who","text":"EXPLORATORY author gain vs training mean","value":0.6531394114367518,"lo":0.6289435234749907,"hi":0.6760786515845719,"n_posts":18147,"n_people":2303,"se":0.012194939289620958}
+{"id":"exploratory_last_what","text":"EXPLORATORY feature gain vs training mean","value":0.06460122935464022,"lo":0.05745071950735304,"hi":0.0721106173757554,"n_posts":18147,"n_people":2303,"se":0.003690197752020955}
+{"id":"exploratory_last_left","text":"EXPLORATORY remainder vs training mean","value":0.28225935920860795,"lo":0.2631730198320031,"hi":0.3017363229065264,"n_posts":18147,"n_people":2303,"se":0.010002261937249506}
+{"id":"exploratory_last_baseline","text":"EXPLORATORY training mean test R2","value":-0.0001512412932926921,"lo":-0.003268290069026841,"hi":-4.4535139370194306e-7,"n_posts":18147,"n_people":2303,"se":0.0009077202296442878}
+{"id":"exploratory_last_author","text":"EXPLORATORY author only test R2","value":0.6530869517927452,"lo":0.628769803563006,"hi":0.6758288231331615,"n_posts":18147,"n_people":2303,"se":0.012197459507322431}
+{"id":"exploratory_last_full","text":"EXPLORATORY author and traits test R2 without month","value":0.7176979515208614,"lo":0.6981859997191853,"hi":0.7367283658312023,"n_posts":18147,"n_people":2303,"se":0.010001290954156146}

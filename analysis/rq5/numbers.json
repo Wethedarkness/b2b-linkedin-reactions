@@ -1,0 +1,702 @@
+[
+  {
+    "id": "rq5.fc.full.9.low",
+    "text": "Current personal followers | link in text | low third multiplier",
+    "value": 0.8589860415481998,
+    "lo": 0.7852942413787886,
+    "hi": 0.9395930604038881,
+    "n_posts": 6156,
+    "n_people": 213,
+    "source": "out/03-model.txt:11"
+  },
+  {
+    "id": "rq5.fc.full.9.high",
+    "text": "Current personal followers | link in text | high third multiplier",
+    "value": 0.8473825282336167,
+    "lo": 0.792677723388364,
+    "hi": 0.9058626576336772,
+    "n_posts": 15814,
+    "n_people": 212,
+    "source": "out/03-model.txt:11"
+  },
+  {
+    "id": "rq5.fc.full.9.Holm",
+    "text": "Current personal followers | link in text | Holm-adjusted p",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:11"
+  },
+  {
+    "id": "rq5.prior.full.9.low",
+    "text": "Earlier median reactions | link in text | low third multiplier",
+    "value": 0.7204431301062161,
+    "lo": 0.6690903565890207,
+    "hi": 0.7757372357946778,
+    "n_posts": 15179,
+    "n_people": 785,
+    "source": "out/03-model.txt:24"
+  },
+  {
+    "id": "rq5.prior.full.9.high",
+    "text": "Earlier median reactions | link in text | high third multiplier",
+    "value": 0.8338925405441062,
+    "lo": 0.7974364713266778,
+    "hi": 0.8720152566112516,
+    "n_posts": 15527,
+    "n_people": 762,
+    "source": "out/03-model.txt:24"
+  },
+  {
+    "id": "rq5.prior.full.9.Holm",
+    "text": "Earlier median reactions | link in text | Holm-adjusted p",
+    "value": 0.008700605096587452,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:24"
+  },
+  {
+    "id": "rq5.fc.full.5.low",
+    "text": "Current personal followers | topic: celebratory | low third multiplier",
+    "value": 1.826472148015781,
+    "lo": 1.5845135488211797,
+    "hi": 2.1053783414848324,
+    "n_posts": 6156,
+    "n_people": 213,
+    "source": "out/03-model.txt:7"
+  },
+  {
+    "id": "rq5.fc.full.5.high",
+    "text": "Current personal followers | topic: celebratory | high third multiplier",
+    "value": 2.1531054398783946,
+    "lo": 1.9693351970720225,
+    "hi": 2.3540243642252805,
+    "n_posts": 15814,
+    "n_people": 212,
+    "source": "out/03-model.txt:7"
+  },
+  {
+    "id": "rq5.fc.full.5.Holm",
+    "text": "Current personal followers | topic: celebratory | Holm-adjusted p",
+    "value": 0.3752451864325185,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:7"
+  },
+  {
+    "id": "rq5.prior.full.5.low",
+    "text": "Earlier median reactions | topic: celebratory | low third multiplier",
+    "value": 1.9069758228925398,
+    "lo": 1.7368985354768198,
+    "hi": 2.0937070961939397,
+    "n_posts": 15179,
+    "n_people": 785,
+    "source": "out/03-model.txt:20"
+  },
+  {
+    "id": "rq5.prior.full.5.high",
+    "text": "Earlier median reactions | topic: celebratory | high third multiplier",
+    "value": 2.194517347031288,
+    "lo": 2.046063741913627,
+    "hi": 2.3537421086974826,
+    "n_posts": 15527,
+    "n_people": 762,
+    "source": "out/03-model.txt:20"
+  },
+  {
+    "id": "rq5.prior.full.5.Holm",
+    "text": "Earlier median reactions | topic: celebratory | Holm-adjusted p",
+    "value": 0.09780685600436803,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:20"
+  },
+  {
+    "id": "rq5.fc.full.3.low",
+    "text": "Current personal followers | format: link card | low third multiplier",
+    "value": 0.6865948365303408,
+    "lo": 0.6306655320152847,
+    "hi": 0.7474841189492822,
+    "n_posts": 6156,
+    "n_people": 213,
+    "source": "out/03-model.txt:5"
+  },
+  {
+    "id": "rq5.fc.full.3.high",
+    "text": "Current personal followers | format: link card | high third multiplier",
+    "value": 0.6894030914021659,
+    "lo": 0.6298331099055501,
+    "hi": 0.7546072363616065,
+    "n_posts": 15814,
+    "n_people": 212,
+    "source": "out/03-model.txt:5"
+  },
+  {
+    "id": "rq5.fc.full.3.Holm",
+    "text": "Current personal followers | format: link card | Holm-adjusted p",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:5"
+  },
+  {
+    "id": "rq5.prior.full.3.low",
+    "text": "Earlier median reactions | format: link card | low third multiplier",
+    "value": 0.6435478448567622,
+    "lo": 0.5943433049620666,
+    "hi": 0.6968259340386047,
+    "n_posts": 15179,
+    "n_people": 785,
+    "source": "out/03-model.txt:18"
+  },
+  {
+    "id": "rq5.prior.full.3.high",
+    "text": "Earlier median reactions | format: link card | high third multiplier",
+    "value": 0.7276919804078485,
+    "lo": 0.6785828437698183,
+    "hi": 0.780355152228871,
+    "n_posts": 15527,
+    "n_people": 762,
+    "source": "out/03-model.txt:18"
+  },
+  {
+    "id": "rq5.prior.full.3.Holm",
+    "text": "Earlier median reactions | format: link card | Holm-adjusted p",
+    "value": 0.1333626368540462,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:18"
+  },
+  {
+    "id": "rq5.fc.full.11.low",
+    "text": "Current personal followers | tags a person | low third multiplier",
+    "value": 1.2040514011385997,
+    "lo": 1.1440030874996916,
+    "hi": 1.2672516293223866,
+    "n_posts": 6156,
+    "n_people": 213,
+    "source": "out/03-model.txt:13"
+  },
+  {
+    "id": "rq5.fc.full.11.high",
+    "text": "Current personal followers | tags a person | high third multiplier",
+    "value": 1.010706734621161,
+    "lo": 0.9489994001670691,
+    "hi": 1.0764265006160512,
+    "n_posts": 15814,
+    "n_people": 212,
+    "source": "out/03-model.txt:13"
+  },
+  {
+    "id": "rq5.fc.full.11.Holm",
+    "text": "Current personal followers | tags a person | Holm-adjusted p",
+    "value": 0.00041384299942283023,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:13"
+  },
+  {
+    "id": "rq5.prior.full.11.low",
+    "text": "Earlier median reactions | tags a person | low third multiplier",
+    "value": 1.3987649009740166,
+    "lo": 1.3086967454419232,
+    "hi": 1.4950317978640353,
+    "n_posts": 15179,
+    "n_people": 785,
+    "source": "out/03-model.txt:26"
+  },
+  {
+    "id": "rq5.prior.full.11.high",
+    "text": "Earlier median reactions | tags a person | high third multiplier",
+    "value": 1.0211879576323888,
+    "lo": 0.980416764679166,
+    "hi": 1.0636546440070984,
+    "n_posts": 15527,
+    "n_people": 762,
+    "source": "out/03-model.txt:26"
+  },
+  {
+    "id": "rq5.prior.full.11.Holm",
+    "text": "Earlier median reactions | tags a person | Holm-adjusted p",
+    "value": 7.102381267944825e-14,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:26"
+  },
+  {
+    "id": "rq5.observed.n_people",
+    "text": "People with follower counts",
+    "value": 637,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/02-scale.txt:1"
+  },
+  {
+    "id": "rq5.role.full.n_people",
+    "text": "All people",
+    "value": 2303,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/03-model.txt:27"
+  },
+  {
+    "id": "rq5.observed.n_posts",
+    "text": "Posts with personal follower count",
+    "value": 30244,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/02-scale.txt:1"
+  },
+  {
+    "id": "rq5.observed.med",
+    "text": "Median of person medians, followers observed",
+    "value": 50.5,
+    "lo": 45.5,
+    "hi": 55,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/02-scale.txt:3"
+  },
+  {
+    "id": "rq5.missing.med",
+    "text": "Median of person medians, followers missing",
+    "value": 25.25,
+    "lo": 23.5,
+    "hi": 27,
+    "n_posts": 60700,
+    "n_people": 1666,
+    "source": "out/02-scale.txt:9"
+  },
+  {
+    "id": "rq5.missing.n_people",
+    "text": "People without follower counts",
+    "value": 1666,
+    "lo": null,
+    "hi": null,
+    "n_posts": 60700,
+    "n_people": 1666,
+    "source": "out/02-scale.txt:7"
+  },
+  {
+    "id": "rq5.slope.n_people",
+    "text": "Positive-median authors",
+    "value": 631,
+    "lo": null,
+    "hi": null,
+    "n_posts": 29960,
+    "n_people": 631,
+    "source": "out/02-scale.txt:14"
+  },
+  {
+    "id": "rq5.slope.n_posts",
+    "text": "Posts behind log slope",
+    "value": 29960,
+    "lo": null,
+    "hi": null,
+    "n_posts": 29960,
+    "n_people": 631,
+    "source": "out/02-scale.txt:14"
+  },
+  {
+    "id": "rq5.slope",
+    "text": "Log-log slope",
+    "value": 0.5686377423313845,
+    "lo": 0.5101236577565942,
+    "hi": 0.6270879961257982,
+    "n_posts": 29960,
+    "n_people": 631,
+    "source": "out/02-scale.txt:14"
+  },
+  {
+    "id": "rq5.twice",
+    "text": "Median reaction multiplier per doubling of followers",
+    "value": 1.4831224781691872,
+    "lo": 1.4241722604787694,
+    "hi": 1.5444444655680527,
+    "n_posts": 29960,
+    "n_people": 631,
+    "source": "out/02-scale.txt:15"
+  },
+  {
+    "id": "rq5.rate0",
+    "text": "Median reactions per 1,000 current followers, bottom third",
+    "value": 11.397058823529411,
+    "lo": 9.922231161169215,
+    "hi": 13.052936910804931,
+    "n_posts": 6156,
+    "n_people": 213,
+    "source": "out/02-scale.txt:18"
+  },
+  {
+    "id": "rq5.rate1",
+    "text": "Median reactions per 1,000 current followers, middle third",
+    "value": 7.3904794970278616,
+    "lo": 6.357994649601206,
+    "hi": 7.967193907439953,
+    "n_posts": 8274,
+    "n_people": 212,
+    "source": "out/02-scale.txt:19"
+  },
+  {
+    "id": "rq5.rate2",
+    "text": "Median reactions per 1,000 current followers, top third",
+    "value": 4.419661209153214,
+    "lo": 3.73163059695509,
+    "hi": 5.075035727913735,
+    "n_posts": 15814,
+    "n_people": 212,
+    "source": "out/02-scale.txt:20"
+  },
+  {
+    "id": "rq5.prior.full.n_posts",
+    "text": "Posts held out for earlier-reaction model",
+    "value": 46045,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:14"
+  },
+  {
+    "id": "rq5.fc.full.survive",
+    "text": "Personal follower differences passing Holm",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:1"
+  },
+  {
+    "id": "rq5.prior.full.survive",
+    "text": "Earlier-reaction differences passing Holm",
+    "value": 4,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:14"
+  },
+  {
+    "id": "rq5.fc.full.11",
+    "text": "Tagging ratio by followers",
+    "value": 0.8394215842159196,
+    "lo": 0.7726878481065995,
+    "hi": 0.911918826954755,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:13"
+  },
+  {
+    "id": "rq5.prior.full.11",
+    "text": "Tagging ratio by earlier reactions",
+    "value": 0.7300640421569732,
+    "lo": 0.6746071789263022,
+    "hi": 0.7900798009574782,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:26"
+  },
+  {
+    "id": "rq5.role.full.survive",
+    "text": "Role differences passing Holm",
+    "value": 7,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/03-model.txt:27"
+  },
+  {
+    "id": "rq5.role.full.n_posts",
+    "text": "Role model posts",
+    "value": 90944,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/03-model.txt:27"
+  },
+  {
+    "id": "rq5.emp.full.survive",
+    "text": "Headcount differences passing Holm",
+    "value": 5,
+    "lo": null,
+    "hi": null,
+    "n_posts": 82648,
+    "n_people": 2100,
+    "source": "out/03-model.txt:40"
+  },
+  {
+    "id": "rq5.emp.full.n_posts",
+    "text": "Employee model posts",
+    "value": 82648,
+    "lo": null,
+    "hi": null,
+    "n_posts": 82648,
+    "n_people": 2100,
+    "source": "out/03-model.txt:40"
+  },
+  {
+    "id": "rq5.cfc.full.survive",
+    "text": "Page follower differences passing Holm",
+    "value": 5,
+    "lo": null,
+    "hi": null,
+    "n_posts": 88769,
+    "n_people": 2267,
+    "source": "out/03-model.txt:53"
+  },
+  {
+    "id": "rq5.cfc.full.n_posts",
+    "text": "Page model posts",
+    "value": 88769,
+    "lo": null,
+    "hi": null,
+    "n_posts": 88769,
+    "n_people": 2267,
+    "source": "out/03-model.txt:53"
+  },
+  {
+    "id": "rq5.cfg.tests",
+    "text": "Tests per family",
+    "value": 12,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.models",
+    "text": "Grouping specifications",
+    "value": 5,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.level",
+    "text": "Pointwise confidence level (%)",
+    "value": 95,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.alpha",
+    "text": "Holm threshold",
+    "value": 0.05,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.unit",
+    "text": "Follower rate unit",
+    "value": 1000,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.one",
+    "text": "Outcome offset and single company half",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.doubling",
+    "text": "Follower comparison and number of halves",
+    "value": 2,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.thirds",
+    "text": "Tertiles",
+    "value": 3,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.pLimit",
+    "text": "Small p display threshold",
+    "value": 0.001,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.zero",
+    "text": "Zero median log cutoff",
+    "value": 0,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.yr",
+    "text": "First split year",
+    "value": 2025,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.otherYear",
+    "text": "Second split year",
+    "value": 2026,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.selected",
+    "text": "Displayed traits",
+    "value": 4,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.cfg.unanimous",
+    "text": "Traits with common direction",
+    "value": 2,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/06-render.txt:1"
+  },
+  {
+    "id": "rq5.fc.cut0",
+    "text": "Current personal followers third boundary 1",
+    "value": 4387,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:1"
+  },
+  {
+    "id": "rq5.fc.cut1",
+    "text": "Current personal followers third boundary 2",
+    "value": 11662,
+    "lo": null,
+    "hi": null,
+    "n_posts": 30244,
+    "n_people": 637,
+    "source": "out/03-model.txt:1"
+  },
+  {
+    "id": "rq5.prior.cut0",
+    "text": "Earlier median reactions third boundary 1",
+    "value": 18,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:14"
+  },
+  {
+    "id": "rq5.prior.cut1",
+    "text": "Earlier median reactions third boundary 2",
+    "value": 51,
+    "lo": null,
+    "hi": null,
+    "n_posts": 46045,
+    "n_people": 2303,
+    "source": "out/03-model.txt:14"
+  },
+  {
+    "id": "rq5.excluded.n_people",
+    "text": "Excluded from log slope",
+    "value": 6,
+    "lo": null,
+    "hi": null,
+    "n_posts": 284,
+    "n_people": 6,
+    "source": "out/02-scale.txt:13"
+  },
+  {
+    "id": "rq5.excluded.zeroMed",
+    "text": "Zero medians",
+    "value": 6,
+    "lo": null,
+    "hi": null,
+    "n_posts": 284,
+    "n_people": 6,
+    "source": "out/02-scale.txt:13"
+  },
+  {
+    "id": "rq5.noneHiring",
+    "text": "Holm rejections for hiring",
+    "value": 0,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/03-model.txt:66"
+  },
+  {
+    "id": "rq5.onlyTag",
+    "text": "Traits passing for both person measures",
+    "value": 1,
+    "lo": null,
+    "hi": null,
+    "n_posts": 90944,
+    "n_people": 2303,
+    "source": "out/03-model.txt:66"
+  }
+]

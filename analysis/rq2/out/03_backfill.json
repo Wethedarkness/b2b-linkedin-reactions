@@ -1,0 +1,358 @@
+{
+ "bf.bf.N": {
+  "text": "posts, backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10})",
+  "value": 63611,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:2"
+ },
+ "bf.bf.G": {
+  "text": "people, backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10})",
+  "value": 1117,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:2"
+ },
+ "bf.bench.N": {
+  "text": "posts, benchmark locked sample, same model (PDF as its own format)",
+  "value": 90944,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:3"
+ },
+ "bf.bench.G": {
+  "text": "people, benchmark locked sample, same model (PDF as its own format)",
+  "value": 2303,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:3"
+ },
+ "bf.benchpdf.N": {
+  "text": "posts, benchmark locked sample, PDF posts recoded to text only (as the backfill sees them)",
+  "value": 90944,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:4"
+ },
+ "bf.benchpdf.G": {
+  "text": "people, benchmark locked sample, PDF posts recoded to text only (as the backfill sees them)",
+  "value": 2303,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:4"
+ },
+ "bf.overlap_people": {
+  "text": "backfill 2025-26 people who are also in the benchmark locked sample (same person id)",
+  "value": 783,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:5"
+ },
+ "bf.bf.format: 1-2 images": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row format: 1-2 images",
+  "value": 1.3093709723719427,
+  "lo": 1.2523033850013006,
+  "hi": 1.369039135263909,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:10"
+ },
+ "bf.bench.format: 1-2 images": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row format: 1-2 images",
+  "value": 1.2867237721830416,
+  "lo": 1.2517010405274696,
+  "hi": 1.3227264436907857,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:10"
+ },
+ "bf.benchpdf.format: 1-2 images": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row format: 1-2 images",
+  "value": 1.291646763539108,
+  "lo": 1.2578214545227246,
+  "hi": 1.3263817020787756,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:10"
+ },
+ "bf.bf.format: 3+ images": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row format: 3+ images",
+  "value": 1.8710749039178927,
+  "lo": 1.7706259844109717,
+  "hi": 1.9772223647988487,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:11"
+ },
+ "bf.bench.format: 3+ images": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row format: 3+ images",
+  "value": 1.9511600450760227,
+  "lo": 1.8740003793310969,
+  "hi": 2.0314966653635054,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:11"
+ },
+ "bf.benchpdf.format: 3+ images": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row format: 3+ images",
+  "value": 1.9585897779054504,
+  "lo": 1.8824004951771902,
+  "hi": 2.0378627863432603,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:11"
+ },
+ "bf.bf.format: video": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row format: video",
+  "value": 1.1852767326938982,
+  "lo": 1.093275003626295,
+  "hi": 1.285020629215576,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:12"
+ },
+ "bf.bench.format: video": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row format: video",
+  "value": 1.1537412255752058,
+  "lo": 1.1057385079975999,
+  "hi": 1.2038278543833325,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:12"
+ },
+ "bf.benchpdf.format: video": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row format: video",
+  "value": 1.1582373359110678,
+  "lo": 1.1106796570854534,
+  "hi": 1.2078313650028025,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:12"
+ },
+ "bf.bench.format: PDF document": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row format: PDF document",
+  "value": 0.9481255138923443,
+  "lo": 0.8813851219841111,
+  "hi": 1.0199196329409195,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:13"
+ },
+ "bf.bf.format: link card": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row format: link card",
+  "value": 0.7020512328880741,
+  "lo": 0.666117034543318,
+  "hi": 0.7399239293400968,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:14"
+ },
+ "bf.bench.format: link card": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row format: link card",
+  "value": 0.6630527265199047,
+  "lo": 0.6387531118996923,
+  "hi": 0.6882767534986489,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:14"
+ },
+ "bf.benchpdf.format: link card": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row format: link card",
+  "value": 0.665334589094609,
+  "lo": 0.6413941012393995,
+  "hi": 0.6901686725685464,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:14"
+ },
+ "bf.bf.length: 300-799": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row length: 300-799",
+  "value": 1.2130100118487446,
+  "lo": 1.1652556015419995,
+  "hi": 1.2627214895154126,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:15"
+ },
+ "bf.bench.length: 300-799": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row length: 300-799",
+  "value": 1.1918597324433642,
+  "lo": 1.163643701089222,
+  "hi": 1.2207599460988694,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:15"
+ },
+ "bf.benchpdf.length: 300-799": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row length: 300-799",
+  "value": 1.1919444209092482,
+  "lo": 1.163727165345175,
+  "hi": 1.220845869070417,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:15"
+ },
+ "bf.bf.length: 800-1499": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row length: 800-1499",
+  "value": 1.3442525443705282,
+  "lo": 1.2788848354341846,
+  "hi": 1.4129613965069443,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:16"
+ },
+ "bf.bench.length: 800-1499": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row length: 800-1499",
+  "value": 1.295332483807864,
+  "lo": 1.2574930659163797,
+  "hi": 1.3343105334621588,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:16"
+ },
+ "bf.benchpdf.length: 800-1499": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row length: 800-1499",
+  "value": 1.2955711560185517,
+  "lo": 1.2577400657351887,
+  "hi": 1.33454015343473,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:16"
+ },
+ "bf.bf.length: 1500+": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row length: 1500+",
+  "value": 1.451140989047766,
+  "lo": 1.3387820327986022,
+  "hi": 1.5729298112049828,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:17"
+ },
+ "bf.bench.length: 1500+": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row length: 1500+",
+  "value": 1.3555528952400253,
+  "lo": 1.301330890616926,
+  "hi": 1.4120341452299607,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:17"
+ },
+ "bf.benchpdf.length: 1500+": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row length: 1500+",
+  "value": 1.35575980128358,
+  "lo": 1.3015149560769044,
+  "hi": 1.4122654758551108,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:17"
+ },
+ "bf.bf.ends with ?": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row ends with ?",
+  "value": 0.775885688378227,
+  "lo": 0.7370343358220581,
+  "hi": 0.8167850155294467,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:18"
+ },
+ "bf.bench.ends with ?": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row ends with ?",
+  "value": 0.7946068638205028,
+  "lo": 0.7639348644971748,
+  "hi": 0.8265103444993903,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:18"
+ },
+ "bf.benchpdf.ends with ?": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row ends with ?",
+  "value": 0.794950588679054,
+  "lo": 0.7642914594596495,
+  "hi": 0.8268395919116478,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:18"
+ },
+ "bf.bf.hashtags": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row hashtags",
+  "value": 0.8956186083960997,
+  "lo": 0.8602569799752304,
+  "hi": 0.9324338080098602,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:19"
+ },
+ "bf.bench.hashtags": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row hashtags",
+  "value": 0.9435703213816058,
+  "lo": 0.919044308818786,
+  "hi": 0.9687508456871778,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:19"
+ },
+ "bf.benchpdf.hashtags": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row hashtags",
+  "value": 0.9434184514953772,
+  "lo": 0.9188863826973795,
+  "hi": 0.9686054678590826,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:19"
+ },
+ "bf.bf.link in text": {
+  "text": "backfill 2025-26, loadBackfill({fromYear:2025,minPosts:10}); row link in text",
+  "value": 0.7962040112896837,
+  "lo": 0.7567335332368852,
+  "hi": 0.8377332307214356,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:20"
+ },
+ "bf.bench.link in text": {
+  "text": "benchmark locked sample, same model (PDF as its own format); row link in text",
+  "value": 0.7818309749364629,
+  "lo": 0.7579310128041525,
+  "hi": 0.8064845784692124,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:20"
+ },
+ "bf.benchpdf.link in text": {
+  "text": "benchmark locked sample, PDF posts recoded to text only (as the backfill sees them); row link in text",
+  "value": 0.7812903122592388,
+  "lo": 0.7573602810360267,
+  "hi": 0.8059764517821371,
+  "n_posts": 90944,
+  "n_people": 2303,
+  "source": "out/03_backfill.txt:20"
+ },
+ "bf.ncmp": {
+  "text": "rows compared between backfill and benchmark",
+  "value": 10,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:22"
+ },
+ "bf.nsame": {
+  "text": "rows on the same side of 1.00 in both sources",
+  "value": 10,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:22"
+ },
+ "bf.noverlap": {
+  "text": "rows whose 95% intervals overlap between the two sources; not overlapping: none",
+  "value": 10,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:22"
+ },
+ "bf.nsig": {
+  "text": "backfill rows whose 95% interval excludes 1.00",
+  "value": 10,
+  "n_posts": 63611,
+  "n_people": 1117,
+  "source": "out/03_backfill.txt:23"
+ }
+}

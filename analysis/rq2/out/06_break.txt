@@ -1,0 +1,112 @@
+== 1. PERSON x CALENDAR-QUARTER fixed effects (each person is compared with their own posts from the same quarter) vs the main model
+N 90944 posts, 2303 people, 10651 person-quarters | intervals clustered by person
+row                         main                    person x quarter        share of the main log-multiplier kept
+format: 1-2 images          1.215 [1.185, 1.246]    1.221 [1.192, 1.251]    103%
+format: 3+ images           1.743 [1.681, 1.807]    1.726 [1.664, 1.790]    98%
+format: video               1.160 [1.114, 1.207]    1.166 [1.121, 1.213]    104%
+format: PDF document        0.983 [0.921, 1.048]    1.010 [0.948, 1.077]    (main row is null)
+format: link card           0.689 [0.666, 0.712]    0.694 [0.672, 0.717]    98%
+topic: personal_story       1.873 [1.814, 1.934]    1.762 [1.708, 1.817]    90%
+topic: celebratory          2.112 [2.025, 2.203]    2.023 [1.941, 2.108]    94%
+topic: hiring               1.830 [1.750, 1.914]    1.740 [1.668, 1.815]    92%
+topic: event                1.224 [1.189, 1.259]    1.184 [1.152, 1.216]    83%
+topic: company_update       1.608 [1.548, 1.671]    1.569 [1.516, 1.625]    95%
+topic: product_update       1.149 [1.112, 1.187]    1.137 [1.102, 1.172]    92%
+topic: customer_highlight   1.079 [1.038, 1.120]    1.065 [1.027, 1.105]    84%
+topic: meme                 1.285 [1.224, 1.350]    1.265 [1.207, 1.325]    94%
+length: 300-799             1.168 [1.142, 1.195]    1.172 [1.147, 1.197]    102%
+length: 800-1499            1.282 [1.248, 1.317]    1.289 [1.257, 1.322]    102%
+length: 1500+               1.355 [1.307, 1.405]    1.359 [1.313, 1.407]    101%
+ends with ?                 0.869 [0.837, 0.902]    0.887 [0.857, 0.917]    86%
+hashtags                    0.954 [0.931, 0.977]    0.972 [0.951, 0.994]    59%
+link in text                0.805 [0.783, 0.828]    0.818 [0.798, 0.840]    93%
+tags a person               1.149 [1.125, 1.174]    1.125 [1.102, 1.149]    85%
+tags a company              1.260 [1.232, 1.288]    1.228 [1.202, 1.254]    89%
+rows that change direction: none | rows whose interval now includes 1.00: none | smallest share kept: hashtags 59%
+
+== 2. NEXT-POST PLACEBO: the traits of the same person's NEXT post are added to the model. They should sit at 1.00.
+N 88641 posts that have a later post by the same person, 2303 people | Holm across the 21 next-post rows
+row                         own post (this model)   NEXT post (placebo)      placebo p     Holm p  placebo log-multiplier as a share of the own one
+format: 1-2 images          1.217 [1.187, 1.247]    1.001 [0.982, 1.021]        0.9177     1.0000  1%
+format: 3+ images           1.753 [1.691, 1.818]    1.040 [1.011, 1.069]        0.0070     0.1049  7%
+format: video               1.160 [1.115, 1.207]    1.013 [0.987, 1.040]        0.3352     1.0000  9%
+format: PDF document        0.989 [0.929, 1.054]    0.975 [0.928, 1.025]        0.3277     1.0000  230%
+format: link card           0.688 [0.666, 0.712]    1.021 [0.998, 1.046]        0.0770     1.0000  -6%
+topic: personal_story       1.852 [1.794, 1.912]    1.034 [1.015, 1.053]        0.0005     0.0086  5%  <- passes Holm
+topic: celebratory          2.081 [1.995, 2.170]    1.064 [1.035, 1.095]        1e-4.9     0.0003  8%  <- passes Holm
+topic: hiring               1.817 [1.737, 1.900]    1.060 [1.029, 1.092]        0.0001     0.0019  10%  <- passes Holm
+topic: event                1.212 [1.178, 1.247]    1.067 [1.047, 1.088]       1e-10.4     1e-9.0  34%  <- passes Holm
+topic: company_update       1.599 [1.539, 1.661]    1.059 [1.029, 1.090]        0.0001     0.0019  12%  <- passes Holm
+topic: product_update       1.143 [1.106, 1.180]    1.019 [0.998, 1.041]        0.0811     1.0000  14%
+topic: customer_highlight   1.072 [1.032, 1.114]    1.018 [0.986, 1.052]        0.2690     1.0000  26%
+topic: meme                 1.290 [1.228, 1.355]    1.013 [0.975, 1.053]        0.5084     1.0000  5%
+length: 300-799             1.168 [1.142, 1.195]    1.012 [0.995, 1.029]        0.1645     1.0000  8%
+length: 800-1499            1.282 [1.248, 1.317]    1.012 [0.992, 1.032]        0.2502     1.0000  5%
+length: 1500+               1.358 [1.310, 1.408]    1.031 [1.005, 1.057]        0.0174     0.2431  10%
+ends with ?                 0.870 [0.839, 0.903]    1.003 [0.974, 1.033]        0.8432     1.0000  -2%
+hashtags                    0.957 [0.935, 0.979]    0.987 [0.968, 1.006]        0.1898     1.0000  29%
+link in text                0.807 [0.785, 0.830]    0.994 [0.974, 1.015]        0.5882     1.0000  3%
+tags a person               1.147 [1.122, 1.172]    1.011 [0.996, 1.027]        0.1421     1.0000  8%
+tags a company              1.256 [1.228, 1.284]    1.022 [1.007, 1.037]        0.0045     0.0726  10%
+placebo rows whose 95% interval excludes 1.00: 8 of 21 | passing Holm: 5 (topic: personal_story, topic: celebratory, topic: hiring, topic: event, topic: company_update) | largest placebo row: topic: event 1.067 [1.047, 1.088]
+
+-- EXPLORATORY (unplanned): the same placebo with person x calendar-quarter fixed effects
+next: format: 1-2 images          0.998 [0.980, 1.017]  Holm p 1.0000
+next: format: 3+ images           1.022 [0.994, 1.052]  Holm p 1.0000
+next: format: video               1.009 [0.985, 1.034]  Holm p 1.0000
+next: format: PDF document        0.995 [0.946, 1.047]  Holm p 1.0000
+next: format: link card           1.022 [0.999, 1.045]  Holm p 0.9434
+next: topic: personal_story       1.010 [0.992, 1.029]  Holm p 1.0000
+next: topic: celebratory          1.034 [1.006, 1.063]  Holm p 0.2943
+next: topic: hiring               1.017 [0.989, 1.046]  Holm p 1.0000
+next: topic: event                1.041 [1.022, 1.060]  Holm p 0.0003  <- passes Holm
+next: topic: company_update       1.038 [1.012, 1.065]  Holm p 0.0833
+next: topic: product_update       1.015 [0.995, 1.036]  Holm p 1.0000
+next: topic: customer_highlight   1.010 [0.979, 1.042]  Holm p 1.0000
+next: topic: meme                 1.001 [0.966, 1.037]  Holm p 1.0000
+next: length: 300-799             1.012 [0.996, 1.029]  Holm p 1.0000
+next: length: 800-1499            1.017 [0.999, 1.037]  Holm p 1.0000
+next: length: 1500+               1.039 [1.014, 1.064]  Holm p 0.0378  <- passes Holm
+next: ends with ?                 1.015 [0.987, 1.042]  Holm p 1.0000
+next: hashtags                    0.993 [0.975, 1.011]  Holm p 1.0000
+next: link in text                1.006 [0.987, 1.025]  Holm p 1.0000
+next: tags a person               0.997 [0.982, 1.011]  Holm p 1.0000
+next: tags a company              1.010 [0.996, 1.024]  Holm p 1.0000
+placebo rows (person x quarter) whose interval excludes 1.00: 4 of 21 | passing Holm: 2 (next: topic: event, next: length: 1500+) | largest: next: topic: event 1.041 [1.022, 1.060]
+
+== 3. EXPLORATORY (unplanned): the main model with intervals clustered by COMPANY instead of by person (coworkers may share good and bad weeks)
+N 90944 posts, 587 companies as clusters | Holm across all 32 rows
+row                         clustered by person     clustered by company     Holm p (company)  interval width, company / person
+format: 1-2 images          1.215 [1.185, 1.246]    1.215 [1.184, 1.247]              1e-46.1  1.05
+format: 3+ images           1.743 [1.681, 1.807]    1.743 [1.679, 1.809]             1e-187.1  1.03
+format: video               1.160 [1.114, 1.207]    1.160 [1.108, 1.214]               1e-8.7  1.13
+format: PDF document        0.983 [0.921, 1.048]    0.983 [0.920, 1.050]               1.0000  1.02   (does not pass)
+format: link card           0.689 [0.666, 0.712]    0.689 [0.661, 0.717]              1e-69.4  1.23
+topic: personal_story       1.873 [1.814, 1.934]    1.873 [1.774, 1.978]             1e-111.1  1.70
+topic: celebratory          2.112 [2.025, 2.203]    2.112 [2.006, 2.224]             1e-174.5  1.23
+topic: hiring               1.830 [1.750, 1.914]    1.830 [1.727, 1.940]              1e-90.1  1.30
+topic: event                1.224 [1.189, 1.259]    1.224 [1.180, 1.269]              1e-25.5  1.27
+topic: company_update       1.608 [1.548, 1.671]    1.608 [1.540, 1.679]             1e-101.0  1.14
+topic: product_update       1.149 [1.112, 1.187]    1.149 [1.105, 1.195]              1e-10.4  1.20
+topic: customer_highlight   1.079 [1.038, 1.120]    1.079 [1.034, 1.125]               0.0050  1.11
+topic: meme                 1.285 [1.224, 1.350]    1.285 [1.222, 1.352]              1e-20.4  1.03
+length: 300-799             1.168 [1.142, 1.195]    1.168 [1.139, 1.198]              1e-32.0  1.11
+length: 800-1499            1.282 [1.248, 1.317]    1.282 [1.246, 1.319]              1e-62.8  1.07
+length: 1500+               1.355 [1.307, 1.405]    1.355 [1.303, 1.410]              1e-49.4  1.09
+ends with ?                 0.869 [0.837, 0.902]    0.869 [0.835, 0.904]              1e-10.3  1.06
+hashtags                    0.954 [0.931, 0.977]    0.954 [0.925, 0.983]               0.0262  1.29
+link in text                0.805 [0.783, 0.828]    0.805 [0.775, 0.837]              1e-26.2  1.37
+tags a person               1.149 [1.125, 1.174]    1.149 [1.121, 1.177]              1e-27.1  1.15
+tags a company              1.260 [1.232, 1.288]    1.260 [1.230, 1.290]              1e-77.7  1.08
+day: Mon                    0.981 [0.964, 0.997]    0.981 [0.964, 0.997]               0.2337  1.02   (does not pass)
+day: Wed                    0.992 [0.976, 1.007]    0.992 [0.977, 1.007]               1.0000  0.97   (does not pass)
+day: Thu                    0.965 [0.950, 0.980]    0.965 [0.951, 0.979]               1e-4.7  0.96
+day: Fri                    0.956 [0.939, 0.973]    0.956 [0.939, 0.972]               1e-5.4  0.97
+day: Sat                    0.977 [0.947, 1.007]    0.977 [0.942, 1.013]               1.0000  1.18   (does not pass)
+day: Sun                    1.010 [0.981, 1.039]    1.010 [0.979, 1.041]               1.0000  1.07   (does not pass)
+hour: 0-5                   1.015 [0.990, 1.040]    1.015 [0.991, 1.039]               1.0000  0.97   (does not pass)
+hour: 6-8                   1.009 [0.981, 1.037]    1.009 [0.981, 1.036]               1.0000  0.99   (does not pass)
+hour: 12-14                 1.005 [0.988, 1.022]    1.005 [0.987, 1.023]               1.0000  1.07   (does not pass)
+hour: 15-17                 0.993 [0.973, 1.013]    0.993 [0.973, 1.013]               1.0000  0.98   (does not pass)
+hour: 18-23                 1.008 [0.984, 1.033]    1.008 [0.982, 1.035]               1.0000  1.09   (does not pass)
+rows passing Holm with company clusters: 22 of 32 | rows whose verdict differs from person clusters: none | largest widening: topic: personal_story x1.70 | companies 587

@@ -1,0 +1,10 @@
+Solver max absolute difference vs shared fe 1.6391887847078124e-12
+Max abs within-person mean residual 5.1940830491273846e-15 permutations 250 seed 171206
+{"id":"pairs","text":"Adjacent pairs","value":88641,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"next_n","text":"Posts after own top-decile post","value":10980,"lo":null,"hi":null,"n_posts":10980,"n_people":2294}
+{"id":"next_g","text":"People with a next post after own top-decile post","value":2294,"lo":null,"hi":null,"n_posts":10980,"n_people":2294}
+BOOT lag B 1000 seed 171207 posts 90944 people 2303
+{"id":"lag_actual","text":"OLS slope of next residual on current","value":0.11928852189849908,"lo":0.10773238654048711,"hi":0.131725725100248,"n_posts":90944,"n_people":2303,"se":0.006182894560351027}
+{"id":"lag_perm","text":"Mean slope over 250 within-author shuffles","value":-0.024995760191704915,"lo":-0.02627550751273463,"hi":-0.02372564579272234,"n_posts":90944,"n_people":2303,"se":0.0006484596735924455}
+{"id":"lag_gap","text":"Observed minus average shuffled slope","value":0.144284282090204,"lo":0.13216766766087903,"hi":0.1567623717621622,"n_posts":90944,"n_people":2303,"se":0.006207905224684736}
+{"id":"lag_next","text":"Median within-author percentile after own top-decile reaction count","value":56.666666666666664,"lo":55.00000000000001,"hi":57.99999999999999,"n_posts":10980,"n_people":2294,"se":0.7307218597488873}

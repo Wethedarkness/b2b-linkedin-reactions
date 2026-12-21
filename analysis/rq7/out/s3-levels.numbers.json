@@ -1,0 +1,134 @@
+[
+ {
+  "id": "lvl_med_2",
+  "text": "typical post of the median other person relative to the person with the highest typical post, companies with 2+ sample people (median, bootstrap interval)",
+  "value": 0.3172484882713974,
+  "lo": 0.2875210252216632,
+  "hi": 0.34879473233013647,
+  "n_posts": null,
+  "n_people": 2079,
+  "companies": 360,
+  "source": "out/s3-levels.txt:3"
+ },
+ {
+  "id": "lvl_second_2",
+  "text": "typical post of the second person relative to the top person, companies with 2+ sample people",
+  "value": 0.5981313151195984,
+  "lo": 0.5696098975221431,
+  "hi": 0.6479396141389921,
+  "n_posts": null,
+  "n_people": 2079,
+  "companies": 360,
+  "source": "out/s3-levels.txt:4"
+ },
+ {
+  "id": "share_top_2",
+  "text": "share of sample reactions from the person with the most reactions, companies with 2+ sample people (median, bootstrap interval)",
+  "value": 0.5543891502189031,
+  "lo": 0.5163658344316592,
+  "hi": 0.5843835190587785,
+  "n_posts": null,
+  "n_people": 2079,
+  "companies": 360,
+  "source": "out/s3-levels.txt:5"
+ },
+ {
+  "id": "lvl_med_3",
+  "text": "typical post of the median other person relative to the person with the highest typical post, companies with 3+ sample people (median, bootstrap interval)",
+  "value": 0.2829499396797171,
+  "lo": 0.2517876244438872,
+  "hi": 0.31064398610553756,
+  "n_posts": null,
+  "n_people": 1877,
+  "companies": 259,
+  "source": "out/s3-levels.txt:8"
+ },
+ {
+  "id": "lvl_second_3",
+  "text": "typical post of the second person relative to the top person, companies with 3+ sample people",
+  "value": 0.6542582691764577,
+  "lo": 0.5947469887127015,
+  "hi": 0.6853795756918016,
+  "n_posts": null,
+  "n_people": 1877,
+  "companies": 259,
+  "source": "out/s3-levels.txt:9"
+ },
+ {
+  "id": "share_top_3",
+  "text": "share of sample reactions from the person with the most reactions, companies with 3+ sample people (median, bootstrap interval)",
+  "value": 0.45575149652159846,
+  "lo": 0.43352246587946636,
+  "hi": 0.49024265807850514,
+  "n_posts": null,
+  "n_people": 1877,
+  "companies": 259,
+  "source": "out/s3-levels.txt:10"
+ },
+ {
+  "id": "lvl_med_5",
+  "text": "typical post of the median other person relative to the person with the highest typical post, companies with 5+ sample people (median, bootstrap interval)",
+  "value": 0.2439491910433309,
+  "lo": 0.19251399272159236,
+  "hi": 0.2791278160243877,
+  "n_posts": null,
+  "n_people": 1563,
+  "companies": 168,
+  "source": "out/s3-levels.txt:13"
+ },
+ {
+  "id": "lvl_second_5",
+  "text": "typical post of the second person relative to the top person, companies with 5+ sample people",
+  "value": 0.656393346893249,
+  "lo": 0.5943176893084909,
+  "hi": 0.7006326770220935,
+  "n_posts": null,
+  "n_people": 1563,
+  "companies": 168,
+  "source": "out/s3-levels.txt:14"
+ },
+ {
+  "id": "share_top_5",
+  "text": "share of sample reactions from the person with the most reactions, companies with 5+ sample people (median, bootstrap interval)",
+  "value": 0.3953580166859034,
+  "lo": 0.36795086543830263,
+  "hi": 0.41694703952234335,
+  "n_posts": null,
+  "n_people": 1563,
+  "companies": 168,
+  "source": "out/s3-levels.txt:15"
+ },
+ {
+  "id": "coverage_ratio",
+  "text": "tracked people with any own post divided by the employee count, median across companies (bootstrap interval)",
+  "value": 0.1,
+  "lo": 0.09090909090909091,
+  "hi": 0.11627906976744186,
+  "n_posts": null,
+  "n_people": null,
+  "companies": 589,
+  "source": "out/s3-levels.txt:17"
+ },
+ {
+  "id": "team_median",
+  "text": "tracked people with any own post per company, median",
+  "value": 9,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": 24978,
+  "companies": 748,
+  "source": "out/s3-levels.txt:18"
+ },
+ {
+  "id": "cw_one_person_share",
+  "text": "share of company-weeks with a tracked original in which only one person posted (percent)",
+  "value": 54.12020033388982,
+  "lo": null,
+  "hi": null,
+  "n_posts": null,
+  "n_people": null,
+  "company_weeks": 29950,
+  "source": "out/s3-levels.txt:19"
+ }
+]

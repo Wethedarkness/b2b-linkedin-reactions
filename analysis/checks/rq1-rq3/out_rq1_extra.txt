@@ -1,0 +1,26 @@
+--- A. main sample, 100 of my own random splits (point estimates)
+  r2_month   mean 0.0313 sd 0.0022 min 0.0256 p2.5 0.0272 p97.5 0.0353 max 0.0367
+  r2_author  mean 0.7078 sd 0.0029 min 0.6997 p2.5 0.7023 p97.5 0.7131 max 0.7137
+  r2_feat    mean 0.3038 sd 0.0037 min 0.2949 p2.5 0.2963 p97.5 0.3101 max 0.3129
+  r2_full    mean 0.7649 sd 0.0025 min 0.7575 p2.5 0.7601 p97.5 0.7690 max 0.7712
+  r2_alone   mean 0.2827 sd 0.0036 min 0.2742 p2.5 0.2760 p97.5 0.2882 max 0.2938
+  author     mean 69.8403 sd 0.3046 min 69.0451 p2.5 69.2323 p97.5 70.4005 max 70.5182
+  feat       mean 5.8873 sd 0.1530 min 5.5148 p2.5 5.5912 p97.5 6.1824 max 6.2427
+  left       mean 24.2724 sd 0.2597 min 23.5550 p2.5 23.8115 p97.5 24.7761 max 24.9530
+--- X. Sensitivity check: original split rule with a separate estimator
+  main, their random split                     n 18147 | G 2303 | r2_month 0.0307 | r2_author 0.7121 | r2_feat 0.2973 | r2_full 0.7654 | r2_alone 0.2765 | author 70.29 | feat 5.50 | left 24.20
+  company models, their random split           r2_company 0.3760 | company 35.62 | then_author 34.67 | peer_n 16108 | peer_people 2079 | peer_only 10.09 | author_same_posts 70.60
+--- B. company models
+  last fifth (deterministic)                   r2_company 0.2541 | company 36.24 | then_author 33.77 | peer_n 16100 | peer_people 2078 | peer_only 8.08 | author_same_posts 69.54
+  my 20 random splits: r2_company         mean 0.378 min 0.371 max 0.385
+  my 20 random splits: company            mean 35.773 min 35.179 max 36.423
+  my 20 random splits: then_author        mean 34.069 min 33.491 max 34.576
+  my 20 random splits: peer_n             mean 16108.900 min 16107.000 max 16112.000
+  my 20 random splits: peer_people        mean 2079.000 min 2079.000 max 2079.000
+  my 20 random splits: peer_only          mean 10.732 min 10.015 max 11.428
+  my 20 random splits: author_same_posts  mean 70.194 min 69.760 max 70.732
+--- E. sensitivity rows, last fifth (deterministic)
+  30+ posts, last                              n 14246 | G 1197 | r2_month -0.2901 | r2_author 0.6626 | r2_feat 0.1097 | r2_full 0.7179 | r2_alone 0.2746 | author 73.85 | feat 4.28 | left 21.87
+  company half A, last                         n 8793 | G 1082 | r2_month -0.1718 | r2_author 0.6098 | r2_feat 0.2186 | r2_full 0.6911 | r2_alone 0.2850 | author 66.70 | feat 6.94 | left 26.36
+  company half B, last                         n 9353 | G 1222 | r2_month -0.1869 | r2_author 0.6802 | r2_feat 0.1909 | r2_full 0.7331 | r2_alone 0.2755 | author 73.05 | feat 4.46 | left 22.49
+  rank outcome, last                           n 18147 | G 2303 | r2_month -0.1597 | r2_author 0.6072 | r2_feat 0.2391 | r2_full 0.6843 | r2_alone 0.2632 | author 66.13 | feat 6.65 | left 27.22

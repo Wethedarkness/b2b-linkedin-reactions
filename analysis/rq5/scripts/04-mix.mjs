@@ -1,0 +1,6 @@
+import {groups,sample,emit,counts} from './common.mjs';import {rx,holm,pNorm,quantile,rng} from '../../lib.mjs';
+const tests=[],B=5000,rnd=rng(50505),ci=(value,x)=>({value,lo:quantile(x,.025),hi:quantile(x,.975)});
+for(const k of ['fc','prior'])for(const t of ['comments','share']){
+const pool=sample(k).filter(r=>r.cat==='personal_story');const ar=[0,2].map(i=>{const start=pool.filter(r=>groups[k](r)===i),a=start.filter(r=>t==='comments'||(r.hasRB&&Object.values(rx(r)).reduce((s,x)=>s+x,0)===r.r));const rows=[...Map.groupBy(a,r=>r.pid).values()].map(l=>l.reduce(([s,n],r)=>[s+(t==='comments'?r.c:rx(r).love+rx(r).support),n+r.r],[0,0]));
+const stat=(resample=false)=>{let x=0,y=0;for(let j=0;j<rows.length;j++){const [m,n]=rows[resample?Math.floor(rnd()*rows.length):j];x+=m;y+=n}return 100*x/y};const draws=Array.from({length:B},()=>stat(true));return {summary:{...counts(a),missing:start.length-a.length,...ci(stat(),draws)},draws}});
+const [low,high]=ar.map(t=>t.summary),d=ar[1].draws.map((v,i)=>v-ar[0].draws[i]),m=d.reduce((a,b)=>a+b)/B,se=Math.sqrt(d.reduce((a,b)=>a+(b-m)**2,0)/(B-1)),v=high.value-low.value;tests.push({k,t,low,high,...ci(v,d),se,...pNorm(v/se)})}for(const x of holm(tests))emit(x.k+'.'+x.t,x);

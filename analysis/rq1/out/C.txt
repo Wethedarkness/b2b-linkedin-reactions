@@ -1,0 +1,17 @@
+{"id":"tail10_n","text":"Top 10% posts","value":9094,"lo":null,"hi":null,"n_posts":9094,"n_people":1149}
+{"id":"tail10_g","text":"Distinct authors of these posts","value":1149,"lo":null,"hi":null,"n_posts":9094,"n_people":1149}
+{"id":"tail10_cut","text":"Reactions at sample cutoff","value":189,"lo":null,"hi":null,"n_posts":9094,"n_people":1149}
+BOOT tail10 B 2000 seed 171205 posts 9094 people 2303
+{"id":"tail10_below","text":"Share below own leave-one-out median","value":0.13294479876841875,"lo":0.1055256638515554,"hi":0.16191434815389805,"n_posts":9094,"n_people":1149,"se":0.014505845660815723}
+{"id":"tail10_q75","text":"Share below own leave-one-out 75th percentile","value":0.33351660435451946,"lo":0.30228696004713473,"hi":0.3676496275009949,"n_posts":9094,"n_people":1149,"se":0.01712860668332794}
+{"id":"tail10_hit","text":"Share at or above own leave-one-out 90th percentile","value":0.43028370354079615,"lo":0.40394364239571634,"hi":0.4546090147763327,"n_posts":9094,"n_people":1149,"se":0.013055565375300195}
+{"id":"tail10_elite","text":"Share written by authors with highest 10% of medians","value":0.6207389487574225,"lo":0.5662918317794848,"hi":0.6775229140767697,"n_posts":9094,"n_people":1149,"se":0.028598139981618524}
+{"id":"tail1_n","text":"Top 1% posts","value":909,"lo":null,"hi":null,"n_posts":909,"n_people":212}
+{"id":"tail1_g","text":"Distinct authors of these posts","value":212,"lo":null,"hi":null,"n_posts":909,"n_people":212}
+{"id":"tail1_cut","text":"Reactions at sample cutoff","value":1035,"lo":null,"hi":null,"n_posts":909,"n_people":212}
+BOOT tail1 B 2000 seed 171205 posts 909 people 2303
+{"id":"tail1_below","text":"Share below own leave-one-out median","value":0.056105610561056105,"lo":0.0033076074972436605,"hi":0.10786677721130525,"n_posts":909,"n_people":212,"se":0.02779563357897494}
+{"id":"tail1_q75","text":"Share below own leave-one-out 75th percentile","value":0.1925192519251925,"lo":0.08238213743847833,"hi":0.2817457257437878,"n_posts":909,"n_people":212,"se":0.05103895384545998}
+{"id":"tail1_hit","text":"Share at or above own leave-one-out 90th percentile","value":0.6358635863586358,"lo":0.5329450611635523,"hi":0.7541606104651163,"n_posts":909,"n_people":212,"se":0.05651441759564506}
+{"id":"tail1_elite","text":"Share written by authors with highest 10% of medians","value":0.8360836083608361,"lo":0.7604824685004041,"hi":0.9002300515130681,"n_posts":909,"n_people":212,"se":0.036870107037098275}
+{"id":"elite_n","text":"Number of highest-median authors","value":230,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}

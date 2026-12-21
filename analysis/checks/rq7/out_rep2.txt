@@ -1,0 +1,69 @@
+== SAMPLE
+all own posts 229559 people 24978 companies 748
+originals (rep=false) 179407 people 21258 companies 744
+locked sample 90944 people 2303 companies 587
+rows whose pid maps to >1 cid: 159
+duplicate ids in file: 0
+== SANITY standard model (reference: img12 1.22 [1.19,1.25]; img3 1.74 [1.68,1.80]; link 0.69 [0.67,0.71]; q 0.87 [0.84,0.90]; linkText 0.81 [0.78,0.83])
+  fmt:img12 1.215 [1.185, 1.246] p=2.57e-53
+  fmt:img3 1.740 [1.679, 1.804] p=5.58e-200
+  fmt:video 1.159 [1.114, 1.207] p=4.11e-13
+  fmt:pdf 0.984 [0.923, 1.049] p=6.20e-1
+  fmt:link 0.689 [0.666, 0.712] p=5.59e-107
+  q 0.869 [0.837, 0.902] p=1.06e-13
+  hash 0.954 [0.931, 0.977] p=9.31e-5
+  linkText 0.805 [0.783, 0.829] p=4.86e-51
+  tagP 1.149 [1.124, 1.173] p=1.30e-37
+  tagC 1.259 [1.232, 1.287] p=7.42e-94
+== FOCAL: timing set 88868 people 2303 companies 586 | weekly set (first/last observed week dropped) 86143 people 2274 companies 585
+shares: own original <24h 36.0% | teammate original <24h 58.6% | own quote 7.4% | teammate quote 31.7% | posts with own original at exactly 24h+-0s..., i.e. <=24h but not <24h: 187
+== 1. MAIN (4 flags; paper own 0.876 [0.861, 0.890], teammate 1.013 [0.994, 1.033], Holm p 0.18; quote flags 0.956 [0.935, 0.978], 1.040 [1.024, 1.056])
+   own24 0.876 [0.861, 0.890] p=5.45e-58 z=-16.06 Holm4 p=2.18e-57
+   tm24 1.013 [0.994, 1.033] p=1.80e-1 z=1.34 Holm4 p=0.180
+   ownq24 0.956 [0.935, 0.978] p=7.15e-5 z=-3.97 Holm4 p=0.000143
+   tmq24 1.040 [1.024, 1.056] p=7.88e-7 z=4.94 Holm4 p=0.00000236
+   N 88868 clusters 586
+   clustered by person: own24 0.876 [0.862, 0.889] p=8.39e-65 | tm24 1.013 [0.997, 1.030] p=1.10e-1
+   no trait controls: own24 0.855 [0.840, 0.870] p=4.40e-68 | tm24 1.017 [0.996, 1.039] p=1.11e-1
+== 2. GAP (paper own: u10 0.671; 0.726 [0.701, 0.752]; 0.770; 0.813; 0.856; 0.901 [0.880, 0.922] | teammate 1.015 [0.985,1.045]; 1.011 [0.983,1.040]; 1.002 [0.975,1.030]; 0.984 [0.957,1.012])
+   own u10 0.671 [0.621, 0.726] p=2.92e-23 3.0%
+   own 10m-6h 0.726 [0.701, 0.752] p=7.17e-71 9.2%
+   own 6-24h 0.770 [0.750, 0.790] p=1.53e-86 23.7%
+   own 1-2d 0.813 [0.793, 0.834] p=6.30e-59 20.6%
+   own 2-4d 0.856 [0.836, 0.877] p=2.30e-37 15.5%
+   own 4-7d 0.901 [0.880, 0.922] p=1.87e-18 11.9%
+   teammate <6h 1.015 [0.985, 1.045] p=3.42e-1 40.1%
+   teammate 6-24h 1.011 [0.983, 1.040] p=4.57e-1 18.5%
+   teammate 1-2d 1.002 [0.975, 1.030] p=8.83e-1 9.6%
+   teammate 2-4d 0.984 [0.957, 1.012] p=2.55e-1 7.0%
+== 2b. DOSE (paper: 1 own 0.894 [0.880, 0.908]; 2+ own 0.814 [0.788, 0.840]; 1 teammate 1.012; 2-3 1.015; 4+ teammates 1.019 [0.978, 1.062])
+   o1 0.894 [0.880, 0.908] p=1.15e-45
+   o2 0.814 [0.788, 0.840] p=4.15e-37
+   t1 1.012 [0.994, 1.032] p=1.94e-1
+   t23 1.015 [0.988, 1.042] p=2.76e-1
+   t4 1.019 [0.978, 1.062] p=3.70e-1
+   share 4+ teammates 18.7%
+== 3. PLACEBO shift 1 (paper 0.991 [0.975, 1.008], flag on 56.6%)
+   fake teammate 0.991 [0.975, 1.008] p=3.09e-1 on for 56.6%
+== 5. EQUAL-VOLUME WEEKS (paper: 17,716 posts = 8,191 / 5,727 / 3,798; same 0.910 [0.884, 0.936]; two-person 1.024 [0.991, 1.059]; ratio 0.889 [0.856, 0.922])
+   N 17716 only 8191 same 5727 two 3798 | same 0.910 [0.884, 0.936] p=9.02e-11 | two 1.024 [0.991, 1.059] p=1.61e-1
+   ratio same/two (re-parameterised): 0.889 [0.856, 0.922] p=5.99e-10
+== 5b. WEEKLY DOSE on 86143 posts (paper: own 2: 0.902 [0.887, 0.916]; 3: 0.835 [0.816, 0.853]; 4-5 0.779; 6+ 0.714)
+   o2 0.902 [0.887, 0.916] p=1.60e-35
+   o3 0.835 [0.816, 0.853] p=1.37e-57
+   o45 0.779 [0.759, 0.800] p=2.25e-78
+   o6 0.714 [0.679, 0.750] p=2.57e-40
+   t1 1.008 [0.985, 1.033] p=4.89e-1
+   t23 1.013 [0.987, 1.039] p=3.47e-1
+   t49 1.036 [1.002, 1.072] p=4.00e-2
+   t10 1.019 [0.968, 1.072] p=4.80e-1
+== 6a. PERSON-WEEK TOTALS (paper: 45,957 person-weeks; 2: 1.920 [1.883, 1.958]; 3: 2.729 [2.645, 2.816]; 4-5: 3.693 [3.556, 3.836])
+   person-weeks 45957 of 46491 people 2233 | 2: 1.920 [1.883, 1.958] p=0.00e+0 | 3: 2.729 [2.645, 2.816] p=0.00e+0 | 4-5: 3.693 [3.556, 3.836] p=0.00e+0 | 6+: 5.393 [4.981, 5.840] p=0.00e+0
+== (g) LEVELS (paper: 259 companies; 0.283 [0.252, 0.311]; share 0.456 [0.434, 0.490]; coverage 0.100 [0.091, 0.116] at 589 companies)
+   companies 3+: 259 | median other / top (geometric mean of 1+r): 0.283 [0.252, 0.311] | top share: 0.456 [0.434, 0.490]
+   coverage: companies with employee count 589 of 748 | median tracked/employees 0.100 [0.091, 0.116]
+== 4. STRICT (paper: person x month own 0.934 [0.921, 0.948]; person x week own 0.958 [0.939, 0.976]; person + company x week teammate 1.035 [1.011, 1.060]; matched cells own 0.965 [0.936, 0.995] N=26,236)
+   person x month: own24 0.934 [0.921, 0.948] p=1.24e-20 | tm24 1.017 [0.999, 1.034] p=5.92e-2
+   matched person x week x format x topic cells: N 26236 cells 9963 | own24 0.965 [0.936, 0.995] p=2.35e-2 | tm24 1.008 [0.971, 1.048] p=6.68e-1
+   person + company x week: own24 0.913 [0.898, 0.928] p=3.95e-26 | tm24 1.035 [1.011, 1.060] p=3.56e-3
+   person x week: own24 0.958 [0.939, 0.976] p=1.00e-5 | tm24 1.013 [0.988, 1.039] p=3.24e-1

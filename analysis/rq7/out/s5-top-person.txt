@@ -1,0 +1,8 @@
+RQ7 top person vs other teammates (EXPLORATORY). Run 2026-12-18T04:19:37.482Z. Companies with 3+ locked-sample people: 259. Focal posts there: 71080 (11101 by the top person, 59979 by others), people 1877.
+OTHERS' posts | the company's TOP person posted an original within 24h: 1.025x [1.004, 1.047] | flag on for 23.2% | N=59979, people=1618, companies=259
+OTHERS' posts | another teammate (not the top person) posted an original within 24h: 1.018x [0.997, 1.040] | flag on for 67.4%
+OTHERS' posts | own original within 24h: 0.875x [0.858, 0.892]
+TOP PERSON's posts | any teammate posted an original within 24h: 1.001x [0.963, 1.040] | flag on for 58.4% | N=11101, people=259, companies=259
+TOP PERSON's posts | own original within 24h: 0.894x [0.862, 0.927]
+ALL focal posts | a teammate WITH 10+ sample posts posted an original within 24h: 1.011x [0.991, 1.030] | flag on for 56.3% | N=88868
+ALL focal posts | a teammate with FEWER than 10 sample posts posted an original within 24h: 1.016x [0.991, 1.042] | flag on for 10.7%

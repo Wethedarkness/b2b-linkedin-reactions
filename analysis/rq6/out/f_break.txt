@@ -1,0 +1,540 @@
+F. BREAK TESTS. Selection rule applied to out/b_multipliers.txt: no row moved after Holm, so there is no "clearest changed" multiplier.
+I test (a) the row closest to a change = largest |z| in B2 = format: link card, plus the other four rows with unadjusted p < 0.05; (b) the clearest "did not change" = hashtags (narrowest ratio interval); (c) the habit changes of A, which are the clearest "it changed" finding overall.
+
+split sizes (person-years with 10+ posts): half0: 58234 posts, 532 people | half1: 54344 posts, 535 people | cohort2021: 81929 posts, 737 people | later: 30649 posts, 330 people
+
+F.half0. change test in half0
+posts 41394 (2021-22: 10550, 2025-26: 30844), people 512 (2021-22: 204, 2025-26: 490, in both: 182)
+  outcome reactions: trait | 2021-22 multiplier | 2025-26 multiplier | ratio late/early | z | p | Holm p (m=10)
+  format: 1-2 images       1.46 [1.32, 1.62]   1.36 [1.27, 1.46]   0.93 [0.82, 1.06]   -1.08    0.2787    0.7343  did not move (inside 0.80-1.25)
+@F.half0.reactions.format: 1-2 images.early	1.46363	1.32153	1.62100	10550	204	reactions multiplier 2021-22, format: 1-2 images (change test in half0)
+@F.half0.reactions.format: 1-2 images.late	1.36437	1.27087	1.46476	30844	490	reactions multiplier 2025-26, format: 1-2 images (change test in half0)
+@F.half0.reactions.format: 1-2 images.ratio	0.932187	0.820965	1.05848	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, format: 1-2 images (change test in half0)
+@F.half0.reactions.format: 1-2 images.holm	0.734277			41394	512	reactions: Holm-adjusted p of the change, format: 1-2 images (change test in half0)
+@F.half0.reactions.format: 1-2 images.p	0.278683			41394	512	reactions: unadjusted p of the change, format: 1-2 images (change test in half0)
+  format: 3+ images        2.28 [1.95, 2.67]   1.97 [1.82, 2.13]   0.86 [0.72, 1.03]   -1.62    0.1043    0.7301  not determined
+@F.half0.reactions.format: 3+ images.early	2.28020	1.94681	2.67067	10550	204	reactions multiplier 2021-22, format: 3+ images (change test in half0)
+@F.half0.reactions.format: 3+ images.late	1.96685	1.81704	2.12900	30844	490	reactions multiplier 2025-26, format: 3+ images (change test in half0)
+@F.half0.reactions.format: 3+ images.ratio	0.862578	0.721656	1.03102	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, format: 3+ images (change test in half0)
+@F.half0.reactions.format: 3+ images.holm	0.730108			41394	512	reactions: Holm-adjusted p of the change, format: 3+ images (change test in half0)
+@F.half0.reactions.format: 3+ images.p	0.104301			41394	512	reactions: unadjusted p of the change, format: 3+ images (change test in half0)
+  format: video            1.09 [0.91, 1.30]   1.25 [1.12, 1.41]   1.16 [0.93, 1.43]    1.33    0.1836    0.7343  not determined
+@F.half0.reactions.format: video.early	1.08564	0.906625	1.30001	10550	204	reactions multiplier 2021-22, format: video (change test in half0)
+@F.half0.reactions.format: video.late	1.25466	1.11656	1.40983	30844	490	reactions multiplier 2025-26, format: video (change test in half0)
+@F.half0.reactions.format: video.ratio	1.15568	0.933736	1.43038	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, format: video (change test in half0)
+@F.half0.reactions.format: video.holm	0.734277			41394	512	reactions: Holm-adjusted p of the change, format: video (change test in half0)
+@F.half0.reactions.format: video.p	0.183569			41394	512	reactions: unadjusted p of the change, format: video (change test in half0)
+  format: link card        0.65 [0.58, 0.72]   0.73 [0.67, 0.79]   1.13 [0.99, 1.28]    1.80    0.0722    0.6494  not determined
+@F.half0.reactions.format: link card.early	0.646856	0.581985	0.718958	10550	204	reactions multiplier 2021-22, format: link card (change test in half0)
+@F.half0.reactions.format: link card.late	0.728107	0.674058	0.786491	30844	490	reactions multiplier 2025-26, format: link card (change test in half0)
+@F.half0.reactions.format: link card.ratio	1.12561	0.989405	1.28057	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, format: link card (change test in half0)
+@F.half0.reactions.format: link card.holm	0.649410			41394	512	reactions: Holm-adjusted p of the change, format: link card (change test in half0)
+@F.half0.reactions.format: link card.p	0.0721566			41394	512	reactions: unadjusted p of the change, format: link card (change test in half0)
+  length: 300-799          1.35 [1.25, 1.46]   1.25 [1.16, 1.34]   0.92 [0.83, 1.02]   -1.56    0.1181    0.7301  did not move (inside 0.80-1.25)
+@F.half0.reactions.length: 300-799.early	1.35254	1.25174	1.46146	10550	204	reactions multiplier 2021-22, length: 300-799 (change test in half0)
+@F.half0.reactions.length: 300-799.late	1.24583	1.16250	1.33513	30844	490	reactions multiplier 2025-26, length: 300-799 (change test in half0)
+@F.half0.reactions.length: 300-799.ratio	0.921101	0.830886	1.02111	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, length: 300-799 (change test in half0)
+@F.half0.reactions.length: 300-799.holm	0.730108			41394	512	reactions: Holm-adjusted p of the change, length: 300-799 (change test in half0)
+@F.half0.reactions.length: 300-799.p	0.118108			41394	512	reactions: unadjusted p of the change, length: 300-799 (change test in half0)
+  length: 800-1499         1.63 [1.47, 1.80]   1.39 [1.28, 1.51]   0.85 [0.75, 0.97]   -2.38    0.0175    0.1750  not determined
+@F.half0.reactions.length: 800-1499.early	1.62504	1.47022	1.79617	10550	204	reactions multiplier 2021-22, length: 800-1499 (change test in half0)
+@F.half0.reactions.length: 800-1499.late	1.38904	1.27622	1.51183	30844	490	reactions multiplier 2025-26, length: 800-1499 (change test in half0)
+@F.half0.reactions.length: 800-1499.ratio	0.854772	0.750988	0.972898	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, length: 800-1499 (change test in half0)
+@F.half0.reactions.length: 800-1499.holm	0.174998			41394	512	reactions: Holm-adjusted p of the change, length: 800-1499 (change test in half0)
+@F.half0.reactions.length: 800-1499.p	0.0174998			41394	512	reactions: unadjusted p of the change, length: 800-1499 (change test in half0)
+  length: 1500+            1.88 [1.58, 2.23]   1.56 [1.35, 1.81]   0.83 [0.66, 1.04]   -1.58    0.1132    0.7301  not determined
+@F.half0.reactions.length: 1500+.early	1.87824	1.58029	2.23236	10550	204	reactions multiplier 2021-22, length: 1500+ (change test in half0)
+@F.half0.reactions.length: 1500+.late	1.56326	1.34763	1.81339	30844	490	reactions multiplier 2025-26, length: 1500+ (change test in half0)
+@F.half0.reactions.length: 1500+.ratio	0.832302	0.663169	1.04457	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, length: 1500+ (change test in half0)
+@F.half0.reactions.length: 1500+.holm	0.730108			41394	512	reactions: Holm-adjusted p of the change, length: 1500+ (change test in half0)
+@F.half0.reactions.length: 1500+.p	0.113247			41394	512	reactions: unadjusted p of the change, length: 1500+ (change test in half0)
+  ends with ?              0.67 [0.56, 0.79]   0.79 [0.73, 0.86]   1.19 [0.98, 1.45]    1.72    0.0849    0.6789  not determined
+@F.half0.reactions.ends with ?.early	0.666674	0.561333	0.791784	10550	204	reactions multiplier 2021-22, ends with ? (change test in half0)
+@F.half0.reactions.ends with ?.late	0.792031	0.727731	0.862013	30844	490	reactions multiplier 2025-26, ends with ? (change test in half0)
+@F.half0.reactions.ends with ?.ratio	1.18803	0.976596	1.44525	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, ends with ? (change test in half0)
+@F.half0.reactions.ends with ?.holm	0.678879			41394	512	reactions: Holm-adjusted p of the change, ends with ? (change test in half0)
+@F.half0.reactions.ends with ?.p	0.0848599			41394	512	reactions: unadjusted p of the change, ends with ? (change test in half0)
+  hashtags                 0.97 [0.91, 1.04]   0.92 [0.87, 0.98]   0.95 [0.86, 1.04]   -1.18    0.2388    0.7343  did not move (inside 0.80-1.25)
+@F.half0.reactions.hashtags.early	0.974733	0.913968	1.03954	10550	204	reactions multiplier 2021-22, hashtags (change test in half0)
+@F.half0.reactions.hashtags.late	0.922102	0.869919	0.977417	30844	490	reactions multiplier 2025-26, hashtags (change test in half0)
+@F.half0.reactions.hashtags.ratio	0.946005	0.862544	1.03754	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, hashtags (change test in half0)
+@F.half0.reactions.hashtags.holm	0.734277			41394	512	reactions: Holm-adjusted p of the change, hashtags (change test in half0)
+@F.half0.reactions.hashtags.p	0.238829			41394	512	reactions: unadjusted p of the change, hashtags (change test in half0)
+  link in text             0.77 [0.68, 0.86]   0.80 [0.74, 0.86]   1.04 [0.92, 1.19]    0.63    0.5287    0.7343  did not move (inside 0.80-1.25)
+@F.half0.reactions.link in text.early	0.765888	0.683693	0.857965	10550	204	reactions multiplier 2021-22, link in text (change test in half0)
+@F.half0.reactions.link in text.late	0.798668	0.742721	0.858830	30844	490	reactions multiplier 2025-26, link in text (change test in half0)
+@F.half0.reactions.link in text.ratio	1.04280	0.915327	1.18803	41394	512	reactions: ratio of multipliers 2025-26 over 2021-22, link in text (change test in half0)
+@F.half0.reactions.link in text.holm	0.734277			41394	512	reactions: Holm-adjusted p of the change, link in text (change test in half0)
+@F.half0.reactions.link in text.p	0.528685			41394	512	reactions: unadjusted p of the change, link in text (change test in half0)
+@F.half0.N	41394			41394	512	posts in the pooled change model (change test in half0)
+@F.half0.G	512			41394	512	people in the pooled change model (change test in half0)
+@F.half0.both	182			41394	182	people with posts in both periods (change test in half0)
+@F.half0.N0	10550			10550	204	posts 2021-22 (change test in half0)
+@F.half0.N1	30844			30844	490	posts 2025-26 (change test in half0)
+@F.half0.G0	204			10550	204	people 2021-22 (change test in half0)
+@F.half0.G1	490			30844	490	people 2025-26 (change test in half0)
+
+F.half1. change test in half1
+posts 38663 (2021-22: 9044, 2025-26: 29619), people 525 (2021-22: 179, 2025-26: 504, in both: 158)
+  outcome reactions: trait | 2021-22 multiplier | 2025-26 multiplier | ratio late/early | z | p | Holm p (m=10)
+  format: 1-2 images       1.44 [1.26, 1.66]   1.28 [1.21, 1.36]   0.89 [0.78, 1.01]   -1.76    0.0791    0.6326  not determined
+@F.half1.reactions.format: 1-2 images.early	1.44277	1.25690	1.65611	9044	179	reactions multiplier 2021-22, format: 1-2 images (change test in half1)
+@F.half1.reactions.format: 1-2 images.late	1.28336	1.21193	1.35900	29619	504	reactions multiplier 2025-26, format: 1-2 images (change test in half1)
+@F.half1.reactions.format: 1-2 images.ratio	0.889516	0.780555	1.01369	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, format: 1-2 images (change test in half1)
+@F.half1.reactions.format: 1-2 images.holm	0.632598			38663	525	reactions: Holm-adjusted p of the change, format: 1-2 images (change test in half1)
+@F.half1.reactions.format: 1-2 images.p	0.0790748			38663	525	reactions: unadjusted p of the change, format: 1-2 images (change test in half1)
+  format: 3+ images        1.88 [1.51, 2.33]   1.85 [1.71, 2.01]   0.99 [0.80, 1.21]   -0.12    0.9058    1.0000  did not move (inside 0.80-1.25)
+@F.half1.reactions.format: 3+ images.early	1.87618	1.51186	2.32828	9044	179	reactions multiplier 2021-22, format: 3+ images (change test in half1)
+@F.half1.reactions.format: 3+ images.late	1.85312	1.70767	2.01095	29619	504	reactions multiplier 2025-26, format: 3+ images (change test in half1)
+@F.half1.reactions.format: 3+ images.ratio	0.987710	0.804774	1.21223	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, format: 3+ images (change test in half1)
+@F.half1.reactions.format: 3+ images.holm	1			38663	525	reactions: Holm-adjusted p of the change, format: 3+ images (change test in half1)
+@F.half1.reactions.format: 3+ images.p	0.905806			38663	525	reactions: unadjusted p of the change, format: 3+ images (change test in half1)
+  format: video            1.20 [0.96, 1.51]   1.15 [1.03, 1.29]   0.96 [0.79, 1.16]   -0.43    0.6702    1.0000  not determined
+@F.half1.reactions.format: video.early	1.20337	0.959005	1.51000	9044	179	reactions multiplier 2021-22, format: video (change test in half1)
+@F.half1.reactions.format: video.late	1.15353	1.03174	1.28970	29619	504	reactions multiplier 2025-26, format: video (change test in half1)
+@F.half1.reactions.format: video.ratio	0.958583	0.789011	1.16460	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, format: video (change test in half1)
+@F.half1.reactions.format: video.holm	1			38663	525	reactions: Holm-adjusted p of the change, format: video (change test in half1)
+@F.half1.reactions.format: video.p	0.670208			38663	525	reactions: unadjusted p of the change, format: video (change test in half1)
+  format: link card        0.59 [0.49, 0.70]   0.69 [0.64, 0.75]   1.18 [0.99, 1.40]    1.84    0.0659    0.5928  not determined
+@F.half1.reactions.format: link card.early	0.585999	0.492253	0.697598	9044	179	reactions multiplier 2021-22, format: link card (change test in half1)
+@F.half1.reactions.format: link card.late	0.689598	0.638074	0.745282	29619	504	reactions multiplier 2025-26, format: link card (change test in half1)
+@F.half1.reactions.format: link card.ratio	1.17679	0.989377	1.39970	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, format: link card (change test in half1)
+@F.half1.reactions.format: link card.holm	0.592800			38663	525	reactions: Holm-adjusted p of the change, format: link card (change test in half1)
+@F.half1.reactions.format: link card.p	0.0658667			38663	525	reactions: unadjusted p of the change, format: link card (change test in half1)
+  length: 300-799          1.24 [1.14, 1.35]   1.18 [1.13, 1.23]   0.95 [0.87, 1.05]   -0.96    0.3370    1.0000  did not move (inside 0.80-1.25)
+@F.half1.reactions.length: 300-799.early	1.23744	1.13731	1.34638	9044	179	reactions multiplier 2021-22, length: 300-799 (change test in half1)
+@F.half1.reactions.length: 300-799.late	1.18016	1.13229	1.23005	29619	504	reactions multiplier 2025-26, length: 300-799 (change test in half1)
+@F.half1.reactions.length: 300-799.ratio	0.953712	0.865756	1.05060	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, length: 300-799 (change test in half1)
+@F.half1.reactions.length: 300-799.holm	1			38663	525	reactions: Holm-adjusted p of the change, length: 300-799 (change test in half1)
+@F.half1.reactions.length: 300-799.p	0.337046			38663	525	reactions: unadjusted p of the change, length: 300-799 (change test in half1)
+  length: 800-1499         1.42 [1.25, 1.61]   1.29 [1.22, 1.36]   0.91 [0.79, 1.05]   -1.34    0.1818    1.0000  not determined
+@F.half1.reactions.length: 800-1499.early	1.42007	1.24877	1.61487	9044	179	reactions multiplier 2021-22, length: 800-1499 (change test in half1)
+@F.half1.reactions.length: 800-1499.late	1.28860	1.21967	1.36143	29619	504	reactions multiplier 2025-26, length: 800-1499 (change test in half1)
+@F.half1.reactions.length: 800-1499.ratio	0.907420	0.786814	1.04651	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, length: 800-1499 (change test in half1)
+@F.half1.reactions.length: 800-1499.holm	1			38663	525	reactions: Holm-adjusted p of the change, length: 800-1499 (change test in half1)
+@F.half1.reactions.length: 800-1499.p	0.181818			38663	525	reactions: unadjusted p of the change, length: 800-1499 (change test in half1)
+  length: 1500+            1.64 [1.35, 1.98]   1.33 [1.25, 1.42]   0.81 [0.66, 1.00]   -1.97    0.0489    0.4886  not determined
+@F.half1.reactions.length: 1500+.early	1.63564	1.34910	1.98304	9044	179	reactions multiplier 2021-22, length: 1500+ (change test in half1)
+@F.half1.reactions.length: 1500+.late	1.33135	1.24559	1.42301	29619	504	reactions multiplier 2025-26, length: 1500+ (change test in half1)
+@F.half1.reactions.length: 1500+.ratio	0.813961	0.663210	0.998978	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, length: 1500+ (change test in half1)
+@F.half1.reactions.length: 1500+.holm	0.488630			38663	525	reactions: Holm-adjusted p of the change, length: 1500+ (change test in half1)
+@F.half1.reactions.length: 1500+.p	0.0488630			38663	525	reactions: unadjusted p of the change, length: 1500+ (change test in half1)
+  ends with ?              0.70 [0.59, 0.82]   0.78 [0.74, 0.83]   1.12 [0.95, 1.33]    1.36    0.1754    1.0000  not determined
+@F.half1.reactions.ends with ?.early	0.697372	0.594369	0.818224	9044	179	reactions multiplier 2021-22, ends with ? (change test in half1)
+@F.half1.reactions.ends with ?.late	0.783735	0.738899	0.831291	29619	504	reactions multiplier 2025-26, ends with ? (change test in half1)
+@F.half1.reactions.ends with ?.ratio	1.12384	0.949208	1.33060	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, ends with ? (change test in half1)
+@F.half1.reactions.ends with ?.holm	1			38663	525	reactions: Holm-adjusted p of the change, ends with ? (change test in half1)
+@F.half1.reactions.ends with ?.p	0.175413			38663	525	reactions: unadjusted p of the change, ends with ? (change test in half1)
+  hashtags                 0.92 [0.85, 1.00]   0.91 [0.86, 0.96]   0.99 [0.89, 1.09]   -0.24    0.8127    1.0000  did not move (inside 0.80-1.25)
+@F.half1.reactions.hashtags.early	0.918989	0.848434	0.995410	9044	179	reactions multiplier 2021-22, hashtags (change test in half1)
+@F.half1.reactions.hashtags.late	0.908037	0.855472	0.963832	29619	504	reactions multiplier 2025-26, hashtags (change test in half1)
+@F.half1.reactions.hashtags.ratio	0.988083	0.894805	1.09109	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, hashtags (change test in half1)
+@F.half1.reactions.hashtags.holm	1			38663	525	reactions: Holm-adjusted p of the change, hashtags (change test in half1)
+@F.half1.reactions.hashtags.p	0.812689			38663	525	reactions: unadjusted p of the change, hashtags (change test in half1)
+  link in text             0.75 [0.66, 0.85]   0.79 [0.74, 0.86]   1.07 [0.92, 1.24]    0.84    0.3985    1.0000  did not move (inside 0.80-1.25)
+@F.half1.reactions.link in text.early	0.745396	0.655249	0.847945	9044	179	reactions multiplier 2021-22, link in text (change test in half1)
+@F.half1.reactions.link in text.late	0.794968	0.737655	0.856734	29619	504	reactions multiplier 2025-26, link in text (change test in half1)
+@F.half1.reactions.link in text.ratio	1.06650	0.918441	1.23844	38663	525	reactions: ratio of multipliers 2025-26 over 2021-22, link in text (change test in half1)
+@F.half1.reactions.link in text.holm	1			38663	525	reactions: Holm-adjusted p of the change, link in text (change test in half1)
+@F.half1.reactions.link in text.p	0.398485			38663	525	reactions: unadjusted p of the change, link in text (change test in half1)
+@F.half1.N	38663			38663	525	posts in the pooled change model (change test in half1)
+@F.half1.G	525			38663	525	people in the pooled change model (change test in half1)
+@F.half1.both	158			38663	158	people with posts in both periods (change test in half1)
+@F.half1.N0	9044			9044	179	posts 2021-22 (change test in half1)
+@F.half1.N1	29619			29619	504	posts 2025-26 (change test in half1)
+@F.half1.G0	179			9044	179	people 2021-22 (change test in half1)
+@F.half1.G1	504			29619	504	people 2025-26 (change test in half1)
+
+F.cohort2021. change test in cohort2021
+posts 56478 (2021-22: 19370, 2025-26: 37108), people 717 (2021-22: 371, 2025-26: 676, in both: 330)
+  outcome reactions: trait | 2021-22 multiplier | 2025-26 multiplier | ratio late/early | z | p | Holm p (m=10)
+  format: 1-2 images       1.46 [1.33, 1.59]   1.28 [1.22, 1.34]   0.88 [0.80, 0.96]   -2.80    0.0052    0.0465  MOVED
+@F.cohort2021.reactions.format: 1-2 images.early	1.45508	1.33363	1.58758	19370	371	reactions multiplier 2021-22, format: 1-2 images (change test in cohort2021)
+@F.cohort2021.reactions.format: 1-2 images.late	1.27785	1.22041	1.33798	37108	676	reactions multiplier 2025-26, format: 1-2 images (change test in cohort2021)
+@F.cohort2021.reactions.format: 1-2 images.ratio	0.878198	0.801781	0.961897	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, format: 1-2 images (change test in cohort2021)
+@F.cohort2021.reactions.format: 1-2 images.holm	0.0465094			56478	717	reactions: Holm-adjusted p of the change, format: 1-2 images (change test in cohort2021)
+@F.cohort2021.reactions.format: 1-2 images.p	0.00516771			56478	717	reactions: unadjusted p of the change, format: 1-2 images (change test in cohort2021)
+  format: 3+ images        2.09 [1.82, 2.40]   1.88 [1.76, 2.01]   0.90 [0.78, 1.03]   -1.48    0.1384    0.6189  not determined
+@F.cohort2021.reactions.format: 3+ images.early	2.09290	1.82171	2.40446	19370	371	reactions multiplier 2021-22, format: 3+ images (change test in cohort2021)
+@F.cohort2021.reactions.format: 3+ images.late	1.88432	1.76272	2.01431	37108	676	reactions multiplier 2025-26, format: 3+ images (change test in cohort2021)
+@F.cohort2021.reactions.format: 3+ images.ratio	0.900339	0.783620	1.03444	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, format: 3+ images (change test in cohort2021)
+@F.cohort2021.reactions.format: 3+ images.holm	0.618890			56478	717	reactions: Holm-adjusted p of the change, format: 3+ images (change test in cohort2021)
+@F.cohort2021.reactions.format: 3+ images.p	0.138351			56478	717	reactions: unadjusted p of the change, format: 3+ images (change test in cohort2021)
+  format: video            1.12 [0.97, 1.30]   1.09 [1.00, 1.18]   0.97 [0.84, 1.13]   -0.37    0.7149    1.0000  did not move (inside 0.80-1.25)
+@F.cohort2021.reactions.format: video.early	1.11860	0.965693	1.29572	19370	371	reactions multiplier 2021-22, format: video (change test in cohort2021)
+@F.cohort2021.reactions.format: video.late	1.08862	1.00427	1.18006	37108	676	reactions multiplier 2025-26, format: video (change test in cohort2021)
+@F.cohort2021.reactions.format: video.ratio	0.973197	0.841191	1.12592	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, format: video (change test in cohort2021)
+@F.cohort2021.reactions.format: video.holm	1			56478	717	reactions: Holm-adjusted p of the change, format: video (change test in cohort2021)
+@F.cohort2021.reactions.format: video.p	0.714873			56478	717	reactions: unadjusted p of the change, format: video (change test in cohort2021)
+  format: link card        0.62 [0.56, 0.69]   0.67 [0.64, 0.71]   1.09 [0.98, 1.21]    1.54    0.1238    0.6189  did not move (inside 0.80-1.25)
+@F.cohort2021.reactions.format: link card.early	0.618622	0.557623	0.686293	19370	371	reactions multiplier 2021-22, format: link card (change test in cohort2021)
+@F.cohort2021.reactions.format: link card.late	0.672824	0.635112	0.712775	37108	676	reactions multiplier 2025-26, format: link card (change test in cohort2021)
+@F.cohort2021.reactions.format: link card.ratio	1.08762	0.977293	1.21040	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, format: link card (change test in cohort2021)
+@F.cohort2021.reactions.format: link card.holm	0.618890			56478	717	reactions: Holm-adjusted p of the change, format: link card (change test in cohort2021)
+@F.cohort2021.reactions.format: link card.p	0.123778			56478	717	reactions: unadjusted p of the change, format: link card (change test in cohort2021)
+  length: 300-799          1.29 [1.22, 1.37]   1.20 [1.15, 1.25]   0.93 [0.86, 1.00]   -2.06    0.0394    0.2757  did not move (inside 0.80-1.25)
+@F.cohort2021.reactions.length: 300-799.early	1.29185	1.21568	1.37279	19370	371	reactions multiplier 2021-22, length: 300-799 (change test in cohort2021)
+@F.cohort2021.reactions.length: 300-799.late	1.19681	1.15016	1.24535	37108	676	reactions multiplier 2025-26, length: 300-799 (change test in cohort2021)
+@F.cohort2021.reactions.length: 300-799.ratio	0.926433	0.861471	0.996294	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, length: 300-799 (change test in cohort2021)
+@F.cohort2021.reactions.length: 300-799.holm	0.275715			56478	717	reactions: Holm-adjusted p of the change, length: 300-799 (change test in cohort2021)
+@F.cohort2021.reactions.length: 300-799.p	0.0393879			56478	717	reactions: unadjusted p of the change, length: 300-799 (change test in cohort2021)
+  length: 800-1499         1.52 [1.39, 1.66]   1.32 [1.25, 1.40]   0.87 [0.79, 0.97]   -2.60    0.0093    0.0741  not determined
+@F.cohort2021.reactions.length: 800-1499.early	1.51719	1.39030	1.65565	19370	371	reactions multiplier 2021-22, length: 800-1499 (change test in cohort2021)
+@F.cohort2021.reactions.length: 800-1499.late	1.32419	1.25406	1.39824	37108	676	reactions multiplier 2025-26, length: 800-1499 (change test in cohort2021)
+@F.cohort2021.reactions.length: 800-1499.ratio	0.872793	0.787775	0.966985	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, length: 800-1499 (change test in cohort2021)
+@F.cohort2021.reactions.length: 800-1499.holm	0.0741350			56478	717	reactions: Holm-adjusted p of the change, length: 800-1499 (change test in cohort2021)
+@F.cohort2021.reactions.length: 800-1499.p	0.00926688			56478	717	reactions: unadjusted p of the change, length: 800-1499 (change test in cohort2021)
+  length: 1500+            1.75 [1.53, 2.01]   1.39 [1.31, 1.48]   0.80 [0.69, 0.93]   -2.98    0.0029    0.0288  MOVED
+@F.cohort2021.reactions.length: 1500+.early	1.75062	1.52760	2.00619	19370	371	reactions multiplier 2021-22, length: 1500+ (change test in cohort2021)
+@F.cohort2021.reactions.length: 1500+.late	1.39467	1.31083	1.48388	37108	676	reactions multiplier 2025-26, length: 1500+ (change test in cohort2021)
+@F.cohort2021.reactions.length: 1500+.ratio	0.796674	0.686070	0.925109	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, length: 1500+ (change test in cohort2021)
+@F.cohort2021.reactions.length: 1500+.holm	0.0287501			56478	717	reactions: Holm-adjusted p of the change, length: 1500+ (change test in cohort2021)
+@F.cohort2021.reactions.length: 1500+.p	0.00287501			56478	717	reactions: unadjusted p of the change, length: 1500+ (change test in cohort2021)
+  ends with ?              0.68 [0.60, 0.76]   0.76 [0.71, 0.82]   1.13 [0.98, 1.30]    1.66    0.0975    0.5848  not determined
+@F.cohort2021.reactions.ends with ?.early	0.676335	0.599579	0.762918	19370	371	reactions multiplier 2021-22, ends with ? (change test in cohort2021)
+@F.cohort2021.reactions.ends with ?.late	0.763051	0.709610	0.820517	37108	676	reactions multiplier 2025-26, ends with ? (change test in cohort2021)
+@F.cohort2021.reactions.ends with ?.ratio	1.12821	0.978205	1.30123	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, ends with ? (change test in cohort2021)
+@F.cohort2021.reactions.ends with ?.holm	0.584779			56478	717	reactions: Holm-adjusted p of the change, ends with ? (change test in cohort2021)
+@F.cohort2021.reactions.ends with ?.p	0.0974631			56478	717	reactions: unadjusted p of the change, ends with ? (change test in cohort2021)
+  hashtags                 0.95 [0.91, 1.00]   0.92 [0.88, 0.97]   0.97 [0.90, 1.04]   -0.91    0.3634    1.0000  did not move (inside 0.80-1.25)
+@F.cohort2021.reactions.hashtags.early	0.952660	0.905805	1.00194	19370	371	reactions multiplier 2021-22, hashtags (change test in cohort2021)
+@F.cohort2021.reactions.hashtags.late	0.921077	0.877769	0.966523	37108	676	reactions multiplier 2025-26, hashtags (change test in cohort2021)
+@F.cohort2021.reactions.hashtags.ratio	0.966847	0.899048	1.03976	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, hashtags (change test in cohort2021)
+@F.cohort2021.reactions.hashtags.holm	1			56478	717	reactions: Holm-adjusted p of the change, hashtags (change test in cohort2021)
+@F.cohort2021.reactions.hashtags.p	0.363404			56478	717	reactions: unadjusted p of the change, hashtags (change test in cohort2021)
+  link in text             0.76 [0.69, 0.82]   0.79 [0.75, 0.84]   1.05 [0.95, 1.16]    0.95    0.3400    1.0000  did not move (inside 0.80-1.25)
+@F.cohort2021.reactions.link in text.early	0.755719	0.692371	0.824862	19370	371	reactions multiplier 2021-22, link in text (change test in cohort2021)
+@F.cohort2021.reactions.link in text.late	0.794001	0.750357	0.840183	37108	676	reactions multiplier 2025-26, link in text (change test in cohort2021)
+@F.cohort2021.reactions.link in text.ratio	1.05066	0.949249	1.16290	56478	717	reactions: ratio of multipliers 2025-26 over 2021-22, link in text (change test in cohort2021)
+@F.cohort2021.reactions.link in text.holm	1			56478	717	reactions: Holm-adjusted p of the change, link in text (change test in cohort2021)
+@F.cohort2021.reactions.link in text.p	0.339966			56478	717	reactions: unadjusted p of the change, link in text (change test in cohort2021)
+@F.cohort2021.N	56478			56478	717	posts in the pooled change model (change test in cohort2021)
+@F.cohort2021.G	717			56478	717	people in the pooled change model (change test in cohort2021)
+@F.cohort2021.both	330			56478	330	people with posts in both periods (change test in cohort2021)
+@F.cohort2021.N0	19370			19370	371	posts 2021-22 (change test in cohort2021)
+@F.cohort2021.N1	37108			37108	676	posts 2025-26 (change test in cohort2021)
+@F.cohort2021.G0	371			19370	371	people 2021-22 (change test in cohort2021)
+@F.cohort2021.G1	676			37108	676	people 2025-26 (change test in cohort2021)
+
+F.later. change test in later
+  TOO THIN: 2021-22 posts 224 people 12; 2025-26 posts 23355 people 318. Not estimated.
+
+Ft.half0. trend in half0: linear trend, person-by-year + month fixed effects. posts 58234, people 532
+  outcome reactions: trait | fitted 2021 multiplier | fitted ratio 2026/2021 | p | Holm p (m=10)
+  format: 1-2 images       1.43 [1.29, 1.59]   0.95 [0.81, 1.11]    0.5033    0.8497
+@Ft.half0.reactions.format: 1-2 images.trend	0.948472	0.812351	1.10740	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 1-2 images (trend in half0)
+@Ft.half0.reactions.format: 1-2 images.holm	0.849731			58234	532	reactions: Holm p of the trend, format: 1-2 images (trend in half0)
+  format: 3+ images        2.15 [1.84, 2.51]   0.90 [0.74, 1.09]    0.2832    0.8497
+@Ft.half0.reactions.format: 3+ images.trend	0.898038	0.737879	1.09296	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 3+ images (trend in half0)
+@Ft.half0.reactions.format: 3+ images.holm	0.849731			58234	532	reactions: Holm p of the trend, format: 3+ images (trend in half0)
+  format: video            1.06 [0.90, 1.25]   1.24 [0.97, 1.58]    0.0876    0.6135
+@Ft.half0.reactions.format: video.trend	1.23590	0.969229	1.57595	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: video (trend in half0)
+@Ft.half0.reactions.format: video.holm	0.613497			58234	532	reactions: Holm p of the trend, format: video (trend in half0)
+  format: link card        0.65 [0.58, 0.73]   1.15 [0.99, 1.35]    0.0679    0.5435
+@Ft.half0.reactions.format: link card.trend	1.15426	0.989482	1.34648	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: link card (trend in half0)
+@Ft.half0.reactions.format: link card.holm	0.543465			58234	532	reactions: Holm p of the trend, format: link card (trend in half0)
+  length: 300-799          1.36 [1.25, 1.47]   0.90 [0.80, 1.02]    0.0991    0.6135
+@Ft.half0.reactions.length: 300-799.trend	0.904898	0.803552	1.01903	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 300-799 (trend in half0)
+@Ft.half0.reactions.length: 300-799.holm	0.613497			58234	532	reactions: Holm p of the trend, length: 300-799 (trend in half0)
+  length: 800-1499         1.65 [1.50, 1.81]   0.82 [0.71, 0.95]    0.0099    0.0987
+@Ft.half0.reactions.length: 800-1499.trend	0.823988	0.711305	0.954521	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 800-1499 (trend in half0)
+@Ft.half0.reactions.length: 800-1499.holm	0.0986899			58234	532	reactions: Holm p of the trend, length: 800-1499 (trend in half0)
+  length: 1500+            1.87 [1.58, 2.21]   0.81 [0.61, 1.09]    0.1731    0.7920
+@Ft.half0.reactions.length: 1500+.trend	0.814336	0.606009	1.09428	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 1500+ (trend in half0)
+@Ft.half0.reactions.length: 1500+.holm	0.792016			58234	532	reactions: Holm p of the trend, length: 1500+ (trend in half0)
+  ends with ?              0.66 [0.56, 0.77]   1.22 [1.00, 1.50]    0.0522    0.4699
+@Ft.half0.reactions.ends with ?.trend	1.22209	0.998082	1.49638	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, ends with ? (trend in half0)
+@Ft.half0.reactions.ends with ?.holm	0.469870			58234	532	reactions: Holm p of the trend, ends with ? (trend in half0)
+  hashtags                 0.96 [0.89, 1.04]   0.94 [0.83, 1.06]    0.3401    0.8497
+@Ft.half0.reactions.hashtags.trend	0.942653	0.834942	1.06426	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, hashtags (trend in half0)
+@Ft.half0.reactions.hashtags.holm	0.849731			58234	532	reactions: Holm p of the trend, hashtags (trend in half0)
+  link in text             0.74 [0.67, 0.82]   1.10 [0.96, 1.26]    0.1584    0.7920
+@Ft.half0.reactions.link in text.trend	1.10063	0.963333	1.25749	58234	532	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, link in text (trend in half0)
+@Ft.half0.reactions.link in text.holm	0.792016			58234	532	reactions: Holm p of the trend, link in text (trend in half0)
+
+Ft.half1. trend in half1: linear trend, person-by-year + month fixed effects. posts 54344, people 535
+  outcome reactions: trait | fitted 2021 multiplier | fitted ratio 2026/2021 | p | Holm p (m=10)
+  format: 1-2 images       1.35 [1.17, 1.56]   0.93 [0.79, 1.09]    0.3655    1.0000
+@Ft.half1.reactions.format: 1-2 images.trend	0.927145	0.787041	1.09219	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 1-2 images (trend in half1)
+@Ft.half1.reactions.format: 1-2 images.holm	1			54344	535	reactions: Holm p of the trend, format: 1-2 images (trend in half1)
+  format: 3+ images        1.86 [1.52, 2.27]   0.97 [0.78, 1.22]    0.8118    1.0000
+@Ft.half1.reactions.format: 3+ images.trend	0.973231	0.778441	1.21676	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 3+ images (trend in half1)
+@Ft.half1.reactions.format: 3+ images.holm	1			54344	535	reactions: Holm p of the trend, format: 3+ images (trend in half1)
+  format: video            1.25 [0.94, 1.67]   0.94 [0.71, 1.24]    0.6457    1.0000
+@Ft.half1.reactions.format: video.trend	0.935978	0.705963	1.24094	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: video (trend in half1)
+@Ft.half1.reactions.format: video.holm	1			54344	535	reactions: Holm p of the trend, format: video (trend in half1)
+  format: link card        0.59 [0.49, 0.70]   1.22 [0.99, 1.51]    0.0581    0.4647
+@Ft.half1.reactions.format: link card.trend	1.22389	0.993093	1.50831	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: link card (trend in half1)
+@Ft.half1.reactions.format: link card.holm	0.464748			54344	535	reactions: Holm p of the trend, format: link card (trend in half1)
+  length: 300-799          1.28 [1.17, 1.41]   0.92 [0.81, 1.04]    0.1667    1.0000
+@Ft.half1.reactions.length: 300-799.trend	0.917213	0.811471	1.03674	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 300-799 (trend in half1)
+@Ft.half1.reactions.length: 300-799.holm	1			54344	535	reactions: Holm p of the trend, length: 300-799 (trend in half1)
+  length: 800-1499         1.50 [1.30, 1.72]   0.85 [0.71, 1.01]    0.0678    0.4747
+@Ft.half1.reactions.length: 800-1499.trend	0.845790	0.706639	1.01234	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 800-1499 (trend in half1)
+@Ft.half1.reactions.length: 800-1499.holm	0.474684			54344	535	reactions: Holm p of the trend, length: 800-1499 (trend in half1)
+  length: 1500+            1.80 [1.43, 2.27]   0.72 [0.54, 0.95]    0.0191    0.1721
+@Ft.half1.reactions.length: 1500+.trend	0.718262	0.544590	0.947320	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 1500+ (trend in half1)
+@Ft.half1.reactions.length: 1500+.holm	0.172070			54344	535	reactions: Holm p of the trend, length: 1500+ (trend in half1)
+  ends with ?              0.62 [0.53, 0.71]   1.26 [1.06, 1.50]    0.0088    0.0882
+@Ft.half1.reactions.ends with ?.trend	1.26126	1.06014	1.50053	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, ends with ? (trend in half1)
+@Ft.half1.reactions.ends with ?.holm	0.0881896			54344	535	reactions: Holm p of the trend, ends with ? (trend in half1)
+  hashtags                 0.91 [0.83, 0.99]   1.01 [0.89, 1.15]    0.8512    1.0000
+@Ft.half1.reactions.hashtags.trend	1.01221	0.891696	1.14901	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, hashtags (trend in half1)
+@Ft.half1.reactions.hashtags.holm	1			54344	535	reactions: Holm p of the trend, hashtags (trend in half1)
+  link in text             0.78 [0.70, 0.87]   1.06 [0.91, 1.23]    0.4426    1.0000
+@Ft.half1.reactions.link in text.trend	1.05958	0.914050	1.22828	54344	535	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, link in text (trend in half1)
+@Ft.half1.reactions.link in text.holm	1			54344	535	reactions: Holm p of the trend, link in text (trend in half1)
+
+Ft.cohort2021. trend in cohort2021: linear trend, person-by-year + month fixed effects. posts 81929, people 737
+  outcome reactions: trait | fitted 2021 multiplier | fitted ratio 2026/2021 | p | Holm p (m=10)
+  format: 1-2 images       1.44 [1.31, 1.58]   0.86 [0.77, 0.96]    0.0088    0.0794
+@Ft.cohort2021.reactions.format: 1-2 images.trend	0.863208	0.773227	0.963661	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 1-2 images (trend in cohort2021)
+@Ft.cohort2021.reactions.format: 1-2 images.holm	0.0793542			81929	737	reactions: Holm p of the trend, format: 1-2 images (trend in cohort2021)
+  format: 3+ images        2.05 [1.79, 2.35]   0.88 [0.75, 1.03]    0.1024    0.5120
+@Ft.cohort2021.reactions.format: 3+ images.trend	0.879263	0.753462	1.02607	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 3+ images (trend in cohort2021)
+@Ft.cohort2021.reactions.format: 3+ images.holm	0.512011			81929	737	reactions: Holm p of the trend, format: 3+ images (trend in cohort2021)
+  format: video            1.13 [0.98, 1.31]   0.98 [0.84, 1.15]    0.8316    0.8792
+@Ft.cohort2021.reactions.format: video.trend	0.983061	0.839826	1.15072	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: video (trend in cohort2021)
+@Ft.cohort2021.reactions.format: video.holm	0.879245			81929	737	reactions: Holm p of the trend, format: video (trend in cohort2021)
+  format: link card        0.63 [0.56, 0.70]   1.09 [0.96, 1.24]    0.1867    0.7468
+@Ft.cohort2021.reactions.format: link card.trend	1.09065	0.958840	1.24059	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: link card (trend in cohort2021)
+@Ft.cohort2021.reactions.format: link card.holm	0.746753			81929	737	reactions: Holm p of the trend, format: link card (trend in cohort2021)
+  length: 300-799          1.32 [1.23, 1.41]   0.91 [0.83, 1.00]    0.0396    0.2377
+@Ft.cohort2021.reactions.length: 300-799.trend	0.909651	0.831197	0.995510	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 300-799 (trend in cohort2021)
+@Ft.cohort2021.reactions.length: 300-799.holm	0.237657			81929	737	reactions: Holm p of the trend, length: 300-799 (trend in cohort2021)
+  length: 800-1499         1.54 [1.41, 1.69]   0.86 [0.76, 0.97]    0.0145    0.1158
+@Ft.cohort2021.reactions.length: 800-1499.trend	0.859484	0.761242	0.970403	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 800-1499 (trend in cohort2021)
+@Ft.cohort2021.reactions.length: 800-1499.holm	0.115840			81929	737	reactions: Holm p of the trend, length: 800-1499 (trend in cohort2021)
+  length: 1500+            1.77 [1.56, 2.02]   0.77 [0.65, 0.91]    0.0021    0.0210
+@Ft.cohort2021.reactions.length: 1500+.trend	0.768799	0.650185	0.909052	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 1500+ (trend in cohort2021)
+@Ft.cohort2021.reactions.length: 1500+.holm	0.0210300			81929	737	reactions: Holm p of the trend, length: 1500+ (trend in cohort2021)
+  ends with ?              0.63 [0.56, 0.71]   1.22 [1.04, 1.42]    0.0151    0.1158
+@Ft.cohort2021.reactions.ends with ?.trend	1.21654	1.03869	1.42484	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, ends with ? (trend in cohort2021)
+@Ft.cohort2021.reactions.ends with ?.holm	0.115840			81929	737	reactions: Holm p of the trend, ends with ? (trend in cohort2021)
+  hashtags                 0.95 [0.89, 1.01]   0.96 [0.88, 1.06]    0.4396    0.8792
+@Ft.cohort2021.reactions.hashtags.trend	0.963268	0.876047	1.05917	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, hashtags (trend in cohort2021)
+@Ft.cohort2021.reactions.hashtags.holm	0.879245			81929	737	reactions: Holm p of the trend, hashtags (trend in cohort2021)
+  link in text             0.75 [0.69, 0.81]   1.07 [0.96, 1.20]    0.2014    0.7468
+@Ft.cohort2021.reactions.link in text.trend	1.07331	0.962923	1.19635	81929	737	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, link in text (trend in cohort2021)
+@Ft.cohort2021.reactions.link in text.holm	0.746753			81929	737	reactions: Holm p of the trend, link in text (trend in cohort2021)
+
+Ft.later. trend in later: linear trend, person-by-year + month fixed effects. posts 30649, people 330
+  outcome reactions: trait | fitted 2021 multiplier | fitted ratio 2026/2021 | p | Holm p (m=10)
+  format: 1-2 images       1.02 [0.82, 1.27]   1.45 [1.08, 1.94]    0.0125    0.1129
+@Ft.later.reactions.format: 1-2 images.trend	1.44858	1.08291	1.93774	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 1-2 images (trend in later)
+@Ft.later.reactions.format: 1-2 images.holm	0.112850			30649	330	reactions: Holm p of the trend, format: 1-2 images (trend in later)
+  format: 3+ images        1.51 [1.09, 2.09]   1.35 [0.92, 1.98]    0.1213    0.7278
+@Ft.later.reactions.format: 3+ images.trend	1.35305	0.922978	1.98352	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: 3+ images (trend in later)
+@Ft.later.reactions.format: 3+ images.holm	0.727842			30649	330	reactions: Holm p of the trend, format: 3+ images (trend in later)
+  format: video            1.15 [0.70, 1.88]   1.29 [0.71, 2.36]    0.4052    1.0000
+@Ft.later.reactions.format: video.trend	1.29144	0.707131	2.35855	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: video (trend in later)
+@Ft.later.reactions.format: video.holm	1			30649	330	reactions: Holm p of the trend, format: video (trend in later)
+  format: link card        0.70 [0.53, 0.92]   1.18 [0.84, 1.65]    0.3332    1.0000
+@Ft.later.reactions.format: link card.trend	1.17979	0.844079	1.64902	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, format: link card (trend in later)
+@Ft.later.reactions.format: link card.holm	1			30649	330	reactions: Holm p of the trend, format: link card (trend in later)
+  length: 300-799          1.42 [1.20, 1.68]   0.84 [0.69, 1.03]    0.0942    0.6591
+@Ft.later.reactions.length: 300-799.trend	0.842814	0.689869	1.02967	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 300-799 (trend in later)
+@Ft.later.reactions.length: 300-799.holm	0.659144			30649	330	reactions: Holm p of the trend, length: 300-799 (trend in later)
+  length: 800-1499         1.90 [1.52, 2.38]   0.66 [0.50, 0.87]    0.0032    0.0322
+@Ft.later.reactions.length: 800-1499.trend	0.661362	0.502291	0.870809	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 800-1499 (trend in later)
+@Ft.later.reactions.length: 800-1499.holm	0.0322438			30649	330	reactions: Holm p of the trend, length: 800-1499 (trend in later)
+  length: 1500+            2.48 [1.57, 3.92]   0.57 [0.31, 1.04]    0.0682    0.5456
+@Ft.later.reactions.length: 1500+.trend	0.568539	0.309876	1.04312	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, length: 1500+ (trend in later)
+@Ft.later.reactions.length: 1500+.holm	0.545610			30649	330	reactions: Holm p of the trend, length: 1500+ (trend in later)
+  ends with ?              0.72 [0.53, 0.97]   1.12 [0.79, 1.59]    0.5085    1.0000
+@Ft.later.reactions.ends with ?.trend	1.12437	0.794310	1.59158	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, ends with ? (trend in later)
+@Ft.later.reactions.ends with ?.holm	1			30649	330	reactions: Holm p of the trend, ends with ? (trend in later)
+  hashtags                 0.77 [0.62, 0.95]   1.22 [0.94, 1.58]    0.1415    0.7278
+@Ft.later.reactions.hashtags.trend	1.21687	0.936699	1.58084	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, hashtags (trend in later)
+@Ft.later.reactions.hashtags.holm	0.727842			30649	330	reactions: Holm p of the trend, hashtags (trend in later)
+  link in text             0.85 [0.62, 1.16]   0.98 [0.70, 1.38]    0.9052    1.0000
+@Ft.later.reactions.link in text.trend	0.979461	0.696194	1.37798	30649	330	reactions: fitted ratio of multipliers 2026 over 2021 from a linear trend, link in text (trend in later)
+@Ft.later.reactions.link in text.holm	1			30649	330	reactions: Holm p of the trend, link in text (trend in later)
+
+F summary, reactions. ratio of multipliers 2025-26 over 2021-22 by split (later entrants: 2021-22 = their 2022 posts only)
+trait                                half0               half1          cohort2021               later
+format: 1-2 images       0.93 [0.82, 1.06]   0.89 [0.78, 1.01]   0.88 [0.80, 0.96]                   -
+format: 3+ images        0.86 [0.72, 1.03]   0.99 [0.80, 1.21]   0.90 [0.78, 1.03]                   -
+format: video            1.16 [0.93, 1.43]   0.96 [0.79, 1.16]   0.97 [0.84, 1.13]                   -
+format: link card        1.13 [0.99, 1.28]   1.18 [0.99, 1.40]   1.09 [0.98, 1.21]                   -
+length: 300-799          0.92 [0.83, 1.02]   0.95 [0.87, 1.05]   0.93 [0.86, 1.00]                   -
+length: 800-1499         0.85 [0.75, 0.97]   0.91 [0.79, 1.05]   0.87 [0.79, 0.97]                   -
+length: 1500+            0.83 [0.66, 1.04]   0.81 [0.66, 1.00]   0.80 [0.69, 0.93]                   -
+ends with ?              1.19 [0.98, 1.45]   1.12 [0.95, 1.33]   1.13 [0.98, 1.30]                   -
+hashtags                 0.95 [0.86, 1.04]   0.99 [0.89, 1.09]   0.97 [0.90, 1.04]                   -
+link in text             1.04 [0.92, 1.19]   1.07 [0.92, 1.24]   1.05 [0.95, 1.16]                   -
+
+F summary, reactions. 2025-26 multipliers by split
+trait                                half0               half1          cohort2021               later
+format: 1-2 images       1.36 [1.27, 1.46]   1.28 [1.21, 1.36]   1.28 [1.22, 1.34]                   -
+format: 3+ images        1.97 [1.82, 2.13]   1.85 [1.71, 2.01]   1.88 [1.76, 2.01]                   -
+format: video            1.25 [1.12, 1.41]   1.15 [1.03, 1.29]   1.09 [1.00, 1.18]                   -
+format: link card        0.73 [0.67, 0.79]   0.69 [0.64, 0.75]   0.67 [0.64, 0.71]                   -
+length: 300-799          1.25 [1.16, 1.34]   1.18 [1.13, 1.23]   1.20 [1.15, 1.25]                   -
+length: 800-1499         1.39 [1.28, 1.51]   1.29 [1.22, 1.36]   1.32 [1.25, 1.40]                   -
+length: 1500+            1.56 [1.35, 1.81]   1.33 [1.25, 1.42]   1.39 [1.31, 1.48]                   -
+ends with ?              0.79 [0.73, 0.86]   0.78 [0.74, 0.83]   0.76 [0.71, 0.82]                   -
+hashtags                 0.92 [0.87, 0.98]   0.91 [0.86, 0.96]   0.92 [0.88, 0.97]                   -
+link in text             0.80 [0.74, 0.86]   0.79 [0.74, 0.86]   0.79 [0.75, 0.84]                   -
+
+F summary, reactions. fitted trend ratio 2026 over 2021 (person-by-year fixed effects) by split
+trait                                half0               half1          cohort2021               later
+format: 1-2 images       0.95 [0.81, 1.11]   0.93 [0.79, 1.09]   0.86 [0.77, 0.96]   1.45 [1.08, 1.94]
+format: 3+ images        0.90 [0.74, 1.09]   0.97 [0.78, 1.22]   0.88 [0.75, 1.03]   1.35 [0.92, 1.98]
+format: video            1.24 [0.97, 1.58]   0.94 [0.71, 1.24]   0.98 [0.84, 1.15]   1.29 [0.71, 2.36]
+format: link card        1.15 [0.99, 1.35]   1.22 [0.99, 1.51]   1.09 [0.96, 1.24]   1.18 [0.84, 1.65]
+length: 300-799          0.90 [0.80, 1.02]   0.92 [0.81, 1.04]   0.91 [0.83, 1.00]   0.84 [0.69, 1.03]
+length: 800-1499         0.82 [0.71, 0.95]   0.85 [0.71, 1.01]   0.86 [0.76, 0.97]   0.66 [0.50, 0.87]
+length: 1500+            0.81 [0.61, 1.09]   0.72 [0.54, 0.95]   0.77 [0.65, 0.91]   0.57 [0.31, 1.04]
+ends with ?              1.22 [1.00, 1.50]   1.26 [1.06, 1.50]   1.22 [1.04, 1.42]   1.12 [0.79, 1.59]
+hashtags                 0.94 [0.83, 1.06]   1.01 [0.89, 1.15]   0.96 [0.88, 1.06]   1.22 [0.94, 1.58]
+link in text             1.10 [0.96, 1.26]   1.06 [0.91, 1.23]   1.07 [0.96, 1.20]   0.98 [0.70, 1.38]
+
+F. do the two company halves disagree about the change? z of (half1 change - half0 change), independent samples
+  format: 1-2 images    z = -0.50
+@F.halfdiff.format: 1-2 images.z	-0.503889					z of the difference between company halves in the change, format: 1-2 images
+  format: 3+ images     z = 0.98
+@F.halfdiff.format: 3+ images.z	0.977531					z of the difference between company halves in the change, format: 3+ images
+  format: video         z = -1.27
+@F.halfdiff.format: video.z	-1.26926					z of the difference between company halves in the change, format: video
+  format: link card     z = 0.40
+@F.halfdiff.format: link card.z	0.403177					z of the difference between company halves in the change, format: link card
+  length: 300-799       z = 0.48
+@F.halfdiff.length: 300-799.z	0.482357					z of the difference between company halves in the change, length: 300-799
+  length: 800-1499      z = 0.61
+@F.halfdiff.length: 800-1499.z	0.608264					z of the difference between company halves in the change, length: 800-1499
+  length: 1500+         z = -0.14
+@F.halfdiff.length: 1500+.z	-0.142792					z of the difference between company halves in the change, length: 1500+
+  ends with ?           z = -0.42
+@F.halfdiff.ends with ?.z	-0.420837					z of the difference between company halves in the change, ends with ?
+  hashtags              z = 0.63
+@F.halfdiff.hashtags.z	0.629445					z of the difference between company halves in the change, hashtags
+  link in text          z = 0.22
+@F.halfdiff.link in text.z	0.222105					z of the difference between company halves in the change, link in text
+
+F-omnibus (EXPLORATORY, added after seeing B): Wald test that all 10 trait x period interactions are zero (reactions)
+  main (10+ posts)   chi2(10) = 65.1  p = 3.8e-10  posts 80057 people 1037
+@F.omnibus.main (10+ posts).chi2	65.1257			80057	1037	EXPLORATORY omnibus chi2(10), main (10+ posts)
+@F.omnibus.main (10+ posts).p	3.83501e-10			80057	1037	EXPLORATORY omnibus p, main (10+ posts)
+  all posts          chi2(10) = 89.6  p = 6.5e-15  posts 87766 people 1223
+@F.omnibus.all posts.chi2	89.5685			87766	1223	EXPLORATORY omnibus chi2(10), all posts
+@F.omnibus.all posts.p	6.52191e-15			87766	1223	EXPLORATORY omnibus p, all posts
+  half0              chi2(10) = 51.9  p = 1.2e-7  posts 41394 people 512
+@F.omnibus.half0.chi2	51.8538			41394	512	EXPLORATORY omnibus chi2(10), half0
+@F.omnibus.half0.p	1.21449e-7			41394	512	EXPLORATORY omnibus p, half0
+  half1              chi2(10) = 26.9  p = 0.0027  posts 38663 people 525
+@F.omnibus.half1.chi2	26.8553			38663	525	EXPLORATORY omnibus chi2(10), half1
+@F.omnibus.half1.p	0.00274514			38663	525	EXPLORATORY omnibus p, half1
+  cohort2021         chi2(10) = 50.2  p = 2.4e-7  posts 56478 people 717
+@F.omnibus.cohort2021.chi2	50.2383			56478	717	EXPLORATORY omnibus chi2(10), cohort2021
+@F.omnibus.cohort2021.p	2.41282e-7			56478	717	EXPLORATORY omnibus p, cohort2021
+  later              chi2(10) = 88.7  p = 9.6e-15  posts 23579 people 320
+@F.omnibus.later.chi2	88.7145			23579	320	EXPLORATORY omnibus chi2(10), later
+@F.omnibus.later.p	9.62890e-15			23579	320	EXPLORATORY omnibus p, later
+
+F-habits (added after B: the rule found no changed multiplier, so the habit change of A is the clearest change to test). the habit change inside each split (all posts): % with hashtags | % link card | % under 300 characters | median length, 2021 -> 2026 (later entrants: first column = 2022)
+  half0        hashtags 52.5 -> 16.7 | link card 45.3 -> 12.4 | <300 51.4 -> 19.4 | median length 292 -> 752.5 | posts 6122 -> 17272, people 422 -> 603
+@F.habit.half0.hash.first	52.5482			6122	422	% of posts with hashtags, 2021, half0
+@F.habit.half0.hash.2026	16.6686			17272	603	% of posts with hashtags, 2026, half0
+@F.habit.half0.card.first	45.3120			6122	422	% link card, 2021, half0
+@F.habit.half0.card.2026	12.4247			17272	603	% link card, 2026, half0
+@F.habit.half0.medlen.first	292			6122	422	median length, 2021, half0
+@F.habit.half0.medlen.2026	752.500			17272	603	median length, 2026, half0
+  half1        hashtags 58.9 -> 18.7 | link card 43.2 -> 13.0 | <300 49.1 -> 17.3 | median length 306 -> 803 | posts 5268 -> 16283, people 397 -> 606
+@F.habit.half1.hash.first	58.8648			5268	397	% of posts with hashtags, 2021, half1
+@F.habit.half1.hash.2026	18.7128			16283	606	% of posts with hashtags, 2026, half1
+@F.habit.half1.card.first	43.2422			5268	397	% link card, 2021, half1
+@F.habit.half1.card.2026	12.9767			16283	606	% link card, 2026, half1
+@F.habit.half1.medlen.first	306			5268	397	median length, 2021, half1
+@F.habit.half1.medlen.2026	803			16283	606	median length, 2026, half1
+  cohort2021   hashtags 55.5 -> 20.6 | link card 44.4 -> 15.0 | <300 50.3 -> 18.6 | median length 298 -> 765 | posts 11390 -> 20446, people 819 -> 813
+@F.habit.cohort2021.hash.first	55.4697			11390	819	% of posts with hashtags, 2021, cohort2021
+@F.habit.cohort2021.hash.2026	20.6300			20446	813	% of posts with hashtags, 2026, cohort2021
+@F.habit.cohort2021.card.first	44.3547			11390	819	% link card, 2021, cohort2021
+@F.habit.cohort2021.card.2026	15.0347			20446	813	% link card, 2026, cohort2021
+@F.habit.cohort2021.medlen.first	298			11390	819	median length, 2021, cohort2021
+@F.habit.cohort2021.medlen.2026	765			20446	813	median length, 2026, cohort2021
+  later        hashtags 47.7 -> 13.0 | link card 30.7 -> 9.0 | <300 60.6 -> 18.0 | median length 222.5 -> 794 | posts 566 -> 13109, people 173 -> 396
+@F.habit.later.hash.first	47.7032			566	173	% of posts with hashtags, 2022, later
+@F.habit.later.hash.2026	13.0292			13109	396	% of posts with hashtags, 2026, later
+@F.habit.later.card.first	30.7420			566	173	% link card, 2022, later
+@F.habit.later.card.2026	9.03959			13109	396	% link card, 2026, later
+@F.habit.later.medlen.first	222.500			566	173	median length, 2022, later
+@F.habit.later.medlen.2026	794			13109	396	median length, 2026, later
+
+F-habits within person (added after B, same reason; balanced panel, 266 people): mean of each person's own change 2021 -> 2026, 95% interval = t interval across people
+  % with hashtags          mean change -29.52 [-33.44, -25.61]  share of people who went down: 77.8%
+@F.within.% with hashtags	-29.5240	-33.4374	-25.6106	15240	266	balanced panel: mean within-person change 2021 to 2026, % with hashtags
+@F.within.% with hashtags.down	77.8195				266	balanced panel: % of people whose own value went down 2021 to 2026, % with hashtags
+  % link card              mean change -25.21 [-29.09, -21.33]  share of people who went down: 79.7%
+@F.within.% link card	-25.2079	-29.0869	-21.3289	15240	266	balanced panel: mean within-person change 2021 to 2026, % link card
+@F.within.% link card.down	79.6992				266	balanced panel: % of people whose own value went down 2021 to 2026, % link card
+  % under 300 characters   mean change -25.00 [-28.55, -21.45]  share of people who went down: 78.9%
+@F.within.% under 300 characters	-25.0015	-28.5511	-21.4518	15240	266	balanced panel: mean within-person change 2021 to 2026, % under 300 characters
+@F.within.% under 300 characters.down	78.9474				266	balanced panel: % of people whose own value went down 2021 to 2026, % under 300 characters
+  % 1-2 images             mean change 15.61 [12.22, 19.01]  share of people who went down: 26.7%
+@F.within.% 1-2 images	15.6140	12.2187	19.0093	15240	266	balanced panel: mean within-person change 2021 to 2026, % 1-2 images
+@F.within.% 1-2 images.down	26.6917				266	balanced panel: % of people whose own value went down 2021 to 2026, % 1-2 images
+  % ends with ?            mean change 0.80 [-0.11, 1.70]  share of people who went down: 18.8%
+@F.within.% ends with ?	0.796259	-0.107283	1.69980	15240	266	balanced panel: mean within-person change 2021 to 2026, % ends with ?
+@F.within.% ends with ?.down	18.7970				266	balanced panel: % of people whose own value went down 2021 to 2026, % ends with ?
+  mean ln(length)          mean change 0.63 [0.55, 0.71]  share of people who went down: 13.2%
+@F.within.mean ln(length)	0.628746	0.550604	0.706887	15240	266	balanced panel: mean within-person change 2021 to 2026, mean ln(length)
+@F.within.mean ln(length).down	13.1579				266	balanced panel: % of people whose own value went down 2021 to 2026, mean ln(length)
+
+F.now (EXPLORATORY, added after seeing the F splits). 2025-26 only: people who posted in 2021 (37108 posts, 676 people) vs people who only appear later (23355 posts, 318 people). person + month fixed effects, trait x later-entrant interactions, Holm m=10
+  trait | posted in 2021 | only appear later | ratio later/2021 cohort | p | Holm p
+  format: 1-2 images       1.27 [1.22, 1.33]   1.41 [1.29, 1.54]   1.11 [1.00, 1.22]    0.0442    0.3534
+@F.now.format: 1-2 images.cohort2021	1.27389	1.21692	1.33352	37108	676	reactions multiplier in 2025-26, people who posted in 2021, format: 1-2 images
+@F.now.format: 1-2 images.later	1.41101	1.29138	1.54173	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, format: 1-2 images
+@F.now.format: 1-2 images.ratio	1.10764	1.00267	1.22361	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, format: 1-2 images
+@F.now.format: 1-2 images.holm	0.353407			60463	994	2025-26: Holm p of the cohort difference, format: 1-2 images
+  format: 3+ images        1.88 [1.76, 2.01]   1.95 [1.77, 2.16]   1.04 [0.92, 1.17]    0.5113    1.0000
+@F.now.format: 3+ images.cohort2021	1.87787	1.75717	2.00687	37108	676	reactions multiplier in 2025-26, people who posted in 2021, format: 3+ images
+@F.now.format: 3+ images.later	1.95488	1.76933	2.15990	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, format: 3+ images
+@F.now.format: 3+ images.ratio	1.04101	0.923361	1.17364	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, format: 3+ images
+@F.now.format: 3+ images.holm	1			60463	994	2025-26: Holm p of the cohort difference, format: 3+ images
+  format: video            1.08 [1.00, 1.17]   1.41 [1.22, 1.62]   1.30 [1.10, 1.52]    0.0016    0.0163  DIFFERENT
+@F.now.format: video.cohort2021	1.08440	1.00111	1.17461	37108	676	reactions multiplier in 2025-26, people who posted in 2021, format: video
+@F.now.format: video.later	1.40517	1.22143	1.61655	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, format: video
+@F.now.format: video.ratio	1.29580	1.10291	1.52243	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, format: video
+@F.now.format: video.holm	0.0162634			60463	994	2025-26: Holm p of the cohort difference, format: video
+  format: link card        0.67 [0.64, 0.71]   0.78 [0.70, 0.87]   1.16 [1.03, 1.32]    0.0156    0.1408
+@F.now.format: link card.cohort2021	0.672616	0.635051	0.712403	37108	676	reactions multiplier in 2025-26, people who posted in 2021, format: link card
+@F.now.format: link card.later	0.783438	0.702186	0.874093	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, format: link card
+@F.now.format: link card.ratio	1.16476	1.02927	1.31810	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, format: link card
+@F.now.format: link card.holm	0.140779			60463	994	2025-26: Holm p of the cohort difference, format: link card
+  length: 300-799          1.20 [1.15, 1.24]   1.24 [1.13, 1.35]   1.04 [0.94, 1.14]    0.4755    1.0000
+@F.now.length: 300-799.cohort2021	1.19522	1.14864	1.24369	37108	676	reactions multiplier in 2025-26, people who posted in 2021, length: 300-799
+@F.now.length: 300-799.later	1.23781	1.13469	1.35030	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, length: 300-799
+@F.now.length: 300-799.ratio	1.03564	0.940667	1.14019	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, length: 300-799
+@F.now.length: 300-799.holm	1			60463	994	2025-26: Holm p of the cohort difference, length: 300-799
+  length: 800-1499         1.32 [1.25, 1.39]   1.37 [1.24, 1.51]   1.03 [0.92, 1.16]    0.5595    1.0000
+@F.now.length: 800-1499.cohort2021	1.31959	1.24909	1.39407	37108	676	reactions multiplier in 2025-26, people who posted in 2021, length: 800-1499
+@F.now.length: 800-1499.later	1.36551	1.23660	1.50786	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, length: 800-1499
+@F.now.length: 800-1499.ratio	1.03480	0.922481	1.16079	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, length: 800-1499
+@F.now.length: 800-1499.holm	1			60463	994	2025-26: Holm p of the cohort difference, length: 800-1499
+  length: 1500+            1.39 [1.30, 1.48]   1.52 [1.27, 1.82]   1.10 [0.91, 1.32]    0.3417    1.0000
+@F.now.length: 1500+.cohort2021	1.38736	1.30351	1.47661	37108	676	reactions multiplier in 2025-26, people who posted in 2021, length: 1500+
+@F.now.length: 1500+.later	1.52073	1.27147	1.81887	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, length: 1500+
+@F.now.length: 1500+.ratio	1.09613	0.907154	1.32448	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, length: 1500+
+@F.now.length: 1500+.holm	1			60463	994	2025-26: Holm p of the cohort difference, length: 1500+
+  ends with ?              0.76 [0.71, 0.82]   0.81 [0.76, 0.87]   1.06 [0.96, 1.17]    0.2551    1.0000
+@F.now.ends with ?.cohort2021	0.764043	0.710388	0.821749	37108	676	reactions multiplier in 2025-26, people who posted in 2021, ends with ?
+@F.now.ends with ?.later	0.809405	0.755990	0.866595	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, ends with ?
+@F.now.ends with ?.ratio	1.05937	0.959207	1.17000	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, ends with ?
+@F.now.ends with ?.holm	1			60463	994	2025-26: Holm p of the cohort difference, ends with ?
+  hashtags                 0.93 [0.88, 0.97]   0.89 [0.82, 0.96]   0.96 [0.87, 1.05]    0.3635    1.0000
+@F.now.hashtags.cohort2021	0.926507	0.882480	0.972731	37108	676	reactions multiplier in 2025-26, people who posted in 2021, hashtags
+@F.now.hashtags.later	0.886269	0.817481	0.960844	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, hashtags
+@F.now.hashtags.ratio	0.956570	0.869201	1.05272	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, hashtags
+@F.now.hashtags.holm	1			60463	994	2025-26: Holm p of the cohort difference, hashtags
+  link in text             0.79 [0.75, 0.84]   0.81 [0.73, 0.89]   1.01 [0.90, 1.14]    0.8070    1.0000
+@F.now.link in text.cohort2021	0.793912	0.750181	0.840192	37108	676	reactions multiplier in 2025-26, people who posted in 2021, link in text
+@F.now.link in text.later	0.805606	0.726773	0.892991	23355	318	reactions multiplier in 2025-26, people who only appear after 2021, link in text
+@F.now.link in text.ratio	1.01473	0.902421	1.14102	60463	994	2025-26: ratio of multipliers, later entrants over the 2021 cohort, link in text
+@F.now.link in text.holm	1			60463	994	2025-26: Holm p of the cohort difference, link in text
+@F.now.N.later	23355			23355	318	posts in 2025-26 by people who only appear after 2021 (10+ posts in the year)
+@F.now.G.later	318			23355	318	people who only appear after 2021 with 10+ posts in a year of 2025-26
+@F.now.N.cohort2021	37108			37108	676	posts in 2025-26 by people who posted in 2021 (10+ posts in the year)
+@F.now.G.cohort2021	676			37108	676	people who posted in 2021 with 10+ posts in a year of 2025-26

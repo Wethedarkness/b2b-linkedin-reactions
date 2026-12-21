@@ -1,0 +1,66 @@
+RQ7 list of per-post teammate estimates on reactions. Run 2026-12-18T04:19:39.690Z. Multipliers on 1+reactions with 95% intervals, copied at full precision from the out/*.numbers.json files and printed at three decimals.
+In the list: a teammate's ORIGINAL post nearby (within 24h, by distance up to four days, or in the same week), every specification and split. Not in the list: comments or reposts as the outcome, the teammate quote-repost flag, placebo companies, weekly totals.
+01 | mate24 | teammate original within 24h (main model) | 1.013x [0.994, 1.033] | interval includes 1 | N=88868 | out/s1-timing.txt:11
+02 | mate24_pcl | teammate original within 24h, clustered by person | 1.013x [0.997, 1.030] | interval includes 1 | N=88868 | out/s1-timing.txt:14
+03 | mate24_noctl | teammate original within 24h, no trait controls | 1.017x [0.996, 1.039] | interval includes 1 | N=88868 | out/s1-timing.txt:17
+04 | mate24_pm | teammate original within 24h, person x month effects | 1.017x [0.999, 1.034] | interval includes 1 | N=88868 | out/s1-timing.txt:18
+05 | mate24_pw | teammate original within 24h, person x week effects | 1.013x [0.988, 1.039] | interval includes 1 | N=88868 | out/s1-timing.txt:19
+06 | mate24_cw | teammate original within 24h, person + company x week effects | 1.035x [1.011, 1.060] | interval lies above 1 | N=88868 | out/s1-timing.txt:20
+07 | mate24_h0 | teammate original within 24h, company half 0 | 1.006x [0.981, 1.032] | interval includes 1 | N=43078 | out/s1-timing.txt:21
+08 | mate24_h1 | teammate original within 24h, company half 1 | 1.022x [0.993, 1.052] | interval includes 1 | N=45790 | out/s1-timing.txt:22
+09 | mate24_y25 | teammate original within 24h, 2025 posts | 1.021x [0.994, 1.048] | interval includes 1 | N=26349 | out/s1-timing.txt:23
+10 | mate24_y26 | teammate original within 24h, 2026 posts | 1.006x [0.984, 1.028] | interval includes 1 | N=62519 | out/s1-timing.txt:24
+11 | mate24_team2 | teammate original within 24h, companies with 2+ tracked people | 1.013x [0.994, 1.033] | interval includes 1 | N=84287 | out/s1-timing.txt:25
+12 | mate24_team5 | teammate original within 24h, companies with 5+ tracked people | 1.014x [0.994, 1.034] | interval includes 1 | N=78482 | out/s1-timing.txt:26
+13 | mate24_text | teammate original within 24h, text-only focal posts | 1.017x [0.980, 1.055] | interval includes 1 | N=19515 | out/s1-timing.txt:27
+14 | mate24_nonocc | teammate original within 24h, focal posts outside the occasion topics | 1.002x [0.978, 1.025] | interval includes 1 | N=46582 | out/s1-timing.txt:28
+15 | mate24_insight | teammate original within 24h, focal posts labeled industry insight | 1.005x [0.979, 1.032] | interval includes 1 | N=31538 | out/s1-timing.txt:29
+16 | mate24_age30 | teammate original within 24h, counts read 30+ days after posting | 1.009x [0.990, 1.029] | interval includes 1 | N=79678 | out/s1-timing.txt:30
+17 | mate24_match | teammate original within 24h, person x week x format x topic cells | 1.008x [0.971, 1.048] | interval includes 1 | N=26236 | out/s1-timing.txt:70
+18 | mate24_withquotes | teammate post of any kind within 24h, quote reposts counted as posts | 1.020x [1.004, 1.036] | interval lies above 1 | N=120324 | out/s1-timing.txt:33
+19 | mate24_no10min | teammate original within 24h, same sample | 1.012x [0.993, 1.032] | interval includes 1 | N=86181 | out/s4-dupcheck.txt:10
+20 | mate24_light | teammate original within 24h, people with 10-49 focal posts | 1.013x [0.989, 1.038] | interval includes 1 | N=41535 | out/s4-dupcheck.txt:11
+21 | mate24_heavy | teammate original within 24h, people with 50+ focal posts | 1.015x [0.988, 1.043] | interval includes 1 | N=46591 | out/s4-dupcheck.txt:12
+22 | mate_next | teammate NEXT original within 24h | 1.010x [0.993, 1.028] | interval includes 1 | N=88868 | out/s1-timing.txt:38
+23 | mate_prev | teammate PREVIOUS original within 24h | 0.994x [0.977, 1.011] | interval includes 1 | N=88868 | out/s1-timing.txt:39
+24 | gap_mate_0 | nearest teammate original under 6h | 1.015x [0.985, 1.045] | interval includes 1 | N=88868 | out/s1-timing.txt:49
+25 | gap_mate_1 | nearest teammate original 6-24h | 1.011x [0.983, 1.040] | interval includes 1 | N=88868 | out/s1-timing.txt:50
+26 | gap_mate_2 | nearest teammate original 1-2 days | 1.002x [0.975, 1.030] | interval includes 1 | N=88868 | out/s1-timing.txt:51
+27 | gap_mate_3 | nearest teammate original 2-4 days | 0.984x [0.957, 1.012] | interval includes 1 | N=88868 | out/s1-timing.txt:52
+28 | dose_mate1 | 1 teammate with an original within 24h | 1.012x [0.994, 1.032] | interval includes 1 | N=88868 | out/s1-timing.txt:56
+29 | dose_mate23 | 2-3 teammates | 1.015x [0.988, 1.042] | interval includes 1 | N=88868 | out/s1-timing.txt:57
+30 | dose_mate4 | 4+ teammates | 1.019x [0.978, 1.062] | interval includes 1 | N=88868 | out/s1-timing.txt:58
+31 | eq_mate | two originals in the company-week, the other by a teammate, per post (all companies) | 1.024x [0.991, 1.059] | interval includes 1 | N=17716 | out/s2-weeks.txt:8
+32 | eq_mate_team2 | two originals in the company-week, the other by a teammate, per post (companies with 2+ tracked people) | 1.021x [0.988, 1.055] | interval includes 1 | N=15190 | out/s2-weeks.txt:12
+33 | eq_mate_h0 | two originals in the company-week, the other by a teammate, per post (company half 0) | 1.009x [0.961, 1.059] | interval includes 1 | N=9079 | out/s2-weeks.txt:16
+34 | eq_mate_h1 | two originals in the company-week, the other by a teammate, per post (company half 1) | 1.042x [0.996, 1.090] | interval includes 1 | N=8637 | out/s2-weeks.txt:20
+35 | eq_mate_nonocc | two originals in the company-week, the other by a teammate, per post (focal posts outside the occasion topics) | 1.032x [0.982, 1.083] | interval includes 1 | N=8371 | out/s2-weeks.txt:24
+36 | eq_mate_both | two originals in the company-week, the other by a teammate, per post (every tracked original that week is a sample post) | 1.029x [0.993, 1.067] | interval includes 1 | N=17027 | out/s2-weeks.txt:29
+37 | eqall_mate | two-person pair per post, reference = all other posts by the person (exploratory) | 1.091x [1.063, 1.120] | interval lies above 1 | N=86143 | out/s2-weeks.txt:34
+38 | wk_mate0 | teammate originals that week: 1 (main) | 1.008x [0.985, 1.033] | interval includes 1 | N=86143 | out/s2-weeks.txt:43
+39 | wk_mate1 | teammate originals that week: 2-3 (main) | 1.013x [0.987, 1.039] | interval includes 1 | N=86143 | out/s2-weeks.txt:44
+40 | wk_mate2 | teammate originals that week: 4-9 (main) | 1.036x [1.002, 1.072] | interval lies above 1 | N=86143 | out/s2-weeks.txt:45
+41 | wk_mate3 | teammate originals that week: 10+ (main) | 1.019x [0.968, 1.072] | interval includes 1 | N=86143 | out/s2-weeks.txt:46
+42 | wk_h0_mate0 | teammate originals that week: 1 (company half 0) | 1.002x [0.970, 1.035] | interval includes 1 | N=42132 | out/s2-weeks.txt:52
+43 | wk_h0_mate1 | teammate originals that week: 2-3 (company half 0) | 0.996x [0.961, 1.031] | interval includes 1 | N=42132 | out/s2-weeks.txt:53
+44 | wk_h0_mate2 | teammate originals that week: 4-9 (company half 0) | 1.017x [0.973, 1.063] | interval includes 1 | N=42132 | out/s2-weeks.txt:54
+45 | wk_h0_mate3 | teammate originals that week: 10+ (company half 0) | 1.012x [0.952, 1.075] | interval includes 1 | N=42132 | out/s2-weeks.txt:55
+46 | wk_h1_mate0 | teammate originals that week: 1 (company half 1) | 1.016x [0.982, 1.051] | interval includes 1 | N=44011 | out/s2-weeks.txt:61
+47 | wk_h1_mate1 | teammate originals that week: 2-3 (company half 1) | 1.031x [0.993, 1.071] | interval includes 1 | N=44011 | out/s2-weeks.txt:62
+48 | wk_h1_mate2 | teammate originals that week: 4-9 (company half 1) | 1.060x [1.007, 1.115] | interval lies above 1 | N=44011 | out/s2-weeks.txt:63
+49 | wk_h1_mate3 | teammate originals that week: 10+ (company half 1) | 1.034x [0.953, 1.121] | interval includes 1 | N=44011 | out/s2-weeks.txt:64
+50 | wk_cm_mate0 | teammate originals that week: 1 (person + company x month effects) | 1.022x [0.997, 1.047] | interval includes 1 | N=86143 | out/s2-weeks.txt:70
+51 | wk_cm_mate1 | teammate originals that week: 2-3 (person + company x month effects) | 1.049x [1.023, 1.076] | interval lies above 1 | N=86143 | out/s2-weeks.txt:71
+52 | wk_cm_mate2 | teammate originals that week: 4-9 (person + company x month effects) | 1.087x [1.050, 1.125] | interval lies above 1 | N=86143 | out/s2-weeks.txt:72
+53 | wk_cm_mate3 | teammate originals that week: 10+ (person + company x month effects) | 1.079x [1.032, 1.128] | interval lies above 1 | N=86143 | out/s2-weeks.txt:73
+54 | others_topnear | a colleague's post when the company's top person posted an original within 24h | 1.025x [1.004, 1.047] | interval lies above 1 | N=59979 | out/s5-top-person.txt:2
+55 | others_othernear | a colleague's post when another non-top teammate posted an original within 24h | 1.018x [0.997, 1.040] | interval includes 1 | N=59979 | out/s5-top-person.txt:3
+56 | top_matenear | the top person's post when any teammate posted an original within 24h | 1.001x [0.963, 1.040] | interval includes 1 | N=11101 | out/s5-top-person.txt:5
+57 | mate_locked | teammate with 10+ sample posts posted an original within 24h | 1.011x [0.991, 1.030] | interval includes 1 | N=88868 | out/s5-top-person.txt:7
+58 | mate_thin | teammate with fewer than 10 sample posts posted an original within 24h | 1.016x [0.991, 1.042] | interval includes 1 | N=88868 | out/s5-top-person.txt:8
+SUMMARY | number of per-post teammate estimates: 58
+SUMMARY | lowest estimate: 0.984x (gap_mate_3)
+SUMMARY | highest estimate: 1.091x (eqall_mate)
+SUMMARY | intervals that include 1: 49
+SUMMARY | intervals that lie above 1: 9
+SUMMARY | intervals that lie below 1: 0

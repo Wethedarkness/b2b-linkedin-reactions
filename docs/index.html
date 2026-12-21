@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies</title>
+<meta name="description" content="Sky Yang compares 90,944 LinkedIn posts with the same authors’ other posts. Figures and code for arXiv:2612.30300.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<h1>What Kinds of LinkedIn Posts Get More Reactions? <span>The Person, the Post and the Team at B2B Companies</span></h1>
+<p class="byline"><a href="https://skyyang.net/">Sky Yang</a> · Imagine AI, San Francisco · December 2026</p>
+<nav aria-label="Paper resources"><a href="https://arxiv.org/pdf/2612.30300">Paper</a><a href="https://arxiv.org/abs/2612.30300">arXiv</a><a href="https://github.com/Wethedarkness/b2b-linkedin-reactions">Code</a><a href="#cite">BibTeX</a></nav>
+<p class="lead">Before copying a popular post, I would want to know how it compares with the author’s other posts. Of the top 10% of posts by reactions, 62.1% came from the 10% of people with the highest medians.</p>
+</header>
+<figure>
+<div class="plot"><picture><source media="(max-width: 889px)" srcset="img/fig1-mobile.svg"><img src="img/fig1.svg" width="960" height="779" alt="Reactions rise with author rank. Of 9,094 top posts, 13.3% fell below the author’s usual median. In a separate test, author history removed 70.3% of squared error, post traits 5.5% more and 24.2% remained."></picture></div>
+<figcaption><b>Figure 1. The person or the post.</b> This is a descriptive plot of all 90,944 posts, grouped by each author’s median reactions. Darker cells contain more posts. Each count from zero to nine has its own row. Higher counts are grouped. The line shows the median of the authors’ medians in each group. I broke ties at 189 reactions to select the top 9,094 posts. For each post’s own percentile I left that post out. In C, I predicted the log of one plus reactions on a random fifth of each person’s posts. I started with the month and gave author history credit first, including for stable differences in what people post. <a href="img/fig1.svg">Full figure</a></figcaption>
+</figure>
+<section>
+<h2>Abstract</h2>
+<p id="abstract">Founders and marketers at business-to-business (B2B) companies often copy the format of popular LinkedIn posts, hoping for better results. But LinkedIn's feed is a black box, and a post may be popular more because of the person's account than because of how the post is structured or presented. If AI agents write and publish more of these posts, copying a format may get cheaper. The question I investigate is which patterns still hold once I control for differences between accounts. I studied about 91,000 posts from 2025 and 2026 by 2,300 people with at least 10 posts each, at nearly 600 selected B2B companies, mostly tech startups. My contributions are twofold. First, I tested how well I can predict reactions to LinkedIn posts. Given the month, an account's other posts predict reactions far better than all the post traits I measured together, including format, topic and length. I did not test the wording itself. Second, I compared each account's posts with its own other posts. Posts with images got more reactions than text posts, and text posts more than link previews (images &gt; text &gt; link previews). Longer posts got more reactions. I had an AI label posts by topic, and posts labeled celebration, hiring news or personal story got more reactions than those labeled industry insight. Reactions varied very little by day or hour. I found no clear difference when a coworker I track at the same company posted within a day. In weeks with 2 or 3 posts, people tended to get fewer reactions per post but more in total than in their 1-post weeks. I had no view or impression counts and ran no experiments, so this only shows what goes with more reactions. I also correct my October blog numbers, which overstated the image gap. Before copying a popular post, I would check the account behind it, because about 62% of the top 10% of posts come from the 10% of accounts that usually get the most reactions.</p>
+<h2>What kinds of posts get more reactions?</h2>
+<p>I compared each post with the same person’s other posts, accounting for the month and the other traits. The largest gaps were for posts a language model labeled celebratory, personal story or hiring. Personal stories got more reactions and fewer reposts than posts labeled industry insight.</p>
+</section>
+<figure>
+<div class="plot" tabindex="0" role="region" aria-label="Post comparisons"><picture><source media="(max-width: 889px)" srcset="img/fig2-mobile.svg"><img src="img/fig2.svg" width="1120" height="1295" alt="All 32 traits. Three or more images get 1.74 times the baseline, link cards 0.69, celebratory posts 2.11. Weekday estimates run from 0.96 to 1.01. Twice the followers goes with 1.48 times the median reactions across people."></picture></div>
+<figcaption><b>Figure 2. Each row has its own comparison.</b> A compares geometric means of one plus reactions. A value of 1 means no difference. Whiskers and brackets give 95% intervals. Counts give posts with the trait. A link in the text excludes preview cards. B uses one plus comments or reposts. On raw counts, the three responses did not scale together for 18 of 21 traits. C uses a second source described below. In D, the people with follower counts differed from the rest. I can’t say what happens as one person’s audience grows. <a href="img/fig2.svg">Full figure</a> · <a href="figures/fig2-values.csv" download>Response estimates (CSV)</a></figcaption>
+</figure>
+<section>
+<h2>The image or the occasion?</h2>
+<p>More than half the posts with three or more images were labeled event. An invitation and a recap of a packed conference could both count as events. If people save images for bigger moments, that could account for some or all of the gap.</p>
+</section>
+<figure>
+<div class="plot" tabindex="0" role="region" aria-label="Images and occasions"><picture><source media="(max-width: 889px)" srcset="img/fig3-mobile.svg"><img src="img/fig3.svg" width="960" height="787" alt="88.4% of posts with three or more images marked an occasion, compared with 41.9% for text. The multiplier fell from 1.99 to 1.66 as the comparison narrowed."></picture></div>
+<figcaption><b>Figure 3. How much of the image gap remains?</b> I let each person’s usual level differ by topic and by month. For three or more images, 74.1% [69.5, 78.7] of the initial log gap remained. For one or two images I couldn’t tell the final gap from the initial one. This model leaves out day and hour, so a few interval endpoints differ from Figure 2. <a href="img/fig3.svg">Full figure</a> · <a href="figures/fig3-values.csv" download>Topic shares (CSV)</a></figcaption>
+</figure>
+<section>
+<h2>More people or more posts?</h2>
+<p>When the same person posted again within a day, each post got fewer reactions. Most of that gap went away when I compared posts within the same week. I could only see teammates the benchmark tracked.</p>
+</section>
+<figure>
+<div class="plot" tabindex="0" role="region" aria-label="Team and cadence"><picture><source media="(max-width: 889px)" srcset="img/fig4-mobile.svg"><img src="img/fig4.svg" width="960" height="816" alt="A nearby post by the same person goes with 0.88 times the reactions, compared with 1.01 for a teammate. Two-post weeks get 1.92 times the weekly total and 0.90 times as many reactions per post."></picture></div>
+<figcaption><b>Figure 4. A nearby post and a busy week.</b> I left out each person’s first and last observed posts for the timing comparison. A uses the nearest original post on either side. B asks whether there was one within a day. In C, two- and three-post weeks got fewer reactions per post and more in total than the same person’s one-post weeks. The two estimates need not multiply out. <a href="img/fig4.svg">Full figure</a></figcaption>
+</figure>
+<section>
+<h2>What changed from 2021 to 2026?</h2>
+<p>I used a second source for 125,052 posts by 1,223 people. Some of them also appear in the first sample. Hashtags fell from 55.5% of posts to 17.7%. The median post went from 298 characters to 776.</p>
+</section>
+<figure>
+<div class="plot" tabindex="0" role="region" aria-label="Trends from 2021 to 2026"><picture><source media="(max-width: 889px)" srcset="img/fig5-mobile.svg"><img src="img/fig5.svg" width="960" height="1378" alt="Each of ten traits pointed the same way in 2021–22 and 2025–26. No individual change passed correction for ten tests in the main comparison."></picture></div>
+<figcaption><b>Figure 5. The same ten traits over six years.</b> All ten estimates stayed on the same side of 1 across the two periods. The evidence for changes in size was mixed. Among the 266 people who posted at least five times every year, four changes passed the correction. I read all counts in December 2026. Older posts had longer to collect reactions, and deleted posts were gone. <a href="img/fig5.svg">Full figure</a></figcaption>
+</figure>
+<footer>
+<h2>Correction to my October blog post</h2>
+<p><a href="https://web.archive.org/web/20261128201708/https://useimagine.ai/blog/four-habits-b2b-linkedin">The original post</a> counted quote reposts as text posts, which made images look better than they are. Counting them that way on this paper’s data gives 2.77× for three or more images versus text. Giving them their own category gives 1.75×, and the paper's main estimate, which leaves them out, is 1.74×. <a href="https://useimagine.ai/blog/four-habits-b2b-linkedin">The updated post</a> lists what changed.</p>
+<h2>Data and code</h2>
+<p>I co-founded Imagine AI, the company that runs the benchmark I use in this paper. Imagine AI sells a product that helps companies post on LinkedIn, so results that favor posting could benefit my company. Some benchmark companies are Imagine AI customers, and some of their posts may have been drafted with its product. I did not remove them.</p>
+<p>I don’t redistribute post-level data from the <a href="https://benchmark.useimagine.ai">benchmark</a>. Researchers can email <a href="mailto:sky@imagineai.me">sky@imagineai.me</a> for replication access.</p>
+<p>The <a href="https://github.com/Wethedarkness/b2b-linkedin-reactions">repository</a> includes the analysis, saved outputs and figure sources. From the repository root with Node.js 22 or later:</p>
+<pre>npm ci --prefix figures
+node figures/build.mjs
+node figures/check.mjs</pre>
+<p>In a separate copy with <code>data/bench-own.jsonl</code>, run the main model from the repository root. This replaces the saved main results:</p>
+<pre>node analysis/rq2/scripts/01_main.mjs</pre>
+<h2 id="cite">BibTeX</h2>
+<pre>@article{yang2026linkedin,
+  title = {What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies},
+  author = {Yang, Sky},
+  journal = {arXiv preprint arXiv:2612.30300},
+  year = {2026}
+}</pre>
+</footer>
+</main>
+</body>
+</html>

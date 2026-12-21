@@ -1,0 +1,35 @@
+Solver max absolute difference vs shared fe 1.6110446310335647e-12
+{"id":"main_random_n","text":"Held-out posts","value":18147,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"main_random_train","text":"Training posts","value":72797,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"main_random_new","text":"Test posts in unseen months","value":0,"lo":null,"hi":null,"n_posts":18147,"n_people":2303}
+Solver max absolute difference vs shared fe 1.1613210393335294e-12
+BOOT main_random B 2000 seed 171202 posts 18147 people 2303
+{"id":"main_random_month","text":"Month-only test R2","value":0.030741270157141565,"lo":0.018494325807506755,"hi":0.041630846539742236,"n_posts":18147,"n_people":2303,"se":0.005929376093140534}
+{"id":"main_random_person","text":"Month + author test R2","value":0.7120729327138325,"lo":0.6926485889982822,"hi":0.730922978553592,"n_posts":18147,"n_people":2303,"se":0.009897606054726471}
+{"id":"main_random_traits","text":"Month + post traits test R2","value":0.2973473353704914,"lo":0.2691942294464387,"hi":0.3220011374036309,"n_posts":18147,"n_people":2303,"se":0.013849245190667905}
+{"id":"main_random_full","text":"Month + author + post traits test R2","value":0.7654043639101955,"lo":0.7488551811350098,"hi":0.7809907722296071,"n_posts":18147,"n_people":2303,"se":0.008055453743478703}
+{"id":"main_random_alone","text":"Post traits test R2 without month","value":0.27647870372384564,"lo":0.24986126499825465,"hi":0.3001272264207917,"n_posts":18147,"n_people":2303,"se":0.01262065239550237}
+{"id":"main_random_who","text":"Share of month error removed by author","value":0.7029409605288283,"lo":0.6831750886419391,"hi":0.7226628179818003,"n_posts":18147,"n_people":2303,"se":0.01006645601380303}
+{"id":"main_random_what","text":"Share of month error further removed by features","value":0.05502290518962815,"lo":0.04921359633928418,"hi":0.06109896455221691,"n_posts":18147,"n_people":2303,"se":0.0030116153385837292}
+{"id":"main_random_left","text":"Fraction of month error left","value":0.2420361342815436,"lo":0.22618391958627854,"hi":0.25862890537248534,"n_posts":18147,"n_people":2303,"se":0.00819273430908841}
+{"id":"main_random_rawWho","text":"Author increment (test R2)","value":0.6813316625566909,"lo":0.6617041389365583,"hi":0.7033253791717556,"n_posts":18147,"n_people":2303,"se":0.010675202961219906}
+{"id":"main_random_rawWhat","text":"Trait increment given author (test R2)","value":0.053331431196363,"lo":0.04770623714719981,"hi":0.05911652599430643,"n_posts":18147,"n_people":2303,"se":0.002936546060583447}
+{"id":"main_random_rawLeft","text":"One minus full test R2","value":0.23459563608980447,"lo":0.2190092277703929,"hi":0.2511448188649903,"n_posts":18147,"n_people":2303,"se":0.008055453743478705}
+{"id":"main_random_gap","text":"R2 advantage of author over features with month","value":0.41472559734334113,"lo":0.3842886939948444,"hi":0.45045522520474995,"n_posts":18147,"n_people":2303,"se":0.016631162802033285}
+{"id":"main_last_n","text":"Held-out posts","value":18147,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"main_last_train","text":"Training posts","value":72797,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"main_last_new","text":"Test posts in unseen months","value":0,"lo":null,"hi":null,"n_posts":18147,"n_people":2303}
+Solver max absolute difference vs shared fe 1.1463607840767054e-12
+BOOT main_last B 2000 seed 171202 posts 18147 people 2303
+{"id":"main_last_month","text":"Month-only test R2","value":-0.16981848961309587,"lo":-0.21680459564811871,"hi":-0.12757775670901186,"n_posts":18147,"n_people":2303,"se":0.022765364367688955}
+{"id":"main_last_person","text":"Month + author test R2","value":0.6491125488056502,"lo":0.6235773071604336,"hi":0.67434652574268,"n_posts":18147,"n_people":2303,"se":0.013078122730488686}
+{"id":"main_last_traits","text":"Month + post traits test R2","value":0.20640004242461196,"lo":0.16399366340706192,"hi":0.24236615792780394,"n_posts":18147,"n_people":2303,"se":0.019801247355085767}
+{"id":"main_last_full","text":"Month + author + post traits test R2","value":0.7157776854973606,"lo":0.6948001290260977,"hi":0.7363195049482143,"n_posts":18147,"n_people":2303,"se":0.010700732821366174}
+{"id":"main_last_alone","text":"Post traits test R2 without month","value":0.27563200325454373,"lo":0.2505799729462393,"hi":0.29768620348444214,"n_posts":18147,"n_people":2303,"se":0.012148467467577776}
+{"id":"main_last_who","text":"Share of month error removed by author","value":0.700049662139977,"lo":0.6763656761222819,"hi":0.7219214905023768,"n_posts":18147,"n_people":2303,"se":0.011424994282554012}
+{"id":"main_last_what","text":"Share of month error further removed by features","value":0.05698759019765475,"lo":0.050415400227574604,"hi":0.06385091330893766,"n_posts":18147,"n_people":2303,"se":0.003351796845134516}
+{"id":"main_last_left","text":"Fraction of month error left","value":0.24296274766236822,"lo":0.22474021798942923,"hi":0.26145213995169,"n_posts":18147,"n_people":2303,"se":0.009326136432178535}
+{"id":"main_last_rawWho","text":"Author increment (test R2)","value":0.818931038418746,"lo":0.7748461068999337,"hi":0.8675629839090896,"n_posts":18147,"n_people":2303,"se":0.02367710849940475}
+{"id":"main_last_rawWhat","text":"Trait increment given author (test R2)","value":0.06666513669171055,"lo":0.05913632270875212,"hi":0.07453213260884249,"n_posts":18147,"n_people":2303,"se":0.0038719539593427693}
+{"id":"main_last_rawLeft","text":"One minus full test R2","value":0.28422231450263935,"lo":0.26368049505178565,"hi":0.30519987097390233,"n_posts":18147,"n_people":2303,"se":0.01070073282136617}
+{"id":"main_last_gap","text":"R2 advantage of author over features with month","value":0.44271250638103815,"lo":0.40060615193561727,"hi":0.4891959762006235,"n_posts":18147,"n_people":2303,"se":0.022762431384528943}

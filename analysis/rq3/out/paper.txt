@@ -1,0 +1,5 @@
+{"level":95,"threshold":5,"labels":9,"occasion":5,"other":4,"images":[1,2,3],"steps":6,"neutral":1,"percent":100,"years":[2025,2026]}
+Holm b 35 fail b1_4,b2_4,b3_4,b4_4,b5_4,b6_4,b7_4
+Holm c 20 fail c2_1
+Holm e 3 fail
+Holm f 12 fail

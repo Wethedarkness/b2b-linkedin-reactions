@@ -1,0 +1,28 @@
+EXPLORATORY validated against A point predictions random
+BOOT refit_random B 300 seed 171209 posts 18147 people 2303
+{"id":"refit_random_month","text":"EXPLORATORY refit: Month-only test R2","value":0.030741270157074063,"lo":0.020399667074307265,"hi":0.04371050873396627,"n_posts":18147,"n_people":2303,"se":0.006373958929004888}
+{"id":"refit_random_person","text":"EXPLORATORY refit: Month + author test R2","value":0.7120729327137933,"lo":0.6923530901533567,"hi":0.7322979583072485,"n_posts":18147,"n_people":2303,"se":0.010314531575723889}
+{"id":"refit_random_traits","text":"EXPLORATORY refit: Month + post traits test R2","value":0.29734733537043345,"lo":0.2740883167888684,"hi":0.32421912696118815,"n_posts":18147,"n_people":2303,"se":0.012949100946748877}
+{"id":"refit_random_full","text":"EXPLORATORY refit: Month + author + post traits test R2","value":0.7654043639101611,"lo":0.7489388268790741,"hi":0.7818947370382354,"n_posts":18147,"n_people":2303,"se":0.008480401385913579}
+{"id":"refit_random_alone","text":"EXPLORATORY refit: Post traits test R2 without month","value":0.2764787037237433,"lo":0.2562118077163535,"hi":0.29858192134232603,"n_posts":18147,"n_people":2303,"se":0.011555834747663614}
+{"id":"refit_random_who","text":"EXPLORATORY refit: Share of month error removed by author","value":0.7029409605288085,"lo":0.6813996628484098,"hi":0.7226555096128062,"n_posts":18147,"n_people":2303,"se":0.01067452438085319}
+{"id":"refit_random_what","text":"EXPLORATORY refit: Share of month error further removed by features","value":0.055022905189629184,"lo":0.050270265028677645,"hi":0.06197875144495721,"n_posts":18147,"n_people":2303,"se":0.002964442751000526}
+{"id":"refit_random_left","text":"EXPLORATORY refit: Fraction of month error left","value":0.24203613428156232,"lo":0.22590218374384682,"hi":0.2587715223758476,"n_posts":18147,"n_people":2303,"se":0.008788266008109166}
+{"id":"refit_random_rawWho","text":"EXPLORATORY refit: Author increment (test R2)","value":0.6813316625567193,"lo":0.6581686226404323,"hi":0.7017156606101677,"n_posts":18147,"n_people":2303,"se":0.011674107913970435}
+{"id":"refit_random_rawWhat","text":"EXPLORATORY refit: Trait increment given author (test R2)","value":0.05333143119636772,"lo":0.048644022107478695,"hi":0.0598576538523051,"n_posts":18147,"n_people":2303,"se":0.0028768375151125548}
+{"id":"refit_random_rawLeft","text":"EXPLORATORY refit: One minus full test R2","value":0.23459563608983897,"lo":0.21810526296176458,"hi":0.2510611731209259,"n_posts":18147,"n_people":2303,"se":0.008480401385913579}
+{"id":"refit_random_gap","text":"EXPLORATORY refit: R2 advantage of author over features with month","value":0.4147255973433598,"lo":0.3821421346070152,"hi":0.44598169592257225,"n_posts":18147,"n_people":2303,"se":0.016342479777338215}
+EXPLORATORY validated against A point predictions last
+BOOT refit_last B 300 seed 171209 posts 18147 people 2303
+{"id":"refit_last_month","text":"EXPLORATORY refit: Month-only test R2","value":-0.16981848961328283,"lo":-0.2361221423605205,"hi":-0.11318049254454426,"n_posts":18147,"n_people":2303,"se":0.031260501516876295}
+{"id":"refit_last_person","text":"EXPLORATORY refit: Month + author test R2","value":0.649112548805594,"lo":0.6223314549127232,"hi":0.6730276380228686,"n_posts":18147,"n_people":2303,"se":0.013189098649671277}
+{"id":"refit_last_traits","text":"EXPLORATORY refit: Month + post traits test R2","value":0.2064000424245721,"lo":0.16374885290596486,"hi":0.2415463307274475,"n_posts":18147,"n_people":2303,"se":0.020243232402102965}
+{"id":"refit_last_full","text":"EXPLORATORY refit: Month + author + post traits test R2","value":0.7157776854973116,"lo":0.6957544226702225,"hi":0.7355284108921132,"n_posts":18147,"n_people":2303,"se":0.010646264033038989}
+{"id":"refit_last_alone","text":"EXPLORATORY refit: Post traits test R2 without month","value":0.2756320032544347,"lo":0.2530664925491364,"hi":0.30003360474098145,"n_posts":18147,"n_people":2303,"se":0.012818899931930057}
+{"id":"refit_last_who","text":"EXPLORATORY refit: Share of month error removed by author","value":0.7000496621399771,"lo":0.6740877255183685,"hi":0.7281132492598077,"n_posts":18147,"n_people":2303,"se":0.013935583572463526}
+{"id":"refit_last_what","text":"EXPLORATORY refit: Share of month error further removed by features","value":0.05698759019765159,"lo":0.0504946466639783,"hi":0.06502293866298087,"n_posts":18147,"n_people":2303,"se":0.0037162162344565514}
+{"id":"refit_last_left","text":"EXPLORATORY refit: Fraction of month error left","value":0.24296274766237133,"lo":0.22074596330329962,"hi":0.26361908395078965,"n_posts":18147,"n_people":2303,"se":0.011379995472114931}
+{"id":"refit_last_rawWho","text":"EXPLORATORY refit: Author increment (test R2)","value":0.818931038418877,"lo":0.7561920755843177,"hi":0.8887131481258936,"n_posts":18147,"n_people":2303,"se":0.03421468116715479}
+{"id":"refit_last_rawWhat","text":"EXPLORATORY refit: Trait increment given author (test R2)","value":0.0666651366917175,"lo":0.05969364665431527,"hi":0.07529488393855761,"n_posts":18147,"n_people":2303,"se":0.004062426818220494}
+{"id":"refit_last_rawLeft","text":"EXPLORATORY refit: One minus full test R2","value":0.2842223145026884,"lo":0.26447158910788676,"hi":0.3042455773297775,"n_posts":18147,"n_people":2303,"se":0.01064626403303899}
+{"id":"refit_last_gap","text":"EXPLORATORY refit: R2 advantage of author over features with month","value":0.442712506381022,"lo":0.39391012922644614,"hi":0.4947821755187542,"n_posts":18147,"n_people":2303,"se":0.025115078058935075}

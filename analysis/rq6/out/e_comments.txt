@@ -1,0 +1,256 @@
+E. COMMENTS vs REACTIONS, by year. Same models as B1 (person + month fixed effects, people with 10+ posts that year).
+
+E1. side of 1 by year: R = reactions multiplier, C = comments multiplier; "+" interval above 1, "-" interval below 1, "0" interval includes 1
+trait                     2021 R/C    2022 R/C    2023 R/C    2024 R/C    2025 R/C    2026 R/C   years with same clear side | years with opposite clear sides
+format: 1-2 images             +/+         +/0         +/0         +/0         +/0         +/0   1 | 0
+@E1.same.format: 1-2 images	1					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, format: 1-2 images
+format: 3+ images              +/+         +/+         +/+         +/+         +/+         +/+   6 | 0
+@E1.same.format: 3+ images	6					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, format: 3+ images
+format: video                  0/0         0/0         +/0         +/0         +/0         +/+   1 | 0
+@E1.same.format: video	1					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, format: video
+format: link card              -/-         -/-         -/-         -/-         -/-         -/-   6 | 0
+@E1.same.format: link card	6					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, format: link card
+length: 300-799                +/+         +/+         +/+         +/+         +/+         +/+   6 | 0
+@E1.same.length: 300-799	6					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, length: 300-799
+length: 800-1499               +/+         +/+         +/+         +/+         +/+         +/+   6 | 0
+@E1.same.length: 800-1499	6					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, length: 800-1499
+length: 1500+                  +/+         +/+         +/+         +/+         +/+         +/+   6 | 0
+@E1.same.length: 1500+	6					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, length: 1500+
+ends with ?                    -/+         -/0         -/0         -/0         -/0         -/0   0 | 1
+@E1.same.ends with ?	0					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, ends with ?
+hashtags                       0/0         -/-         -/-         -/-         -/-         -/-   5 | 0
+@E1.same.hashtags	5					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, hashtags
+link in text                   -/-         -/-         -/-         -/-         -/-         -/-   6 | 0
+@E1.same.link in text	6					years (of 6) in which reactions and comments multipliers are clearly on the same side of 1, link in text
+cells with the same clear side: 43 of 60; opposite clear sides: 1 of 60
+@E1.same.total	43			112578	1067	trait-year cells (of 60) where reactions and comments are clearly on the same side of 1
+@E1.opp.total	1			112578	1067	trait-year cells (of 60) where reactions and comments are clearly on opposite sides of 1
+
+E2. correlation across the 10 rows between the reactions and comments log multipliers, by year
+  2021: r = 0.83
+@E2.corr.2021	0.831141			9479	269	correlation across the 10 trait rows of reactions and comments log multipliers, 2021
+  2022: r = 0.88
+@E2.corr.2022	0.880591			10115	313	correlation across the 10 trait rows of reactions and comments log multipliers, 2022
+  2023: r = 0.80
+@E2.corr.2023	0.795708			14007	407	correlation across the 10 trait rows of reactions and comments log multipliers, 2023
+  2024: r = 0.82
+@E2.corr.2024	0.815376			18514	551	correlation across the 10 trait rows of reactions and comments log multipliers, 2024
+  2025: r = 0.82
+@E2.corr.2025	0.815280			28749	851	correlation across the 10 trait rows of reactions and comments log multipliers, 2025
+  2026: r = 0.76
+@E2.corr.2026	0.756619			31714	877	correlation across the 10 trait rows of reactions and comments log multipliers, 2026
+
+E3. comments multipliers by year (copy of B1 comments, for the appendix table)
+trait                                 2021                2022                2023                2024                2025                2026
+format: 1-2 images       1.18 [1.05, 1.32]   1.06 [0.99, 1.14]   1.04 [0.98, 1.10]   0.99 [0.93, 1.05]   1.00 [0.96, 1.04]   1.05 [1.00, 1.11]
+@E3.format: 1-2 images.2021	1.17971	1.05244	1.32237	9479	269	comments multiplier, format: 1-2 images, 2021, people with 10+ posts that year
+@E3.format: 1-2 images.2022	1.06289	0.987392	1.14415	10115	313	comments multiplier, format: 1-2 images, 2022, people with 10+ posts that year
+@E3.format: 1-2 images.2023	1.03960	0.980045	1.10277	14007	407	comments multiplier, format: 1-2 images, 2023, people with 10+ posts that year
+@E3.format: 1-2 images.2024	0.990195	0.930046	1.05423	18514	551	comments multiplier, format: 1-2 images, 2024, people with 10+ posts that year
+@E3.format: 1-2 images.2025	0.997985	0.955105	1.04279	28749	851	comments multiplier, format: 1-2 images, 2025, people with 10+ posts that year
+@E3.format: 1-2 images.2026	1.05137	0.996483	1.10928	31714	877	comments multiplier, format: 1-2 images, 2026, people with 10+ posts that year
+format: 3+ images        1.56 [1.19, 2.04]   1.27 [1.10, 1.46]   1.24 [1.12, 1.37]   1.22 [1.10, 1.35]   1.21 [1.13, 1.30]   1.26 [1.17, 1.35]
+@E3.format: 3+ images.2021	1.55944	1.19098	2.04191	9479	269	comments multiplier, format: 3+ images, 2021, people with 10+ posts that year
+@E3.format: 3+ images.2022	1.26702	1.09629	1.46434	10115	313	comments multiplier, format: 3+ images, 2022, people with 10+ posts that year
+@E3.format: 3+ images.2023	1.24201	1.12486	1.37136	14007	407	comments multiplier, format: 3+ images, 2023, people with 10+ posts that year
+@E3.format: 3+ images.2024	1.22222	1.10305	1.35426	18514	551	comments multiplier, format: 3+ images, 2024, people with 10+ posts that year
+@E3.format: 3+ images.2025	1.21083	1.12726	1.30059	28749	851	comments multiplier, format: 3+ images, 2025, people with 10+ posts that year
+@E3.format: 3+ images.2026	1.25733	1.16989	1.35131	31714	877	comments multiplier, format: 3+ images, 2026, people with 10+ posts that year
+format: video            1.01 [0.88, 1.17]   0.96 [0.84, 1.09]   1.06 [0.90, 1.26]   1.02 [0.94, 1.10]   0.97 [0.89, 1.06]   1.11 [1.02, 1.20]
+@E3.format: video.2021	1.01461	0.883214	1.16557	9479	269	comments multiplier, format: video, 2021, people with 10+ posts that year
+@E3.format: video.2022	0.960837	0.843176	1.09492	10115	313	comments multiplier, format: video, 2022, people with 10+ posts that year
+@E3.format: video.2023	1.06371	0.901298	1.25539	14007	407	comments multiplier, format: video, 2023, people with 10+ posts that year
+@E3.format: video.2024	1.01709	0.937505	1.10343	18514	551	comments multiplier, format: video, 2024, people with 10+ posts that year
+@E3.format: video.2025	0.972057	0.892302	1.05894	28749	851	comments multiplier, format: video, 2025, people with 10+ posts that year
+@E3.format: video.2026	1.10630	1.01844	1.20173	31714	877	comments multiplier, format: video, 2026, people with 10+ posts that year
+format: link card        0.73 [0.63, 0.84]   0.62 [0.56, 0.68]   0.66 [0.61, 0.71]   0.59 [0.55, 0.63]   0.63 [0.59, 0.67]   0.69 [0.65, 0.74]
+@E3.format: link card.2021	0.728816	0.634357	0.837341	9479	269	comments multiplier, format: link card, 2021, people with 10+ posts that year
+@E3.format: link card.2022	0.618044	0.558597	0.683817	10115	313	comments multiplier, format: link card, 2022, people with 10+ posts that year
+@E3.format: link card.2023	0.660555	0.613661	0.711033	14007	407	comments multiplier, format: link card, 2023, people with 10+ posts that year
+@E3.format: link card.2024	0.586453	0.545659	0.630297	18514	551	comments multiplier, format: link card, 2024, people with 10+ posts that year
+@E3.format: link card.2025	0.628762	0.592678	0.667042	28749	851	comments multiplier, format: link card, 2025, people with 10+ posts that year
+@E3.format: link card.2026	0.693889	0.652565	0.737830	31714	877	comments multiplier, format: link card, 2026, people with 10+ posts that year
+length: 300-799          1.21 [1.13, 1.29]   1.27 [1.20, 1.34]   1.24 [1.18, 1.30]   1.26 [1.20, 1.32]   1.26 [1.19, 1.33]   1.20 [1.15, 1.25]
+@E3.length: 300-799.2021	1.20822	1.12908	1.29290	9479	269	comments multiplier, length: 300-799, 2021, people with 10+ posts that year
+@E3.length: 300-799.2022	1.27079	1.20113	1.34448	10115	313	comments multiplier, length: 300-799, 2022, people with 10+ posts that year
+@E3.length: 300-799.2023	1.24242	1.18446	1.30322	14007	407	comments multiplier, length: 300-799, 2023, people with 10+ posts that year
+@E3.length: 300-799.2024	1.25881	1.19601	1.32491	18514	551	comments multiplier, length: 300-799, 2024, people with 10+ posts that year
+@E3.length: 300-799.2025	1.25916	1.18928	1.33314	28749	851	comments multiplier, length: 300-799, 2025, people with 10+ posts that year
+@E3.length: 300-799.2026	1.19529	1.14554	1.24720	31714	877	comments multiplier, length: 300-799, 2026, people with 10+ posts that year
+length: 800-1499         1.45 [1.30, 1.61]   1.55 [1.40, 1.71]   1.48 [1.38, 1.58]   1.47 [1.37, 1.57]   1.54 [1.44, 1.65]   1.38 [1.31, 1.46]
+@E3.length: 800-1499.2021	1.44877	1.30271	1.61122	9479	269	comments multiplier, length: 800-1499, 2021, people with 10+ posts that year
+@E3.length: 800-1499.2022	1.54948	1.40203	1.71244	10115	313	comments multiplier, length: 800-1499, 2022, people with 10+ posts that year
+@E3.length: 800-1499.2023	1.47590	1.37915	1.57943	14007	407	comments multiplier, length: 800-1499, 2023, people with 10+ posts that year
+@E3.length: 800-1499.2024	1.46912	1.37132	1.57389	18514	551	comments multiplier, length: 800-1499, 2024, people with 10+ posts that year
+@E3.length: 800-1499.2025	1.54045	1.43734	1.65096	28749	851	comments multiplier, length: 800-1499, 2025, people with 10+ posts that year
+@E3.length: 800-1499.2026	1.38414	1.31494	1.45698	31714	877	comments multiplier, length: 800-1499, 2026, people with 10+ posts that year
+length: 1500+            1.70 [1.31, 2.21]   1.77 [1.58, 1.98]   1.84 [1.60, 2.11]   1.66 [1.52, 1.81]   1.66 [1.53, 1.81]   1.58 [1.47, 1.71]
+@E3.length: 1500+.2021	1.70201	1.31100	2.20965	9479	269	comments multiplier, length: 1500+, 2021, people with 10+ posts that year
+@E3.length: 1500+.2022	1.76551	1.57597	1.97784	10115	313	comments multiplier, length: 1500+, 2022, people with 10+ posts that year
+@E3.length: 1500+.2023	1.83689	1.59938	2.10968	14007	407	comments multiplier, length: 1500+, 2023, people with 10+ posts that year
+@E3.length: 1500+.2024	1.65855	1.52032	1.80934	18514	551	comments multiplier, length: 1500+, 2024, people with 10+ posts that year
+@E3.length: 1500+.2025	1.66110	1.52850	1.80520	28749	851	comments multiplier, length: 1500+, 2025, people with 10+ posts that year
+@E3.length: 1500+.2026	1.58304	1.46812	1.70696	31714	877	comments multiplier, length: 1500+, 2026, people with 10+ posts that year
+ends with ?              1.17 [1.01, 1.35]   0.91 [0.79, 1.04]   1.04 [0.93, 1.16]   1.00 [0.88, 1.13]   1.00 [0.94, 1.07]   1.01 [0.94, 1.08]
+@E3.ends with ?.2021	1.16958	1.01333	1.34994	9479	269	comments multiplier, ends with ?, 2021, people with 10+ posts that year
+@E3.ends with ?.2022	0.909479	0.794086	1.04164	10115	313	comments multiplier, ends with ?, 2022, people with 10+ posts that year
+@E3.ends with ?.2023	1.04240	0.934027	1.16335	14007	407	comments multiplier, ends with ?, 2023, people with 10+ posts that year
+@E3.ends with ?.2024	0.997279	0.883004	1.12634	18514	551	comments multiplier, ends with ?, 2024, people with 10+ posts that year
+@E3.ends with ?.2025	1.00396	0.940844	1.07132	28749	851	comments multiplier, ends with ?, 2025, people with 10+ posts that year
+@E3.ends with ?.2026	1.00716	0.943212	1.07545	31714	877	comments multiplier, ends with ?, 2026, people with 10+ posts that year
+hashtags                 0.95 [0.90, 1.01]   0.90 [0.84, 0.95]   0.90 [0.84, 0.96]   0.86 [0.81, 0.91]   0.87 [0.82, 0.92]   0.91 [0.87, 0.96]
+@E3.hashtags.2021	0.950126	0.897303	1.00606	9479	269	comments multiplier, hashtags, 2021, people with 10+ posts that year
+@E3.hashtags.2022	0.897435	0.844520	0.953666	10115	313	comments multiplier, hashtags, 2022, people with 10+ posts that year
+@E3.hashtags.2023	0.896943	0.840928	0.956690	14007	407	comments multiplier, hashtags, 2023, people with 10+ posts that year
+@E3.hashtags.2024	0.859642	0.811744	0.910366	18514	551	comments multiplier, hashtags, 2024, people with 10+ posts that year
+@E3.hashtags.2025	0.869413	0.824023	0.917302	28749	851	comments multiplier, hashtags, 2025, people with 10+ posts that year
+@E3.hashtags.2026	0.911509	0.867375	0.957888	31714	877	comments multiplier, hashtags, 2026, people with 10+ posts that year
+link in text             0.72 [0.67, 0.78]   0.70 [0.63, 0.78]   0.76 [0.71, 0.81]   0.74 [0.68, 0.79]   0.80 [0.75, 0.84]   0.77 [0.74, 0.81]
+@E3.link in text.2021	0.722508	0.666001	0.783809	9479	269	comments multiplier, link in text, 2021, people with 10+ posts that year
+@E3.link in text.2022	0.701258	0.627121	0.784159	10115	313	comments multiplier, link in text, 2022, people with 10+ posts that year
+@E3.link in text.2023	0.756468	0.709200	0.806887	14007	407	comments multiplier, link in text, 2023, people with 10+ posts that year
+@E3.link in text.2024	0.735494	0.682145	0.793014	18514	551	comments multiplier, link in text, 2024, people with 10+ posts that year
+@E3.link in text.2025	0.796621	0.752489	0.843341	28749	851	comments multiplier, link in text, 2025, people with 10+ posts that year
+@E3.link in text.2026	0.773881	0.735353	0.814427	31714	877	comments multiplier, link in text, 2026, people with 10+ posts that year
+
+E4. comments change test, main sample (same model as B2)
+posts 80057 (2021-22: 19594, 2025-26: 60463), people 1037 (2021-22: 383, 2025-26: 994, in both: 340)
+  outcome comments: trait | 2021-22 multiplier | 2025-26 multiplier | ratio late/early | z | p | Holm p (m=10)
+  format: 1-2 images       1.12 [1.04, 1.20]   1.03 [0.99, 1.07]   0.92 [0.85, 0.99]   -2.13    0.0329    0.3292  did not move (inside 0.80-1.25)
+@E4.comments.format: 1-2 images.early	1.11872	1.04172	1.20141	19594	383	comments multiplier 2021-22, format: 1-2 images (comments change test, main sample (same model as B2))
+@E4.comments.format: 1-2 images.late	1.02636	0.987961	1.06626	60463	994	comments multiplier 2025-26, format: 1-2 images (comments change test, main sample (same model as B2))
+@E4.comments.format: 1-2 images.ratio	0.917445	0.847611	0.993033	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, format: 1-2 images (comments change test, main sample (same model as B2))
+@E4.comments.format: 1-2 images.holm	0.329184			80057	1037	comments: Holm-adjusted p of the change, format: 1-2 images (comments change test, main sample (same model as B2))
+@E4.comments.format: 1-2 images.p	0.0329184			80057	1037	comments: unadjusted p of the change, format: 1-2 images (comments change test, main sample (same model as B2))
+  format: 3+ images        1.39 [1.21, 1.59]   1.24 [1.18, 1.31]   0.90 [0.78, 1.03]   -1.50    0.1324    1.0000  not determined
+@E4.comments.format: 3+ images.early	1.38573	1.20645	1.59165	19594	383	comments multiplier 2021-22, format: 3+ images (comments change test, main sample (same model as B2))
+@E4.comments.format: 3+ images.late	1.24402	1.17934	1.31225	60463	994	comments multiplier 2025-26, format: 3+ images (comments change test, main sample (same model as B2))
+@E4.comments.format: 3+ images.ratio	0.897738	0.780049	1.03318	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, format: 3+ images (comments change test, main sample (same model as B2))
+@E4.comments.format: 3+ images.holm	1			80057	1037	comments: Holm-adjusted p of the change, format: 3+ images (comments change test, main sample (same model as B2))
+@E4.comments.format: 3+ images.p	0.132409			80057	1037	comments: unadjusted p of the change, format: 3+ images (comments change test, main sample (same model as B2))
+  format: video            0.98 [0.88, 1.09]   1.03 [0.96, 1.10]   1.05 [0.94, 1.18]    0.91    0.3621    1.0000  did not move (inside 0.80-1.25)
+@E4.comments.format: video.early	0.978176	0.877473	1.09044	19594	383	comments multiplier 2021-22, format: video (comments change test, main sample (same model as B2))
+@E4.comments.format: video.late	1.02970	0.959640	1.10488	60463	994	comments multiplier 2025-26, format: video (comments change test, main sample (same model as B2))
+@E4.comments.format: video.ratio	1.05268	0.942650	1.17555	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, format: video (comments change test, main sample (same model as B2))
+@E4.comments.format: video.holm	1			80057	1037	comments: Holm-adjusted p of the change, format: video (comments change test, main sample (same model as B2))
+@E4.comments.format: video.p	0.362064			80057	1037	comments: unadjusted p of the change, format: video (comments change test, main sample (same model as B2))
+  format: link card        0.67 [0.61, 0.74]   0.65 [0.62, 0.68]   0.97 [0.88, 1.07]   -0.55    0.5814    1.0000  did not move (inside 0.80-1.25)
+@E4.comments.format: link card.early	0.667985	0.606717	0.735441	19594	383	comments multiplier 2021-22, format: link card (comments change test, main sample (same model as B2))
+@E4.comments.format: link card.late	0.650080	0.621483	0.679993	60463	994	comments multiplier 2025-26, format: link card (comments change test, main sample (same model as B2))
+@E4.comments.format: link card.ratio	0.973196	0.883599	1.07188	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, format: link card (comments change test, main sample (same model as B2))
+@E4.comments.format: link card.holm	1			80057	1037	comments: Holm-adjusted p of the change, format: link card (comments change test, main sample (same model as B2))
+@E4.comments.format: link card.p	0.581380			80057	1037	comments: unadjusted p of the change, format: link card (comments change test, main sample (same model as B2))
+  length: 300-799          1.25 [1.19, 1.31]   1.22 [1.17, 1.28]   0.98 [0.92, 1.05]   -0.49    0.6270    1.0000  did not move (inside 0.80-1.25)
+@E4.comments.length: 300-799.early	1.24554	1.18520	1.30895	19594	383	comments multiplier 2021-22, length: 300-799 (comments change test, main sample (same model as B2))
+@E4.comments.length: 300-799.late	1.22479	1.17404	1.27773	60463	994	comments multiplier 2025-26, length: 300-799 (comments change test, main sample (same model as B2))
+@E4.comments.length: 300-799.ratio	0.983339	0.918912	1.05228	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, length: 300-799 (comments change test, main sample (same model as B2))
+@E4.comments.length: 300-799.holm	1			80057	1037	comments: Holm-adjusted p of the change, length: 300-799 (comments change test, main sample (same model as B2))
+@E4.comments.length: 300-799.p	0.627005			80057	1037	comments: unadjusted p of the change, length: 300-799 (comments change test, main sample (same model as B2))
+  length: 800-1499         1.53 [1.40, 1.67]   1.45 [1.38, 1.53]   0.95 [0.85, 1.06]   -0.93    0.3547    1.0000  did not move (inside 0.80-1.25)
+@E4.comments.length: 800-1499.early	1.52818	1.39854	1.66982	19594	383	comments multiplier 2021-22, length: 800-1499 (comments change test, main sample (same model as B2))
+@E4.comments.length: 800-1499.late	1.45291	1.38083	1.52875	60463	994	comments multiplier 2025-26, length: 800-1499 (comments change test, main sample (same model as B2))
+@E4.comments.length: 800-1499.ratio	0.950746	0.854290	1.05809	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, length: 800-1499 (comments change test, main sample (same model as B2))
+@E4.comments.length: 800-1499.holm	1			80057	1037	comments: Holm-adjusted p of the change, length: 800-1499 (comments change test, main sample (same model as B2))
+@E4.comments.length: 800-1499.p	0.354749			80057	1037	comments: unadjusted p of the change, length: 800-1499 (comments change test, main sample (same model as B2))
+  length: 1500+            1.79 [1.59, 2.02]   1.62 [1.51, 1.73]   0.90 [0.79, 1.03]   -1.47    0.1407    1.0000  not determined
+@E4.comments.length: 1500+.early	1.79131	1.59062	2.01733	19594	383	comments multiplier 2021-22, length: 1500+ (comments change test, main sample (same model as B2))
+@E4.comments.length: 1500+.late	1.61766	1.51456	1.72779	60463	994	comments multiplier 2025-26, length: 1500+ (comments change test, main sample (same model as B2))
+@E4.comments.length: 1500+.ratio	0.903061	0.788492	1.03428	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, length: 1500+ (comments change test, main sample (same model as B2))
+@E4.comments.length: 1500+.holm	1			80057	1037	comments: Holm-adjusted p of the change, length: 1500+ (comments change test, main sample (same model as B2))
+@E4.comments.length: 1500+.p	0.140721			80057	1037	comments: unadjusted p of the change, length: 1500+ (comments change test, main sample (same model as B2))
+  ends with ?              1.01 [0.91, 1.13]   1.01 [0.96, 1.06]   0.99 [0.88, 1.12]   -0.10    0.9235    1.0000  did not move (inside 0.80-1.25)
+@E4.comments.ends with ?.early	1.01491	0.909455	1.13260	19594	383	comments multiplier 2021-22, ends with ? (comments change test, main sample (same model as B2))
+@E4.comments.ends with ?.late	1.00890	0.959348	1.06101	60463	994	comments multiplier 2025-26, ends with ? (comments change test, main sample (same model as B2))
+@E4.comments.ends with ?.ratio	0.994073	0.880542	1.12224	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, ends with ? (comments change test, main sample (same model as B2))
+@E4.comments.ends with ?.holm	1			80057	1037	comments: Holm-adjusted p of the change, ends with ? (comments change test, main sample (same model as B2))
+@E4.comments.ends with ?.p	0.923462			80057	1037	comments: unadjusted p of the change, ends with ? (comments change test, main sample (same model as B2))
+  hashtags                 0.93 [0.89, 0.97]   0.89 [0.86, 0.92]   0.95 [0.90, 1.01]   -1.73    0.0843    0.7591  did not move (inside 0.80-1.25)
+@E4.comments.hashtags.early	0.932160	0.894761	0.971121	19594	383	comments multiplier 2021-22, hashtags (comments change test, main sample (same model as B2))
+@E4.comments.hashtags.late	0.888551	0.855328	0.923064	60463	994	comments multiplier 2025-26, hashtags (comments change test, main sample (same model as B2))
+@E4.comments.hashtags.ratio	0.953218	0.902741	1.00652	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, hashtags (comments change test, main sample (same model as B2))
+@E4.comments.hashtags.holm	0.759125			80057	1037	comments: Holm-adjusted p of the change, hashtags (comments change test, main sample (same model as B2))
+@E4.comments.hashtags.p	0.0843473			80057	1037	comments: unadjusted p of the change, hashtags (comments change test, main sample (same model as B2))
+  link in text             0.71 [0.66, 0.77]   0.76 [0.72, 0.80]   1.06 [0.98, 1.16]    1.43    0.1516    1.0000  did not move (inside 0.80-1.25)
+@E4.comments.link in text.early	0.712290	0.662078	0.766310	19594	383	comments multiplier 2021-22, link in text (comments change test, main sample (same model as B2))
+@E4.comments.link in text.late	0.758250	0.722211	0.796088	60463	994	comments multiplier 2025-26, link in text (comments change test, main sample (same model as B2))
+@E4.comments.link in text.ratio	1.06452	0.977325	1.15950	80057	1037	comments: ratio of multipliers 2025-26 over 2021-22, link in text (comments change test, main sample (same model as B2))
+@E4.comments.link in text.holm	1			80057	1037	comments: Holm-adjusted p of the change, link in text (comments change test, main sample (same model as B2))
+@E4.comments.link in text.p	0.151572			80057	1037	comments: unadjusted p of the change, link in text (comments change test, main sample (same model as B2))
+@E4.N	80057			80057	1037	posts in the pooled change model (comments change test, main sample (same model as B2))
+@E4.G	1037			80057	1037	people in the pooled change model (comments change test, main sample (same model as B2))
+@E4.both	340			80057	340	people with posts in both periods (comments change test, main sample (same model as B2))
+@E4.N0	19594			19594	383	posts 2021-22 (comments change test, main sample (same model as B2))
+@E4.N1	60463			60463	994	posts 2025-26 (comments change test, main sample (same model as B2))
+@E4.G0	383			19594	383	people 2021-22 (comments change test, main sample (same model as B2))
+@E4.G1	994			60463	994	people 2025-26 (comments change test, main sample (same model as B2))
+
+E5. comments change test, balanced panel (same model as C2)
+posts 31427 (2021-22: 15523, 2025-26: 15904), people 266 (2021-22: 266, 2025-26: 266, in both: 266)
+  outcome comments: trait | 2021-22 multiplier | 2025-26 multiplier | ratio late/early | z | p | Holm p (m=10)
+  format: 1-2 images       1.16 [1.07, 1.25]   0.99 [0.94, 1.06]   0.86 [0.77, 0.96]   -2.70    0.0070    0.0630  not determined
+@E5.comments.format: 1-2 images.early	1.15568	1.06518	1.25386	15523	266	comments multiplier 2021-22, format: 1-2 images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 1-2 images.late	0.994704	0.935100	1.05811	15904	266	comments multiplier 2025-26, format: 1-2 images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 1-2 images.ratio	0.860711	0.771814	0.959847	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, format: 1-2 images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 1-2 images.holm	0.0630072			31427	266	comments: Holm-adjusted p of the change, format: 1-2 images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 1-2 images.p	0.00700079			31427	266	comments: unadjusted p of the change, format: 1-2 images (comments change test, balanced panel (same model as C2))
+  format: 3+ images        1.41 [1.22, 1.63]   1.11 [1.02, 1.22]   0.79 [0.67, 0.92]   -2.96    0.0031    0.0310  MOVED
+@E5.comments.format: 3+ images.early	1.41085	1.22153	1.62953	15523	266	comments multiplier 2021-22, format: 3+ images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 3+ images.late	1.11143	1.01641	1.21534	15904	266	comments multiplier 2025-26, format: 3+ images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 3+ images.ratio	0.787771	0.672578	0.922693	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, format: 3+ images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 3+ images.holm	0.0310107			31427	266	comments: Holm-adjusted p of the change, format: 3+ images (comments change test, balanced panel (same model as C2))
+@E5.comments.format: 3+ images.p	0.00310107			31427	266	comments: unadjusted p of the change, format: 3+ images (comments change test, balanced panel (same model as C2))
+  format: video            0.99 [0.88, 1.12]   0.86 [0.76, 0.97]   0.86 [0.76, 0.98]   -2.36    0.0180    0.1443  not determined
+@E5.comments.format: video.early	0.992988	0.882779	1.11695	15523	266	comments multiplier 2021-22, format: video (comments change test, balanced panel (same model as C2))
+@E5.comments.format: video.late	0.857558	0.757713	0.970561	15904	266	comments multiplier 2025-26, format: video (comments change test, balanced panel (same model as C2))
+@E5.comments.format: video.ratio	0.863614	0.764793	0.975204	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, format: video (comments change test, balanced panel (same model as C2))
+@E5.comments.format: video.holm	0.144252			31427	266	comments: Holm-adjusted p of the change, format: video (comments change test, balanced panel (same model as C2))
+@E5.comments.format: video.p	0.0180315			31427	266	comments: unadjusted p of the change, format: video (comments change test, balanced panel (same model as C2))
+  format: link card        0.65 [0.58, 0.72]   0.59 [0.55, 0.63]   0.91 [0.81, 1.01]   -1.74    0.0824    0.4941  did not move (inside 0.80-1.25)
+@E5.comments.format: link card.early	0.646839	0.579933	0.721465	15523	266	comments multiplier 2021-22, format: link card (comments change test, balanced panel (same model as C2))
+@E5.comments.format: link card.late	0.586142	0.545680	0.629604	15904	266	comments multiplier 2025-26, format: link card (comments change test, balanced panel (same model as C2))
+@E5.comments.format: link card.ratio	0.906163	0.810817	1.01272	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, format: link card (comments change test, balanced panel (same model as C2))
+@E5.comments.format: link card.holm	0.494149			31427	266	comments: Holm-adjusted p of the change, format: link card (comments change test, balanced panel (same model as C2))
+@E5.comments.format: link card.p	0.0823581			31427	266	comments: unadjusted p of the change, format: link card (comments change test, balanced panel (same model as C2))
+  length: 300-799          1.27 [1.20, 1.35]   1.21 [1.14, 1.28]   0.95 [0.87, 1.04]   -1.16    0.2454    1.0000  did not move (inside 0.80-1.25)
+@E5.comments.length: 300-799.early	1.27261	1.20175	1.34765	15523	266	comments multiplier 2021-22, length: 300-799 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 300-799.late	1.20746	1.13585	1.28359	15904	266	comments multiplier 2025-26, length: 300-799 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 300-799.ratio	0.948808	0.868308	1.03677	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, length: 300-799 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 300-799.holm	1			31427	266	comments: Holm-adjusted p of the change, length: 300-799 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 300-799.p	0.245358			31427	266	comments: unadjusted p of the change, length: 300-799 (comments change test, balanced panel (same model as C2))
+  length: 800-1499         1.56 [1.41, 1.72]   1.47 [1.36, 1.59]   0.94 [0.82, 1.08]   -0.80    0.4209    1.0000  did not move (inside 0.80-1.25)
+@E5.comments.length: 800-1499.early	1.55898	1.40899	1.72495	15523	266	comments multiplier 2021-22, length: 800-1499 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 800-1499.late	1.47295	1.36227	1.59261	15904	266	comments multiplier 2025-26, length: 800-1499 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 800-1499.ratio	0.944812	0.822814	1.08490	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, length: 800-1499 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 800-1499.holm	1			31427	266	comments: Holm-adjusted p of the change, length: 800-1499 (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 800-1499.p	0.420941			31427	266	comments: unadjusted p of the change, length: 800-1499 (comments change test, balanced panel (same model as C2))
+  length: 1500+            1.85 [1.62, 2.12]   1.68 [1.53, 1.84]   0.91 [0.78, 1.06]   -1.26    0.2080    1.0000  not determined
+@E5.comments.length: 1500+.early	1.85308	1.61800	2.12232	15523	266	comments multiplier 2021-22, length: 1500+ (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 1500+.late	1.67731	1.53238	1.83594	15904	266	comments multiplier 2025-26, length: 1500+ (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 1500+.ratio	0.905145	0.775077	1.05704	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, length: 1500+ (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 1500+.holm	1			31427	266	comments: Holm-adjusted p of the change, length: 1500+ (comments change test, balanced panel (same model as C2))
+@E5.comments.length: 1500+.p	0.207979			31427	266	comments: unadjusted p of the change, length: 1500+ (comments change test, balanced panel (same model as C2))
+  ends with ?              1.01 [0.90, 1.13]   0.94 [0.84, 1.06]   0.93 [0.79, 1.10]   -0.80    0.4245    1.0000  not determined
+@E5.comments.ends with ?.early	1.01053	0.903996	1.12961	15523	266	comments multiplier 2021-22, ends with ? (comments change test, balanced panel (same model as C2))
+@E5.comments.ends with ?.late	0.943723	0.843508	1.05585	15904	266	comments multiplier 2025-26, ends with ? (comments change test, balanced panel (same model as C2))
+@E5.comments.ends with ?.ratio	0.933894	0.789599	1.10456	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, ends with ? (comments change test, balanced panel (same model as C2))
+@E5.comments.ends with ?.holm	1			31427	266	comments: Holm-adjusted p of the change, ends with ? (comments change test, balanced panel (same model as C2))
+@E5.comments.ends with ?.p	0.424471			31427	266	comments: unadjusted p of the change, ends with ? (comments change test, balanced panel (same model as C2))
+  hashtags                 0.92 [0.87, 0.96]   0.84 [0.79, 0.90]   0.92 [0.85, 0.99]   -2.09    0.0369    0.2580  did not move (inside 0.80-1.25)
+@E5.comments.hashtags.early	0.915431	0.872109	0.960904	15523	266	comments multiplier 2021-22, hashtags (comments change test, balanced panel (same model as C2))
+@E5.comments.hashtags.late	0.840804	0.787430	0.897797	15904	266	comments multiplier 2025-26, hashtags (comments change test, balanced panel (same model as C2))
+@E5.comments.hashtags.ratio	0.918480	0.847993	0.994825	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, hashtags (comments change test, balanced panel (same model as C2))
+@E5.comments.hashtags.holm	0.257996			31427	266	comments: Holm-adjusted p of the change, hashtags (comments change test, balanced panel (same model as C2))
+@E5.comments.hashtags.p	0.0368566			31427	266	comments: unadjusted p of the change, hashtags (comments change test, balanced panel (same model as C2))
+  link in text             0.71 [0.65, 0.77]   0.70 [0.65, 0.76]   0.99 [0.89, 1.10]   -0.26    0.7974    1.0000  did not move (inside 0.80-1.25)
+@E5.comments.link in text.early	0.710923	0.652400	0.774695	15523	266	comments multiplier 2021-22, link in text (comments change test, balanced panel (same model as C2))
+@E5.comments.link in text.late	0.701128	0.650178	0.756071	15904	266	comments multiplier 2025-26, link in text (comments change test, balanced panel (same model as C2))
+@E5.comments.link in text.ratio	0.986223	0.887121	1.09640	31427	266	comments: ratio of multipliers 2025-26 over 2021-22, link in text (comments change test, balanced panel (same model as C2))
+@E5.comments.link in text.holm	1			31427	266	comments: Holm-adjusted p of the change, link in text (comments change test, balanced panel (same model as C2))
+@E5.comments.link in text.p	0.797363			31427	266	comments: unadjusted p of the change, link in text (comments change test, balanced panel (same model as C2))
+@E5.N	31427			31427	266	posts in the pooled change model (comments change test, balanced panel (same model as C2))
+@E5.G	266			31427	266	people in the pooled change model (comments change test, balanced panel (same model as C2))
+@E5.both	266			31427	266	people with posts in both periods (comments change test, balanced panel (same model as C2))
+@E5.N0	15523			15523	266	posts 2021-22 (comments change test, balanced panel (same model as C2))
+@E5.N1	15904			15904	266	posts 2025-26 (comments change test, balanced panel (same model as C2))
+@E5.G0	266			15523	266	people 2021-22 (comments change test, balanced panel (same model as C2))
+@E5.G1	266			15904	266	people 2025-26 (comments change test, balanced panel (same model as C2))

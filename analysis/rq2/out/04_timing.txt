@@ -1,0 +1,53 @@
+== D. TIMING in the main model (N 90944 posts, 2303 people). Times are US Eastern for every poster. Baselines: Tuesday, 9-11 AM.
+
+-- weekday rows (baseline Tue = 1.00)
+  Mon    0.981 [0.964, 0.997]  posts 16187 (17.8%)
+  Tue    1.000 [1.000, 1.000]  posts 17800 (19.6%)
+  Wed    0.992 [0.976, 1.007]  posts 17988 (19.8%)
+  Thu    0.965 [0.950, 0.980]  posts 17308 (19.0%)
+  Fri    0.956 [0.939, 0.973]  posts 13842 (15.2%)
+  Sat    0.977 [0.947, 1.007]  posts 3703 (4.1%)
+  Sun    1.010 [0.981, 1.039]  posts 4116 (4.5%)
+  range: lowest Fri 0.956 [0.939, 0.973] | highest Sun 1.010 [0.981, 1.039] | highest vs lowest 1.057 [1.027, 1.087]
+  point estimates outside 0.90-1.10: none | interval ends reaching outside 0.90-1.10: none | whole interval outside: none
+  farthest interval end from 1.00: Fri [0.939, 0.973]
+  joint Wald test that all 6 weekday rows are 1.00: chi2(6) = 44.5, p = 1e-7.2
+
+-- hour band rows (baseline 9-11 = 1.00)
+  0-5    1.015 [0.990, 1.040]  posts 11094 (12.2%)
+  6-8    1.009 [0.981, 1.037]  posts 10702 (11.8%)
+  9-11   1.000 [1.000, 1.000]  posts 25186 (27.7%)
+  12-14  1.005 [0.988, 1.022]  posts 22503 (24.7%)
+  15-17  0.993 [0.973, 1.013]  posts 11562 (12.7%)
+  18-23  1.008 [0.984, 1.033]  posts 9897 (10.9%)
+  range: lowest 15-17 0.993 [0.973, 1.013] | highest 0-5 1.015 [0.990, 1.040] | highest vs lowest 1.022 [0.994, 1.051]
+  point estimates outside 0.90-1.10: none | interval ends reaching outside 0.90-1.10: none | whole interval outside: none
+  farthest interval end from 1.00: 0-5 [0.990, 1.040]
+  joint Wald test that all 5 hour band rows are 1.00: chi2(5) = 3.4, p = 0.6330
+
+-- EXPLORATORY (added after seeing the rows above): single hours instead of bands, and weekend as one row
+  hour  0 ET  0.992 [0.937, 1.051]  posts 1272
+  hour  1 ET  1.000 [0.954, 1.049]  posts 1525
+  hour  2 ET  1.003 [0.958, 1.050]  posts 1524
+  hour  3 ET  1.025 [0.981, 1.071]  posts 2204
+  hour  4 ET  1.020 [0.976, 1.066]  posts 2359
+  hour  5 ET  1.001 [0.960, 1.044]  posts 2210
+  hour  6 ET  0.981 [0.942, 1.022]  posts 2462
+  hour  7 ET  1.018 [0.980, 1.058]  posts 3101
+  hour  8 ET  1.007 [0.957, 1.059]  posts 5139
+  hour  9 ET  0.997 [0.964, 1.031]  posts 7510
+  hour 11 ET  0.990 [0.965, 1.016]  posts 9617
+  hour 12 ET  1.002 [0.975, 1.029]  posts 9357
+  hour 13 ET  0.997 [0.970, 1.025]  posts 7292
+  hour 14 ET  0.999 [0.970, 1.029]  posts 5854
+  hour 15 ET  0.987 [0.956, 1.018]  posts 4658
+  hour 16 ET  0.983 [0.950, 1.018]  posts 3740
+  hour 17 ET  0.995 [0.960, 1.032]  posts 3164
+  hour 18 ET  1.037 [0.997, 1.079]  posts 2396
+  hour 19 ET  0.981 [0.935, 1.029]  posts 1845
+  hour 20 ET  0.993 [0.948, 1.040]  posts 1776
+  hour 21 ET  1.006 [0.954, 1.061]  posts 1318
+  hour 22 ET  0.973 [0.925, 1.024]  posts 1291
+  hour 23 ET  1.002 [0.952, 1.056]  posts 1271
+  single hours (baseline 10 AM ET): lowest 22h 0.973 [0.925, 1.024] | highest 18h 1.037 [0.997, 1.079] | hours with a point estimate outside 0.90-1.10: none
+  weekend (Sat or Sun) vs any weekday: 1.015 [0.994, 1.037] | weekend posts 7819

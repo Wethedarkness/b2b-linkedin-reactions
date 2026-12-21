@@ -1,0 +1,42 @@
+{"id":"split_pct","text":"Target test percentage","value":20,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"boot","text":"Prediction and tail bootstrap draws","value":2000,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"lagboot","text":"Persistence bootstrap draws","value":1000,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"perm","text":"Shuffles","value":250,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"ci","text":"Confidence level in percent","value":95,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"cross","text":"People in two firms","value":4,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"median_null","text":"Reference percentile","value":50,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"refit_n","text":"Exploratory whole-model refits","value":300,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"tail_pct","text":"Top tenth cut in percent","value":10,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"extreme_pct","text":"Top hundredth cut in percent","value":1,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"q75","text":"Upper quartile in percent","value":75,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"q90","text":"Upper decile in percent","value":90,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"min30_cut","text":"Higher minimum author count","value":30,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"holm_cut","text":"Reported Holm p threshold","value":0.001,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"min30_g","text":"Authors in min30","value":1197,"lo":null,"hi":null,"n_posts":71268,"n_people":1197}
+{"id":"min30_total","text":"All posts in min30","value":71268,"lo":null,"hi":null,"n_posts":71268,"n_people":1197}
+{"id":"quotes_g","text":"Authors in quotes","value":2740,"lo":null,"hi":null,"n_posts":123635,"n_people":2740}
+{"id":"quotes_total","text":"All posts in quotes","value":123635,"lo":null,"hi":null,"n_posts":123635,"n_people":2740}
+{"id":"rank_g","text":"Authors in rank","value":2303,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"rank_total","text":"All posts in rank","value":90944,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"id":"half0_g","text":"Authors in half0","value":1082,"lo":null,"hi":null,"n_posts":44054,"n_people":1082}
+{"id":"half0_total","text":"All posts in half0","value":44054,"lo":null,"hi":null,"n_posts":44054,"n_people":1082}
+{"id":"half1_g","text":"Authors in half1","value":1222,"lo":null,"hi":null,"n_posts":46883,"n_people":1222}
+{"id":"half1_total","text":"All posts in half1","value":46883,"lo":null,"hi":null,"n_posts":46883,"n_people":1222}
+{"id":"followers_g","text":"Authors in followers","value":637,"lo":null,"hi":null,"n_posts":30244,"n_people":637}
+{"id":"followers_total","text":"All posts in followers","value":30244,"lo":null,"hi":null,"n_posts":30244,"n_people":637}
+{"id":"tests","text":"Holm family size","value":7,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"name":"main_random_gap","z":24.93665670163711,"p":2.9802347065105326e-137,"log10p":-136.5257528799682,"adjLog10p":-135.68065483995395,"adjP":2.086148212359434e-136}
+{"id":"holm_main_random_gap","text":"Holm adjusted log10(p) main_random_gap","value":-135.68065483995395,"lo":null,"hi":null,"n_posts":18147,"n_people":2303}
+{"name":"main_last_gap","z":19.449262642563692,"p":2.956518194344615e-84,"log10p":-83.52922845484245,"adjLog10p":-82.92716846351449,"adjP":1.182582741033054e-83}
+{"id":"holm_main_last_gap","text":"Holm adjusted log10(p) main_last_gap","value":-82.92716846351449,"lo":null,"hi":null,"n_posts":18147,"n_people":2303}
+{"name":"main_random_rawWhat","z":18.161278623284,"p":1.0456083172355204e-73,"log10p":-72.9806428049842,"adjLog10p":-72.50352155026454,"adjP":3.136739477149873e-73}
+{"id":"holm_main_random_rawWhat","text":"Holm adjusted log10(p) main_random_rawWhat","value":-72.50352155026454,"lo":null,"hi":null,"n_posts":18147,"n_people":2303}
+{"name":"main_last_rawWhat","z":17.21744044266125,"p":1.9648754574766164e-66,"log10p":-65.70667960294419,"adjLog10p":-65.40564960728021,"adjP":3.929618527168943e-66}
+{"id":"holm_main_last_rawWhat","text":"Holm adjusted log10(p) main_last_rawWhat","value":-65.40564960728021,"lo":null,"hi":null,"n_posts":18147,"n_people":2303}
+{"name":"firm_random_gain","z":21.116935356018125,"p":5.558609584440862e-99,"log10p":-98.25504032238157,"adjLog10p":-97.55607031804556,"adjP":2.7792632316914033e-98}
+{"id":"holm_firm_random_gain","text":"Holm adjusted log10(p) firm_random_gain","value":-97.55607031804556,"lo":null,"hi":null,"n_posts":18147,"n_people":2303}
+{"name":"lag_gap","z":23.24202397879413,"p":1.7129048552815495e-119,"log10p":-118.76627119187347,"adjLog10p":-117.98811994148983,"adjP":1.0277324244264826e-118}
+{"id":"holm_lag_gap","text":"Holm adjusted log10(p) lag_gap","value":-117.98811994148983,"lo":null,"hi":null,"n_posts":90944,"n_people":2303}
+{"name":"lag_next","z":9.123398428175758,"p":7.28047301019905e-20,"log10p":-19.13802014161142,"adjLog10p":-19.13802014161142,"adjP":7.277460525120559e-20}
+{"id":"holm_lag_next","text":"Holm adjusted log10(p) lag_next","value":-19.13802014161142,"lo":null,"hi":null,"n_posts":10980,"n_people":2294}
+Indexed 307 measures and counts. All six cohorts x two splits passed.

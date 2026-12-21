@@ -1,0 +1,37 @@
+(1) top 10%: cutoff 189 reactions; 9061 above, 62 tied for 33 places
+    below own other-post median: attainable range 13.229 to 13.349
+    below own other-post 75th pct: attainable range 33.198 to 33.473
+    by top-230 authors (tie at median 119 given to the author with 27 posts): attainable range 61.810 to 62.085
+    by top-230 authors (tie at median 119 given to the author with 75 posts): attainable range 61.909 to 62.195
+(2) rows without a topic label: 1 1-2 images
+(3) event label: 15540 posts by 1849 people; text only 852 posts by 473 people; 3+ images 3102 posts; 1-2 images 8355 posts; authors with both 3+ images and text 222; with both 1-2 images and text 403
+    company update: 4306 posts by 1240 people; 3+ images 1.952 [1.762, 2.163]; 1-2 images 1.507 [1.376, 1.651]
+(4) text-only posts, every label vs industry insight (same model as the section's three):
+    topic:personal_story       1.709 [1.625, 1.797] posts 4425 people 1181
+    topic:celebratory          2.141 [1.892, 2.424] posts 246 people 165
+    topic:hiring               1.662 [1.550, 1.783] posts 2401 people 704
+    topic:event                0.950 [0.884, 1.022] posts 852 people 473
+    topic:company_update       1.333 [1.229, 1.445] posts 471 people 302
+    topic:product_update       0.998 [0.941, 1.058] posts 862 people 411
+    topic:customer_highlight   1.080 [0.998, 1.168] posts 311 people 192
+    topic:meme                 1.283 [1.154, 1.426] posts 866 people 292
+(5) exact ledger values
+    ledger rq1 main_random_who 0.7029409605288283 0.6831750886419391 0.7226628179818003 out/A.txt:12
+    ledger rq1 main_random_what 0.05502290518962815 0.04921359633928418 0.06109896455221691 out/A.txt:13
+    ledger rq1 main_random_left 0.2420361342815436 0.22618391958627854 0.25862890537248534 out/A.txt:14
+    ledger rq1 tail10_below 0.13294479876841875 0.1055256638515554 0.16191434815389805 out/C.txt:5
+    ledger rq1 tail10_q75 0.33351660435451946 0.30228696004713473 0.3676496275009949 out/C.txt:6
+    ledger rq1 tail10_hit 0.43028370354079615 0.40394364239571634 0.4546090147763327 out/C.txt:7
+    ledger rq1 tail10_elite 0.6207389487574225 0.5662918317794848 0.6775229140767697 out/C.txt:8
+    ledger rq1 lag_actual 0.11928852189849908 0.10773238654048711 0.131725725100248 out/D.txt:7
+    ledger rq1 lag_perm -0.024995760191704915 -0.02627550751273463 -0.02372564579272234 out/D.txt:8
+    ledger rq3 rq3.c4_1.overlap 403 null null out/cdef.txt:9
+    ledger rq3 rq3.c4_1.formatPosts 8355 null null out/cdef.txt:9
+    ledger rq3 rq3.c4_2.overlap 222 null null out/cdef.txt:10
+    ledger rq3 rq3.c4_2.formatPosts 3102 null null out/cdef.txt:10
+    ledger rq3 rq3.c4_2.basePosts 852 null null out/cdef.txt:10
+    ledger rq3 rq3.c5_1 1.5074020659999148 1.3759242406900942 1.6514433872036154 out/cdef.txt:11
+    ledger rq3 rq3.c5_2 1.9518250543440918 1.7616417508238325 2.1625401651520497 out/cdef.txt:12
+    ledger rq3 rq3.d0.wins 2252 null null out/cdef.txt:21
+    ledger rq3 rq3.d0.ties 145 null null out/cdef.txt:21
+    ledger rq3 rq3.d0.win 58.493506493506494 56.732888146331156 60.20572104481912 out/cdef.txt:21

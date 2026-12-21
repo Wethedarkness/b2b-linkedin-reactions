@@ -1,0 +1,27 @@
+== SAMPLE
+all own posts 229559 people 24978 companies 748
+originals (rep=false) 179407 people 21258 companies 744
+locked sample 90944 people 2303 companies 587
+rows whose pid maps to >1 cid: 159
+duplicate ids in file: 0
+== SANITY standard model (reference: img12 1.22 [1.19,1.25]; img3 1.74 [1.68,1.80]; link 0.69 [0.67,0.71]; q 0.87 [0.84,0.90]; linkText 0.81 [0.78,0.83])
+  fmt:img12 1.215 [1.185, 1.246] p=2.57e-53
+  fmt:img3 1.740 [1.679, 1.804] p=5.58e-200
+  fmt:video 1.159 [1.114, 1.207] p=4.11e-13
+  fmt:pdf 0.984 [0.923, 1.049] p=6.20e-1
+  fmt:link 0.689 [0.666, 0.712] p=5.59e-107
+  q 0.869 [0.837, 0.902] p=1.06e-13
+  hash 0.954 [0.931, 0.977] p=9.31e-5
+  linkText 0.805 [0.783, 0.829] p=4.86e-51
+  tagP 1.149 [1.124, 1.173] p=1.30e-37
+  tagC 1.259 [1.232, 1.287] p=7.42e-94
+== FOCAL: timing set 88868 people 2303 companies 586 | weekly set (first/last observed week dropped) 86143 people 2274 companies 585
+shares: own original <24h 36.0% | teammate original <24h 58.6% | own quote 7.4% | teammate quote 31.7% | posts with own original at exactly 24h+-0s..., i.e. <=24h but not <24h: 187
+== full precision (6 decimals)
+main own24 0.875534 [0.861443, 0.889856] | main tm24 1.013297 [0.993896, 1.033078]
+clustered by person own24 0.875534 [0.862221, 0.889053] | tm24 1.013297 [0.997034, 1.029826]
+no trait controls own24 0.855323 [0.840432, 0.870478] | tm24 1.017247 [0.996080, 1.038864]
+2025 posts N 26349 own24 0.876656 [0.851804, 0.902233] | tm24 1.020539 [0.993673, 1.048132]
+person-week totals N 45957 2: 1.920318 [1.883186, 1.958182] | 3: 2.728964 [2.645008, 2.815585] | 4-5: 3.693407 [3.556138, 3.835975]
+others posts N 59979 (paper 59,979) | top person near 1.025026 [1.003952, 1.046543] (paper 1.025 [1.004, 1.047]) | other teammate near 1.017889 [0.996673, 1.039558] (paper 1.018 [0.997, 1.040])
+top person posts N 11101 (paper 11,101) | any teammate near 1.000639 [0.962905, 1.039852] (paper 1.001 [0.963, 1.040])
