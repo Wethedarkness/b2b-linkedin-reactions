@@ -1,6 +1,6 @@
 # What Kinds of LinkedIn Posts Get More Reactions? The Person, the Post and the Team at B2B Companies
 
-[Paper](https://arxiv.org/abs/2612.30300) · [PDF](https://arxiv.org/pdf/2612.30300) · [Project page source](docs/index.html) · [Figures and sources](figures/SOURCES.md) · [BibTeX](#citation)
+[Paper](https://arxiv.org/abs/2612.30300) · [PDF](https://arxiv.org/pdf/2612.30300) · [Project page](https://wethedarkness.github.io/b2b-linkedin-reactions/) · [Figures and sources](figures/SOURCES.md) · [BibTeX](#citation)
 
 I studied 90,944 LinkedIn posts by 2,303 people at 587 B2B companies and found that a person’s other posts predicted reactions far better than all the post traits I measured together.
 
@@ -71,7 +71,7 @@ The six-year analysis needs a [second data source](data/README.md).
 
 ## Data
 
-I co-founded Imagine AI, which helps B2B companies post on LinkedIn and runs the [public benchmark](https://benchmark.useimagine.ai) of public LinkedIn posts I use here.
+I co-founded Imagine AI, which helps B2B companies post on LinkedIn and runs the [public benchmark](https://benchmark.useimagine.ai) of public LinkedIn posts I use here. Some of the companies in it are customers, and some of their posts may have been drafted with our product.
 
 I don’t redistribute post-level data. Researchers can email [sky@imagineai.me](mailto:sky@imagineai.me) for replication access. See the [schema](data/README.md) and [replication checks](analysis/checks/README.md).
 

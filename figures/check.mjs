@@ -5,7 +5,7 @@ process.chdir(fileURLToPath(new URL('..',import.meta.url)));
 const read=f=>fs.readFileSync(f,'utf8');
 const H=read('docs/index.html');
 assert.equal((H.match(/<figure\b/g)||[]).length,5);
-assert.match(H,/noindex/); assert(!H.includes('—'));
+assert(!H.includes('noindex')); assert(!H.includes('—'));
 for(const [,link] of H.matchAll(/(?:href|src)="([^"]+)"/g)) {
  if(link.startsWith('#'))assert(H.includes(`id="${link.slice(1)}"`),link);
  else if(!link.includes(':'))assert(fs.existsSync('docs/'+link),link);
@@ -21,8 +21,8 @@ for(let j=0;j<10;j++)assert(D.columns.some(c=>c.bins[j]>0));
 const tex=read('paper/main.tex');
 const abs=tex.split('\\begin{abstract}')[1].split('\\end{abstract}')[0].trim().replaceAll('\\%','%');
 assert.equal(H.match(/<p id="abstract">(.*?)<\/p>/s)[1].replaceAll('&gt;','>'),abs);
-const conflict='I co-founded Imagine AI, which helps B2B companies post on LinkedIn and runs the ';
-assert(H.includes(conflict)&&read('README.md').includes(conflict));
+const conflict='I co-founded Imagine AI, which helps B2B companies post on LinkedIn and runs the ',customers='Some of the companies in it are customers, and some of their posts may have been drafted with our product.';
+for(const s of [conflict,customers])assert(H.includes(s)&&read('README.md').includes(s));
 // Numbers that appear in the page text but not in a figure.
 const share=read('analysis/rq1/out/share.txt');
 for(const s of ['11.6%','60.9%'])assert(share.includes(s)&&H.includes(s),s);
