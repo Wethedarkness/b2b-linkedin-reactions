@@ -19,7 +19,7 @@ I studied 90,944 LinkedIn posts by 2,303 people at 587 B2B companies and found t
 | Teammate posted within 24 hours vs. none | 1.01× | 0.99–1.03 |
 | Weekly total, two posts vs. one | 1.92× | 1.88–1.96 |
 
-The first row uses all 90,944 posts and ranks authors by median reactions. I tested predictions on 18,147 held-out posts. Multipliers compare geometric means of one plus reactions within an author. The last row uses weekly totals. I had no view counts and ran no experiments. I corrected the overstated image gap in [my October blog post](https://useimagine.ai/blog/four-habits-b2b-linkedin).
+The first row uses all 90,944 posts and ranks authors by median reactions. Those authors [wrote 11.6% of all posts](analysis/rq1/out/share.txt). I tested predictions on 18,147 held-out posts. Multipliers compare geometric means of one plus reactions within an author. The last row uses weekly totals. I had no view counts and ran no experiments. I corrected the overstated image gap in [my October blog post](https://useimagine.ai/blog/four-habits-b2b-linkedin).
 
 ## Files
 
@@ -33,7 +33,7 @@ The first row uses all 90,944 posts and ranks authors by median reactions. I tes
 | 8. Team and cadence | [rq7](analysis/rq7/) | [Timing](analysis/rq7/out/s1-timing.txt), [weeks](analysis/rq7/out/s2-weeks.txt) | [4](docs/img/fig4.png) |
 | 9. 2021 to 2026 | [rq6](analysis/rq6/) | [Habits](analysis/rq6/out/a_habits.txt), [models](analysis/rq6/out/b_multipliers.txt) | [5](docs/img/fig5.png) |
 
-The [paper source](paper/main.tex) includes my disclosure on AI use and the limits of the data. The checks use separate implementations of the models on the same input data.
+AI agents wrote and ran the analysis code, checked each other’s numbers and drafted the text, tables and figures. I am responsible for the numbers and claims. The [paper source](paper/main.tex) has the limits of the data. The checks use separate implementations of the models on the same input data.
 
 ## Reproduce
 

@@ -1,0 +1,3 @@
+Highest-median tenth of authors: 230 of 2303 people, 10542 of 90944 posts (11.6%)
+Their share of the top tenth of posts: 62.1%
+Ranked on one half and counted on the other, 200 random splits: mean 60.9%, middle 95% 59.8 to 62.3%

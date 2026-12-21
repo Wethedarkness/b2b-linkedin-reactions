@@ -23,6 +23,16 @@ const abs=tex.split('\\begin{abstract}')[1].split('\\end{abstract}')[0].trim().r
 assert.equal(H.match(/<p id="abstract">(.*?)<\/p>/s)[1].replaceAll('&gt;','>'),abs);
 const conflict='I co-founded Imagine AI, which helps B2B companies post on LinkedIn and runs the ';
 assert(H.includes(conflict)&&read('README.md').includes(conflict));
+// Numbers that appear in the page text but not in a figure.
+const share=read('analysis/rq1/out/share.txt');
+for(const s of ['11.6%','60.9%'])assert(share.includes(s)&&H.includes(s),s);
+const A1=Object.fromEntries(read('analysis/rq1/out/A.txt').split('\n').filter(l=>l.startsWith('{')).map(l=>JSON.parse(l)).map(x=>[x.id.replace('main_random_',''),x.value]));
+for(const v of [A1.traits-A1.month,A1.full-A1.traits])assert(H.includes((100*v/(1-A1.month)).toFixed(1)+'%'));
+const robust=read('analysis/rq2/out/02_robust.txt').split('\n');
+for(const [row,main,avg] of [['format: 3+ images','1.74','1.42 [1.32,1.53]'],['topic: event','1.22','1.00 [0.94,1.08]']]){
+ const l=robust.find(l=>l.startsWith(row)&&l.includes(avg));assert(l&&l.includes(main+' ['),row);
+ assert(H.includes('from '+main+'× to '+avg.replace(' ','× ').replace(',',', ')),row);
+}
 for(const csv of ['fig2-values.csv','fig3-values.csv'])assert.equal(read('figures/'+csv),read('docs/figures/'+csv));
 for(let i=1;i<=5;i++){
  const svg=read(`docs/img/fig${i}.svg`);
