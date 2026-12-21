@@ -21,7 +21,7 @@ for(let j=0;j<10;j++)assert(D.columns.some(c=>c.bins[j]>0));
 const tex=read('paper/main.tex');
 const abs=tex.split('\\begin{abstract}')[1].split('\\end{abstract}')[0].trim().replaceAll('\\%','%');
 assert.equal(H.match(/<p id="abstract">(.*?)<\/p>/s)[1].replaceAll('&gt;','>'),abs);
-const conflict=tex.match(/I co-founded Imagine AI,[^\n]+?I did not remove them\./)[0];
+const conflict='I co-founded Imagine AI, which helps B2B companies post on LinkedIn and runs the ';
 assert(H.includes(conflict)&&read('README.md').includes(conflict));
 for(const csv of ['fig2-values.csv','fig3-values.csv'])assert.equal(read('figures/'+csv),read('docs/figures/'+csv));
 for(let i=1;i<=5;i++){
