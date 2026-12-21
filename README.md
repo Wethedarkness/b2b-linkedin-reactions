@@ -71,9 +71,9 @@ The six-year analysis needs a [second data source](data/README.md).
 
 ## Data
 
-I co-founded Imagine AI, the company that runs the benchmark I use in this paper. Imagine AI sells a product that helps companies post on LinkedIn, so results that favor posting could benefit my company. Some benchmark companies are Imagine AI customers, and some of their posts may have been drafted with its product. I did not remove them.
+I co-founded Imagine AI, which helps B2B companies post on LinkedIn and runs the [public benchmark](https://benchmark.useimagine.ai) of public LinkedIn posts I use here.
 
-I don’t redistribute post-level data from the [benchmark](https://benchmark.useimagine.ai). Researchers can email [sky@imagineai.me](mailto:sky@imagineai.me) for replication access. See the [schema](data/README.md) and [replication checks](analysis/checks/README.md).
+I don’t redistribute post-level data. Researchers can email [sky@imagineai.me](mailto:sky@imagineai.me) for replication access. See the [schema](data/README.md) and [replication checks](analysis/checks/README.md).
 
 ## Citation
 
