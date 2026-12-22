@@ -33,7 +33,7 @@ The first row uses all 90,944 posts and ranks authors by median reactions. Those
 | 8. Team and cadence | [rq7](analysis/rq7/) | [Timing](analysis/rq7/out/s1-timing.txt), [weeks](analysis/rq7/out/s2-weeks.txt) | [4](docs/img/fig4.png) |
 | 9. 2021 to 2026 | [rq6](analysis/rq6/) | [Habits](analysis/rq6/out/a_habits.txt), [models](analysis/rq6/out/b_multipliers.txt) | [5](docs/img/fig5.png) |
 
-AI agents wrote and ran the analysis code, checked each other’s numbers and drafted the text, tables and figures. I am responsible for the numbers and claims. The [paper source](paper/main.tex) has the limits of the data. The checks use separate implementations of the models on the same input data.
+I led this study and used AI agents for the code and first drafts. I’m responsible for every number and claim. The [paper source](paper/main.tex) has the limits of the data. The checks use separate implementations of the models on the same input data.
 
 ## Reproduce
 
